@@ -1,0 +1,21 @@
+﻿{
+    "schema":  1,
+    "contract":  "liu-partial-reconstruction-v1-double-replay",
+    "completed_at":  "2026-09-29T09:41:15.5668008Z",
+    "run_a":  {
+                  "per_uav_sha256":  "aeec9350acce9461cc5ce9962f153287f35367d92c09bed0f60e74466fcae10e",
+                  "summary_sha256":  "87da1dec9126e85eaf043287da2e2fb3ccff1747c98f0d5eabc7c03ae47a0888"
+              },
+    "run_b":  {
+                  "per_uav_sha256":  "aeec9350acce9461cc5ce9962f153287f35367d92c09bed0f60e74466fcae10e",
+                  "summary_sha256":  "87da1dec9126e85eaf043287da2e2fb3ccff1747c98f0d5eabc7c03ae47a0888"
+              },
+    "timing_excluded_exact_match":  true,
+    "source_sha256":  {
+                          "__init__.py":  "78b809b084cdc7fd1a1c26f7294e9c87279e042891034b3079923dda053bde44",
+                          "config.json":  "24092658400f37f52a533132ebc1e4f37fae2e23fa75ca7ba59dea0ba58cf4aa",
+                          "equations.py":  "3a71637b0d67254ba395796e5533d9d643240931574a05f2ea53a7c795c3d3e7",
+                          "runner.py":  "9138e2cb6f300004a36454e31c6010b4fc56ab0a060ad345a0b634d4ad940529",
+                          "scenes.py":  "633e987ddc90a709e61f4ae6a01074ca59ad153a247e31ed3681ef59508ca667"
+                      }
+}

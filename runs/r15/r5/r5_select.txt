@@ -1,0 +1,15 @@
+R7.5  g=0.03   tau_high 0.8 -> 0.8 reached 147 -> 147 / 150 changed=False at_new_extreme=False tied=1
+R7.5  g=0.045  tau_high 0.8 -> 0.8 reached 146 -> 146 / 150 changed=False at_new_extreme=False tied=1
+R7.5  g=0.06   tau_high 0.8 -> 0.8 reached 145 -> 145 / 150 changed=False at_new_extreme=False tied=1
+R7.5  g=0.08   tau_high 0.8 -> 0.8 reached 144 -> 144 / 150 changed=False at_new_extreme=False tied=1
+R7.5  g=0.1    tau_high 0.8 -> 0.9 reached 142 -> 143 / 150 changed=True at_new_extreme=False tied=1
+R7.5  g=0.2    tau_high 0.8 -> 0.8 reached 129 -> 129 / 150 changed=False at_new_extreme=False tied=1
+R15   g=0.045  tau_high 0.8 -> 0.8 reached 141 -> 141 / 150 changed=False at_new_extreme=False tied=1
+R30   g=0.03   tau_high 0.1 -> 0.05 reached 129 -> 130 / 150 changed=True at_new_extreme=False tied=1
+R30   g=0.08   tau_high 0.1 -> 0.05 reached 96 -> 96 / 150 changed=True at_new_extreme=False tied=1
+R30   g=0.2    tau_high 0.1 -> 0.02 reached 30 -> 32 / 150 changed=True at_new_extreme=True tied=1
+holo  g=0.06   tau_high 0.1 -> 0.1 reached 135 -> 135 / 150 changed=False at_new_extreme=False tied=1
+holo  g=0.08   tau_high 0.1 -> 0.1 reached 131 -> 131 / 150 changed=False at_new_extreme=False tied=1
+holo  g=0.1    tau_high 0.1 -> 0.1 reached 128 -> 128 / 150 changed=False at_new_extreme=False tied=1
+holo  g=0.2    tau_high 0.1 -> 0.1 reached 101 -> 101 / 150 changed=False at_new_extreme=False tied=1
+changed cells 4 eval jobs 120

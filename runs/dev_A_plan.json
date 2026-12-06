@@ -1,0 +1,246 @@
+{
+ "name": "r10_dev_A",
+ "max_steps": 700,
+ "sense_radius": 30.0,
+ "stages": [
+  {
+   "stage": "dev_eval",
+   "method": "kmpl",
+   "cfgs": [
+    {
+     "cfg_id": "frozen",
+     "params": {}
+    }
+   ],
+   "dyn": [
+    "holo",
+    "R7.5",
+    "R15",
+    "R30"
+   ],
+   "gamma": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.045,
+    0.06,
+    0.08,
+    0.1,
+    0.15,
+    0.2
+   ],
+   "seeds": [
+    42,
+    123,
+    7,
+    2024,
+    99,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "dev_eval_outside",
+   "method": "kmpl",
+   "cfgs": [
+    {
+     "cfg_id": "frozen",
+     "params": {}
+    }
+   ],
+   "dyn": [
+    "holo",
+    "R7.5",
+    "R15",
+    "R30"
+   ],
+   "gamma": [
+    0.0,
+    0.03,
+    0.1
+   ],
+   "seeds": [
+    42,
+    123,
+    7,
+    2024,
+    99,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mission_sets": [
+    "outside"
+   ]
+  },
+  {
+   "stage": "dev_tune",
+   "method": "legacy_apf",
+   "cfgs": [
+    {
+     "cfg_id": "L1_12",
+     "params": {
+      "beta_mult": 1.0,
+      "d_safe": 12.0
+     }
+    },
+    {
+     "cfg_id": "L1_25",
+     "params": {
+      "beta_mult": 1.0,
+      "d_safe": 25.0
+     }
+    },
+    {
+     "cfg_id": "L1_40",
+     "params": {
+      "beta_mult": 1.0,
+      "d_safe": 40.0
+     }
+    },
+    {
+     "cfg_id": "L2_12",
+     "params": {
+      "beta_mult": 2.0,
+      "d_safe": 12.0
+     }
+    },
+    {
+     "cfg_id": "L2_25",
+     "params": {
+      "beta_mult": 2.0,
+      "d_safe": 25.0
+     }
+    },
+    {
+     "cfg_id": "L2_40",
+     "params": {
+      "beta_mult": 2.0,
+      "d_safe": 40.0
+     }
+    },
+    {
+     "cfg_id": "L4_12",
+     "params": {
+      "beta_mult": 4.0,
+      "d_safe": 12.0
+     }
+    },
+    {
+     "cfg_id": "L4_25",
+     "params": {
+      "beta_mult": 4.0,
+      "d_safe": 25.0
+     }
+    },
+    {
+     "cfg_id": "L4_40",
+     "params": {
+      "beta_mult": 4.0,
+      "d_safe": 40.0
+     }
+    },
+    {
+     "cfg_id": "L8_12",
+     "params": {
+      "beta_mult": 8.0,
+      "d_safe": 12.0
+     }
+    },
+    {
+     "cfg_id": "L8_25",
+     "params": {
+      "beta_mult": 8.0,
+      "d_safe": 25.0
+     }
+    },
+    {
+     "cfg_id": "L8_40",
+     "params": {
+      "beta_mult": 8.0,
+      "d_safe": 40.0
+     }
+    },
+    {
+     "cfg_id": "L16_12",
+     "params": {
+      "beta_mult": 16.0,
+      "d_safe": 12.0
+     }
+    },
+    {
+     "cfg_id": "L16_25",
+     "params": {
+      "beta_mult": 16.0,
+      "d_safe": 25.0
+     }
+    },
+    {
+     "cfg_id": "L16_40",
+     "params": {
+      "beta_mult": 16.0,
+      "d_safe": 40.0
+     }
+    },
+    {
+     "cfg_id": "L32_12",
+     "params": {
+      "beta_mult": 32.0,
+      "d_safe": 12.0
+     }
+    },
+    {
+     "cfg_id": "L32_25",
+     "params": {
+      "beta_mult": 32.0,
+      "d_safe": 25.0
+     }
+    },
+    {
+     "cfg_id": "L32_40",
+     "params": {
+      "beta_mult": 32.0,
+      "d_safe": 40.0
+     }
+    }
+   ],
+   "dyn": [
+    "holo",
+    "R7.5",
+    "R15",
+    "R30"
+   ],
+   "gamma": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.045,
+    0.06,
+    0.08,
+    0.1,
+    0.15,
+    0.2
+   ],
+   "seeds": [
+    901,
+    902,
+    903,
+    904,
+    905
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  }
+ ]
+}

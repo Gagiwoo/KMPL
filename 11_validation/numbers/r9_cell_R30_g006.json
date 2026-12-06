@@ -1,0 +1,322 @@
+[
+ {
+  "dyn": "R30",
+  "gamma": 0.06,
+  "variant": "plain",
+  "n_seeds": 30,
+  "diff": 0.17777777777777784,
+  "ci_seed": [
+   0.14222222222222225,
+   0.21333333333333337
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 30,
+  "vfh_timeouts": 17,
+  "kmpl_exits": 3,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.06,
+  "variant": "vfh_exits_credited",
+  "n_seeds": 30,
+  "diff": 0.11111111111111113,
+  "ci_seed": [
+   0.08000000000000002,
+   0.14222222222222222
+  ],
+  "share_resamples_below_0p10": 0.2285,
+  "vfh_exits": 30,
+  "vfh_timeouts": 17,
+  "kmpl_exits": 3,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.06,
+  "variant": "vfh_exits_any_credited_prefixed_count",
+  "n_seeds": 30,
+  "diff": 0.10666666666666667,
+  "ci_seed": [
+   0.07777777777777775,
+   0.1377777777777778
+  ],
+  "share_resamples_below_0p10": 0.3215,
+  "vfh_exits": 30,
+  "vfh_timeouts": 17,
+  "kmpl_exits": 3,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.06,
+  "variant": "vfh_exits_timeouts_credited",
+  "n_seeds": 30,
+  "diff": 0.0733333333333333,
+  "ci_seed": [
+   0.04666666666666665,
+   0.1
+  ],
+  "share_resamples_below_0p10": 0.9698,
+  "vfh_exits": 30,
+  "vfh_timeouts": 17,
+  "kmpl_exits": 3,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.06,
+  "variant": "both_exits_timeouts_credited",
+  "n_seeds": 30,
+  "diff": 0.0822222222222222,
+  "ci_seed": [
+   0.05555555555555553,
+   0.10888888888888888
+  ],
+  "share_resamples_below_0p10": 0.9028,
+  "vfh_exits": 30,
+  "vfh_timeouts": 17,
+  "kmpl_exits": 3,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.08,
+  "variant": "plain",
+  "n_seeds": 30,
+  "diff": 0.2288888888888889,
+  "ci_seed": [
+   0.18000000000000005,
+   0.2733333333333334
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 35,
+  "vfh_timeouts": 20,
+  "kmpl_exits": 5,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.08,
+  "variant": "vfh_exits_credited",
+  "n_seeds": 30,
+  "diff": 0.15111111111111114,
+  "ci_seed": [
+   0.11111111111111115,
+   0.18888888888888894
+  ],
+  "share_resamples_below_0p10": 0.0047,
+  "vfh_exits": 35,
+  "vfh_timeouts": 20,
+  "kmpl_exits": 5,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.08,
+  "variant": "vfh_exits_any_credited_prefixed_count",
+  "n_seeds": 30,
+  "diff": 0.14222222222222222,
+  "ci_seed": [
+   0.10444444444444442,
+   0.18000000000000002
+  ],
+  "share_resamples_below_0p10": 0.0139,
+  "vfh_exits": 35,
+  "vfh_timeouts": 20,
+  "kmpl_exits": 5,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.08,
+  "variant": "vfh_exits_timeouts_credited",
+  "n_seeds": 30,
+  "diff": 0.10666666666666669,
+  "ci_seed": [
+   0.07111111111111114,
+   0.14000000000000004
+  ],
+  "share_resamples_below_0p10": 0.336,
+  "vfh_exits": 35,
+  "vfh_timeouts": 20,
+  "kmpl_exits": 5,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.08,
+  "variant": "both_exits_timeouts_credited",
+  "n_seeds": 30,
+  "diff": 0.12000000000000002,
+  "ci_seed": [
+   0.08444444444444447,
+   0.15333333333333338
+  ],
+  "share_resamples_below_0p10": 0.1164,
+  "vfh_exits": 35,
+  "vfh_timeouts": 20,
+  "kmpl_exits": 5,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.1,
+  "variant": "plain",
+  "n_seeds": 30,
+  "diff": 0.3044444444444446,
+  "ci_seed": [
+   0.25999999999999995,
+   0.34888888888888897
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 40,
+  "vfh_timeouts": 8,
+  "kmpl_exits": 6,
+  "kmpl_timeouts": 0
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.1,
+  "variant": "vfh_exits_credited",
+  "n_seeds": 30,
+  "diff": 0.21555555555555558,
+  "ci_seed": [
+   0.17333333333333334,
+   0.2555555555555556
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 40,
+  "vfh_timeouts": 8,
+  "kmpl_exits": 6,
+  "kmpl_timeouts": 0
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.1,
+  "variant": "vfh_exits_any_credited_prefixed_count",
+  "n_seeds": 30,
+  "diff": 0.20888888888888893,
+  "ci_seed": [
+   0.16666666666666669,
+   0.2488888888888889
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 40,
+  "vfh_timeouts": 8,
+  "kmpl_exits": 6,
+  "kmpl_timeouts": 0
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.1,
+  "variant": "vfh_exits_timeouts_credited",
+  "n_seeds": 30,
+  "diff": 0.19777777777777786,
+  "ci_seed": [
+   0.16000000000000003,
+   0.23555555555555557
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 40,
+  "vfh_timeouts": 8,
+  "kmpl_exits": 6,
+  "kmpl_timeouts": 0
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.1,
+  "variant": "both_exits_timeouts_credited",
+  "n_seeds": 30,
+  "diff": 0.21111111111111117,
+  "ci_seed": [
+   0.17111111111111116,
+   0.2511111111111111
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 40,
+  "vfh_timeouts": 8,
+  "kmpl_exits": 6,
+  "kmpl_timeouts": 0
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.15,
+  "variant": "plain",
+  "n_seeds": 30,
+  "diff": 0.3533333333333334,
+  "ci_seed": [
+   0.3088888888888889,
+   0.4000000000000001
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 32,
+  "vfh_timeouts": 0,
+  "kmpl_exits": 10,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.15,
+  "variant": "vfh_exits_credited",
+  "n_seeds": 30,
+  "diff": 0.2822222222222222,
+  "ci_seed": [
+   0.23555555555555552,
+   0.32666666666666677
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 32,
+  "vfh_timeouts": 0,
+  "kmpl_exits": 10,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.15,
+  "variant": "vfh_exits_any_credited_prefixed_count",
+  "n_seeds": 30,
+  "diff": 0.27777777777777773,
+  "ci_seed": [
+   0.22888888888888884,
+   0.3244444444444445
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 32,
+  "vfh_timeouts": 0,
+  "kmpl_exits": 10,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.15,
+  "variant": "vfh_exits_timeouts_credited",
+  "n_seeds": 30,
+  "diff": 0.2822222222222222,
+  "ci_seed": [
+   0.23555555555555552,
+   0.32666666666666677
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 32,
+  "vfh_timeouts": 0,
+  "kmpl_exits": 10,
+  "kmpl_timeouts": 1
+ },
+ {
+  "dyn": "R30",
+  "gamma": 0.15,
+  "variant": "both_exits_timeouts_credited",
+  "n_seeds": 30,
+  "diff": 0.3066666666666667,
+  "ci_seed": [
+   0.2622222222222222,
+   0.35111111111111104
+  ],
+  "share_resamples_below_0p10": 0.0,
+  "vfh_exits": 32,
+  "vfh_timeouts": 0,
+  "kmpl_exits": 10,
+  "kmpl_timeouts": 1
+ }
+]

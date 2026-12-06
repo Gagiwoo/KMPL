@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated article."
+title: "KMPL: evaluation code and records of Motion-Primitive Lookahead versus Potential-Field and Histogram-Based Avoidance for Turn-Rate-Constrained UAVs: A Density–Dynamics Evaluation"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Do Yoon
+  - family-names: Park
+    given-names: Jong Hoo
+  - family-names: Park
+    given-names: Sang Chul
+repository-code: "https://github.com/Gagiwoo/KMPL"
+version: "1.0.0"
+date-released: "2026-12-07"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Motion-Primitive Lookahead versus Potential-Field and Histogram-Based Avoidance for Turn-Rate-Constrained UAVs: A Density–Dynamics Evaluation"
+  authors:
+    - family-names: Kim
+      given-names: Do Yoon
+    - family-names: Park
+      given-names: Jong Hoo
+    - family-names: Park
+      given-names: Sang Chul
+  journal: "Drones"
+  year: 2026
+  status: "in-press"

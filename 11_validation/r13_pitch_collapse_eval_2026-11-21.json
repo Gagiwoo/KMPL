@@ -1,0 +1,637 @@
+{
+ "script": "r13_pitch_collapse_eval.py",
+ "source": "conf_eval_kmpl records, snapshot D, seeds 5001-5030",
+ "definition": "share of KMPL decisions (all UAVs, all steps, pooled over 30 seeds per cell) at which all three pitch candidates of every yaw lie beyond the climb limit on the same side",
+ "episodes": 630,
+ "episodes_identical_to_record": 630,
+ "summary": {
+  "main": [
+   {
+    "mission_set": "inside",
+    "dyn": "R7.5",
+    "gamma": 0.03,
+    "n_episodes": 30,
+    "decisions": 67240,
+    "collapse_decisions": 55,
+    "analytic": 0.0008,
+    "lt15_1e6": 0.0204,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0204,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0008,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R7.5",
+    "gamma": 0.1,
+    "n_episodes": 30,
+    "decisions": 67106,
+    "collapse_decisions": 335,
+    "analytic": 0.005,
+    "lt15_1e6": 0.0405,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.041,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.005,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R15",
+    "gamma": 0.03,
+    "n_episodes": 30,
+    "decisions": 67060,
+    "collapse_decisions": 47,
+    "analytic": 0.0007,
+    "lt15_1e6": 0.0131,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0132,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0007,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R15",
+    "gamma": 0.1,
+    "n_episodes": 30,
+    "decisions": 64742,
+    "collapse_decisions": 262,
+    "analytic": 0.004,
+    "lt15_1e6": 0.0334,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0343,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.004,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R30",
+    "gamma": 0.03,
+    "n_episodes": 30,
+    "decisions": 67192,
+    "collapse_decisions": 46,
+    "analytic": 0.0007,
+    "lt15_1e6": 0.0065,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0066,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0007,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R30",
+    "gamma": 0.1,
+    "n_episodes": 30,
+    "decisions": 61084,
+    "collapse_decisions": 186,
+    "analytic": 0.003,
+    "lt15_1e6": 0.0164,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0179,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.003,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R7.5",
+    "gamma": 0.03,
+    "n_episodes": 30,
+    "decisions": 68316,
+    "collapse_decisions": 34867,
+    "analytic": 0.5104,
+    "lt15_1e6": 0.5245,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.5345,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.5104,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R7.5",
+    "gamma": 0.1,
+    "n_episodes": 30,
+    "decisions": 62616,
+    "collapse_decisions": 29955,
+    "analytic": 0.4784,
+    "lt15_1e6": 0.406,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.4201,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.4784,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R15",
+    "gamma": 0.03,
+    "n_episodes": 30,
+    "decisions": 75413,
+    "collapse_decisions": 30762,
+    "analytic": 0.4079,
+    "lt15_1e6": 0.4514,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.4683,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.4079,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R15",
+    "gamma": 0.1,
+    "n_episodes": 30,
+    "decisions": 66557,
+    "collapse_decisions": 26309,
+    "analytic": 0.3953,
+    "lt15_1e6": 0.3304,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.352,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.3953,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R30",
+    "gamma": 0.03,
+    "n_episodes": 30,
+    "decisions": 91270,
+    "collapse_decisions": 26531,
+    "analytic": 0.2907,
+    "lt15_1e6": 0.3447,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.3657,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.2907,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R30",
+    "gamma": 0.1,
+    "n_episodes": 30,
+    "decisions": 63285,
+    "collapse_decisions": 21101,
+    "analytic": 0.3334,
+    "lt15_1e6": 0.2786,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.3034,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.3334,
+    "episodes_identical_to_record": 30
+   }
+  ],
+  "extra_inside": [
+   {
+    "mission_set": "inside",
+    "dyn": "R7.5",
+    "gamma": 0.06,
+    "n_episodes": 30,
+    "decisions": 67063,
+    "collapse_decisions": 233,
+    "analytic": 0.0035,
+    "lt15_1e6": 0.0337,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0338,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0035,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R7.5",
+    "gamma": 0.15,
+    "n_episodes": 30,
+    "decisions": 66445,
+    "collapse_decisions": 494,
+    "analytic": 0.0074,
+    "lt15_1e6": 0.0522,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.053,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0074,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R7.5",
+    "gamma": 0.2,
+    "n_episodes": 30,
+    "decisions": 65562,
+    "collapse_decisions": 613,
+    "analytic": 0.0093,
+    "lt15_1e6": 0.0532,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.054,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0093,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R15",
+    "gamma": 0.06,
+    "n_episodes": 30,
+    "decisions": 66016,
+    "collapse_decisions": 203,
+    "analytic": 0.0031,
+    "lt15_1e6": 0.0273,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.028,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0031,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R15",
+    "gamma": 0.15,
+    "n_episodes": 30,
+    "decisions": 62460,
+    "collapse_decisions": 386,
+    "analytic": 0.0062,
+    "lt15_1e6": 0.0443,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0448,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0062,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R15",
+    "gamma": 0.2,
+    "n_episodes": 30,
+    "decisions": 60389,
+    "collapse_decisions": 481,
+    "analytic": 0.008,
+    "lt15_1e6": 0.0424,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0437,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.008,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R30",
+    "gamma": 0.06,
+    "n_episodes": 30,
+    "decisions": 65660,
+    "collapse_decisions": 142,
+    "analytic": 0.0022,
+    "lt15_1e6": 0.0107,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0117,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0022,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R30",
+    "gamma": 0.15,
+    "n_episodes": 30,
+    "decisions": 55968,
+    "collapse_decisions": 363,
+    "analytic": 0.0065,
+    "lt15_1e6": 0.0214,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0239,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0065,
+    "episodes_identical_to_record": 30
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R30",
+    "gamma": 0.2,
+    "n_episodes": 30,
+    "decisions": 50569,
+    "collapse_decisions": 204,
+    "analytic": 0.004,
+    "lt15_1e6": 0.019,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0225,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.004,
+    "episodes_identical_to_record": 30
+   }
+  ]
+ },
+ "min_max_over_cells": {
+  "main_inside": {
+   "analytic": [
+    0.0007,
+    0.005
+   ],
+   "lt15_1e6": [
+    0.0065,
+    0.0405
+   ],
+   "le5_1e6": [
+    0.0,
+    0.0
+   ],
+   "lt15_1e3": [
+    0.0066,
+    0.041
+   ],
+   "le5_1e3": [
+    0.0,
+    0.0
+   ],
+   "elev_abs_gt30": [
+    0.0007,
+    0.005
+   ]
+  },
+  "main_outside": {
+   "analytic": [
+    0.2907,
+    0.5104
+   ],
+   "lt15_1e6": [
+    0.2786,
+    0.5245
+   ],
+   "le5_1e6": [
+    0.0,
+    0.0
+   ],
+   "lt15_1e3": [
+    0.3034,
+    0.5345
+   ],
+   "le5_1e3": [
+    0.0,
+    0.0
+   ],
+   "elev_abs_gt30": [
+    0.2907,
+    0.5104
+   ]
+  },
+  "extra_inside_inside": {
+   "analytic": [
+    0.0022,
+    0.0093
+   ],
+   "lt15_1e6": [
+    0.0107,
+    0.0532
+   ],
+   "le5_1e6": [
+    0.0,
+    0.0
+   ],
+   "lt15_1e3": [
+    0.0117,
+    0.054
+   ],
+   "le5_1e3": [
+    0.0,
+    0.0
+   ],
+   "elev_abs_gt30": [
+    0.0022,
+    0.0093
+   ]
+  },
+  "inside_all_densities": {
+   "analytic": [
+    0.0007,
+    0.0093
+   ],
+   "lt15_1e6": [
+    0.0065,
+    0.0532
+   ],
+   "le5_1e6": [
+    0.0,
+    0.0
+   ],
+   "lt15_1e3": [
+    0.0066,
+    0.054
+   ],
+   "le5_1e3": [
+    0.0,
+    0.0
+   ],
+   "elev_abs_gt30": [
+    0.0007,
+    0.0093
+   ]
+  }
+ },
+ "old_dev_values": {
+  "source": "r10_pitch_collapse_diag_2026-11-17.json (5 dev seeds 42,123,7,2024,99)",
+  "summary": [
+   {
+    "mission_set": "inside",
+    "dyn": "R7.5",
+    "gamma": 0.03,
+    "decisions": 10656,
+    "analytic": 0.0023,
+    "lt15_1e6": 0.0161,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0161,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0023
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R7.5",
+    "gamma": 0.1,
+    "decisions": 10841,
+    "analytic": 0.0052,
+    "lt15_1e6": 0.0381,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0381,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0052
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R15",
+    "gamma": 0.03,
+    "decisions": 10647,
+    "analytic": 0.0016,
+    "lt15_1e6": 0.0096,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0096,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0016
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R15",
+    "gamma": 0.1,
+    "decisions": 10547,
+    "analytic": 0.0035,
+    "lt15_1e6": 0.0261,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0261,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0035
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R30",
+    "gamma": 0.03,
+    "decisions": 10370,
+    "analytic": 0.0015,
+    "lt15_1e6": 0.0138,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0139,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0015
+   },
+   {
+    "mission_set": "inside",
+    "dyn": "R30",
+    "gamma": 0.1,
+    "decisions": 9716,
+    "analytic": 0.0014,
+    "lt15_1e6": 0.0225,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.0226,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.0014
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R7.5",
+    "gamma": 0.03,
+    "decisions": 12166,
+    "analytic": 0.5739,
+    "lt15_1e6": 0.4767,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.4864,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.5739
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R7.5",
+    "gamma": 0.1,
+    "decisions": 10989,
+    "analytic": 0.5449,
+    "lt15_1e6": 0.3817,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.3968,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.5449
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R15",
+    "gamma": 0.03,
+    "decisions": 12916,
+    "analytic": 0.4444,
+    "lt15_1e6": 0.4374,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.4508,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.4444
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R15",
+    "gamma": 0.1,
+    "decisions": 10828,
+    "analytic": 0.4404,
+    "lt15_1e6": 0.324,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.3515,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.4404
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R30",
+    "gamma": 0.03,
+    "decisions": 13938,
+    "analytic": 0.3383,
+    "lt15_1e6": 0.3866,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.4068,
+    "le5_1e3": 0.0001,
+    "elev_abs_gt30": 0.3383
+   },
+   {
+    "mission_set": "outside",
+    "dyn": "R30",
+    "gamma": 0.1,
+    "decisions": 10601,
+    "analytic": 0.3641,
+    "lt15_1e6": 0.2536,
+    "le5_1e6": 0.0,
+    "lt15_1e3": 0.2829,
+    "le5_1e3": 0.0,
+    "elev_abs_gt30": 0.3641
+   }
+  ],
+  "min_max_over_cells": {
+   "inside": {
+    "analytic": [
+     0.0014,
+     0.0052
+    ],
+    "lt15_1e6": [
+     0.0096,
+     0.0381
+    ],
+    "le5_1e6": [
+     0.0,
+     0.0
+    ],
+    "lt15_1e3": [
+     0.0096,
+     0.0381
+    ],
+    "le5_1e3": [
+     0.0,
+     0.0
+    ],
+    "elev_abs_gt30": [
+     0.0014,
+     0.0052
+    ]
+   },
+   "outside": {
+    "analytic": [
+     0.3383,
+     0.5739
+    ],
+    "lt15_1e6": [
+     0.2536,
+     0.4767
+    ],
+    "le5_1e6": [
+     0.0,
+     0.0
+    ],
+    "lt15_1e3": [
+     0.2829,
+     0.4864
+    ],
+    "le5_1e3": [
+     0.0,
+     0.0001
+    ],
+    "elev_abs_gt30": [
+     0.3383,
+     0.5739
+    ]
+   }
+  }
+ }
+}

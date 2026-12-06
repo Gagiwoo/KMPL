@@ -1,0 +1,6 @@
+{
+ "control": "KMPL H=20, 40 m sensing vs stored H=20 (30 m), R30 gamma 0.15 inside seeds 5001-5030",
+ "episodes": 30,
+ "uavs": 450,
+ "differing_uavs": 0
+}

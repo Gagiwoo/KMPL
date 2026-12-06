@@ -1,0 +1,64 @@
+\begin{table}[H]
+\caption{Contact-free reach under the segment rule when every method receives the same margin $\delta=0.0131$ m of Equation~\eqref{eq:margin} (post hoc, descriptive, no tests).}
+\label{tab:equal-margin}
+\centering
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+& & \multicolumn{3}{c}{All methods with $\delta$} & \multicolumn{2}{c}{KMPL $-$ VFH+} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+$R_{\min}$ (m) & $\gamma$ & KMPL & VFH+ & \shortstack{Surface\\APF} & \shortstack{both with $\delta$\\difference [95\% CI]} & \shortstack{both without $\delta$\\difference [95\% CI]} \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Inside missions, evaluation seeds 5001--5030 (30 seeds per cell)}} \\
+\midrule
+Holonomic & 0.06 & 0.958 & 0.898 & 0.818 & +0.060 & $-$0.102 \\
+ & 0.08 & 0.940 & 0.871 & 0.662 & +0.069 & $-$0.111 \\
+ & 0.10 & 0.927 & 0.827 & 0.613 & +0.100 & $-$0.076 \\
+ & 0.15 & 0.864 & 0.738 & 0.282 & +0.127 & $-$0.116 \\
+ & 0.20 & 0.807 & 0.676 & 0.120 & +0.131 & $-$0.164 \\
+ & 0.06--0.20 & 0.899 & 0.802 & 0.499 & +0.097 [0.076, 0.119] & $-$0.114 [$-$0.143, $-$0.084] \\
+\midrule
+7.5 & 0.06 & 0.980 & 0.976 & 0.822 & +0.004 & $-$0.104 \\
+ & 0.08 & 0.969 & 0.969 & 0.762 & 0.000 & $-$0.129 \\
+ & 0.10 & 0.969 & 0.967 & 0.624 & +0.002 & $-$0.160 \\
+ & 0.15 & 0.918 & 0.873 & 0.456 & +0.044 & $-$0.140 \\
+ & 0.20 & 0.856 & 0.789 & 0.280 & +0.067 & $-$0.107 \\
+ & 0.06--0.20 & 0.938 & 0.915 & 0.589 & +0.024 [0.014, 0.033] & $-$0.128 [$-$0.153, $-$0.102] \\
+\midrule
+14.6 & 0.06 & 0.938 & 0.931 & 0.720 & +0.007 & $-$0.107 \\
+ & 0.08 & 0.918 & 0.898 & 0.593 & +0.020 & $-$0.122 \\
+ & 0.10 & 0.904 & 0.882 & 0.513 & +0.022 & $-$0.129 \\
+ & 0.15 & 0.838 & 0.762 & 0.249 & +0.076 & $-$0.136 \\
+ & 0.20 & 0.767 & 0.540 & 0.122 & +0.227 & $-$0.031 \\
+ & 0.06--0.20 & 0.873 & 0.803 & 0.440 & +0.070 [0.052, 0.088] & $-$0.105 [$-$0.132, $-$0.080] \\
+\midrule
+30 & 0.06 & 0.909 & 0.751 & 0.524 & +0.158 & $-$0.020 \\
+ & 0.08 & 0.867 & 0.647 & 0.398 & +0.220 & $-$0.002 \\
+ & 0.10 & 0.842 & 0.527 & 0.316 & +0.316 & +0.040 \\
+ & 0.15 & 0.673 & 0.318 & 0.138 & +0.356 & +0.049 \\
+ & 0.20 & 0.509 & 0.227 & 0.053 & +0.282 & +0.018 \\
+ & 0.06--0.20 & 0.760 & 0.494 & 0.286 & +0.266 [0.239, 0.293] & +0.017 [$-$0.009, 0.043] \\
+\midrule
+All models & 0.06--0.20 & 0.868 & 0.753 & 0.453 & +0.114 [0.103, 0.126] & $-$0.082 [$-$0.097, $-$0.068] \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Inside missions, further seeds 6001--6030 (30 seeds per cell)}} \\
+\midrule
+30 & 0.06 & 0.902 & 0.724 & 0.518 & +0.178 & $-$0.040 \\
+ & 0.08 & 0.842 & 0.589 & 0.396 & +0.253 & $-$0.029 \\
+ & 0.10 & 0.782 & 0.473 & 0.273 & +0.309 & $-$0.002 \\
+ & 0.15 & 0.660 & 0.316 & 0.127 & +0.344 & +0.044 \\
+ & 0.06--0.15 & 0.797 & 0.526 & 0.328 & +0.271 [0.238, 0.304] & $-$0.007 [$-$0.038, 0.024] \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Outside missions, evaluation seeds 5001--5030 (30 seeds, two densities per row)}} \\
+\midrule
+Holonomic & 0.03, 0.10 & 0.930 & 0.889 & 0.789 & +0.041 [0.026, 0.057] & $-$0.050 [$-$0.070, $-$0.031] \\
+7.5 & 0.03, 0.10 & 0.686 & 0.924 & 0.489 & $-$0.239 [$-$0.271, $-$0.206] & $-$0.406 [$-$0.442, $-$0.369] \\
+14.6 & 0.03, 0.10 & 0.616 & 0.786 & 0.306 & $-$0.170 [$-$0.210, $-$0.130] & $-$0.369 [$-$0.409, $-$0.330] \\
+30 & 0.03, 0.10 & 0.380 & 0.392 & 0.128 & $-$0.012 [$-$0.049, 0.024] & $-$0.150 [$-$0.180, $-$0.119] \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+KMPL adds $\delta$ to the contact radius of its rollout check; VFH+ and the surface-distance APF receive obstacle radii $r_o+\delta$; no method was retuned. Under the sampled rule every value and every difference with $\delta$ in the table changes by at most 0.0022; the last column, without $\delta$, applies to the segment rule only. Differences are computed before rounding. Intervals (pooled rows only) are percentile bootstrap intervals over the 30 seeds, with all densities of a drawn seed (and all models in the all-model row) kept together (10,000 resamples); intervals that resample the paired episodes independently, as planned before these runs, differ from these by at most 0.011 at either limit. The per-cell differences have 95\% intervals over seeds with half-widths of 0.009--0.067. $\delta$ assumes exact state and a step of at most 1 m and gives no guarantee at a step where every candidate rollout fails. The reactive methods were not run with $\delta$ on the non-uniform layouts.
+\end{flushleft}
+\end{table}

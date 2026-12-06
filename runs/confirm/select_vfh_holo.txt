@@ -1,0 +1,11 @@
+inside  holo  g=0.03   vfh3d-bdbc04f61b tie=1 degenerate=False
+inside  holo  g=0.045  vfh3d-bdbc04f61b tie=1 degenerate=False
+inside  holo  g=0.06   vfh3d-b8d5bb38fc tie=1 degenerate=False
+inside  holo  g=0.08   vfh3d-2b5489fa34 tie=1 degenerate=False
+inside  holo  g=0.1    vfh3d-2b5489fa34 tie=1 degenerate=False
+inside  holo  g=0.15   vfh3d-9973690a28 tie=1 degenerate=False
+inside  holo  g=0.2    vfh3d-71ff46ede9 tie=1 degenerate=False
+outside holo  g=0.0    vfh3d-71ff46ede9 tie=24 degenerate=False
+outside holo  g=0.03   vfh3d-96da747de4 tie=1 degenerate=False
+outside holo  g=0.1    vfh3d-4355e62c6f tie=1 degenerate=False
+eval jobs 390

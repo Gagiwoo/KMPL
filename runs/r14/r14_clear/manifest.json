@@ -1,0 +1,393 @@
+{
+ "densities": [
+  0.06,
+  0.1,
+  0.15
+ ],
+ "git_commit": "8b69bb5498bf37c53d18b993c9285df6ff38f934",
+ "methods": {
+  "r14_clear/kmpl_clear": [
+   {
+    "cfg_id": "clear_geom",
+    "params": {
+     "clearance": 0.013148795220223164
+    }
+   }
+  ]
+ },
+ "n_jobs": 180,
+ "plan": {
+  "max_steps": 700,
+  "name": "r14_clear",
+  "sense_radius": 30.0,
+  "stages": [
+   {
+    "cfgs": [
+     {
+      "cfg_id": "clear_geom",
+      "params": {
+       "clearance": 0.013148795220223164
+      }
+     }
+    ],
+    "dyn": [
+     "R15"
+    ],
+    "gamma": [
+     0.06
+    ],
+    "method": "kmpl_clear",
+    "mission_sets": [
+     "inside_cluster_strong"
+    ],
+    "seeds": [
+     5001,
+     5002,
+     5003,
+     5004,
+     5005,
+     5006,
+     5007,
+     5008,
+     5009,
+     5010,
+     5011,
+     5012,
+     5013,
+     5014,
+     5015,
+     5016,
+     5017,
+     5018,
+     5019,
+     5020,
+     5021,
+     5022,
+     5023,
+     5024,
+     5025,
+     5026,
+     5027,
+     5028,
+     5029,
+     5030
+    ],
+    "stage": "r14_clear"
+   },
+   {
+    "cfgs": [
+     {
+      "cfg_id": "clear_geom",
+      "params": {
+       "clearance": 0.013148795220223164
+      }
+     }
+    ],
+    "dyn": [
+     "R15"
+    ],
+    "gamma": [
+     0.1
+    ],
+    "method": "kmpl_clear",
+    "mission_sets": [
+     "inside_cluster_strong"
+    ],
+    "seeds": [
+     5001,
+     5002,
+     5003,
+     5004,
+     5005,
+     5006,
+     5007,
+     5008,
+     5009,
+     5010,
+     5011,
+     5012,
+     5013,
+     5014,
+     5015,
+     5016,
+     5017,
+     5018,
+     5019,
+     5020,
+     5021,
+     5022,
+     5023,
+     5024,
+     5025,
+     5026,
+     5027,
+     5028,
+     5029,
+     5030
+    ],
+    "stage": "r14_clear"
+   },
+   {
+    "cfgs": [
+     {
+      "cfg_id": "clear_geom",
+      "params": {
+       "clearance": 0.013148795220223164
+      }
+     }
+    ],
+    "dyn": [
+     "R15"
+    ],
+    "gamma": [
+     0.15
+    ],
+    "method": "kmpl_clear",
+    "mission_sets": [
+     "inside_cluster_strong"
+    ],
+    "seeds": [
+     5001,
+     5002,
+     5003,
+     5004,
+     5005,
+     5006,
+     5007,
+     5008,
+     5009,
+     5010,
+     5011,
+     5012,
+     5013,
+     5014,
+     5015,
+     5016,
+     5017,
+     5018,
+     5019,
+     5020,
+     5021,
+     5022,
+     5023,
+     5024,
+     5025,
+     5026,
+     5027,
+     5028,
+     5029,
+     5030
+    ],
+    "stage": "r14_clear"
+   },
+   {
+    "cfgs": [
+     {
+      "cfg_id": "clear_geom",
+      "params": {
+       "clearance": 0.013148795220223164
+      }
+     }
+    ],
+    "dyn": [
+     "R30"
+    ],
+    "gamma": [
+     0.06
+    ],
+    "method": "kmpl_clear",
+    "mission_sets": [
+     "inside_cluster_strong"
+    ],
+    "seeds": [
+     5001,
+     5002,
+     5003,
+     5004,
+     5005,
+     5006,
+     5007,
+     5008,
+     5009,
+     5010,
+     5011,
+     5012,
+     5013,
+     5014,
+     5015,
+     5016,
+     5017,
+     5018,
+     5019,
+     5020,
+     5021,
+     5022,
+     5023,
+     5024,
+     5025,
+     5026,
+     5027,
+     5028,
+     5029,
+     5030
+    ],
+    "stage": "r14_clear"
+   },
+   {
+    "cfgs": [
+     {
+      "cfg_id": "clear_geom",
+      "params": {
+       "clearance": 0.013148795220223164
+      }
+     }
+    ],
+    "dyn": [
+     "R30"
+    ],
+    "gamma": [
+     0.1
+    ],
+    "method": "kmpl_clear",
+    "mission_sets": [
+     "inside_cluster_strong"
+    ],
+    "seeds": [
+     5001,
+     5002,
+     5003,
+     5004,
+     5005,
+     5006,
+     5007,
+     5008,
+     5009,
+     5010,
+     5011,
+     5012,
+     5013,
+     5014,
+     5015,
+     5016,
+     5017,
+     5018,
+     5019,
+     5020,
+     5021,
+     5022,
+     5023,
+     5024,
+     5025,
+     5026,
+     5027,
+     5028,
+     5029,
+     5030
+    ],
+    "stage": "r14_clear"
+   },
+   {
+    "cfgs": [
+     {
+      "cfg_id": "clear_geom",
+      "params": {
+       "clearance": 0.013148795220223164
+      }
+     }
+    ],
+    "dyn": [
+     "R30"
+    ],
+    "gamma": [
+     0.15
+    ],
+    "method": "kmpl_clear",
+    "mission_sets": [
+     "inside_cluster_strong"
+    ],
+    "seeds": [
+     5001,
+     5002,
+     5003,
+     5004,
+     5005,
+     5006,
+     5007,
+     5008,
+     5009,
+     5010,
+     5011,
+     5012,
+     5013,
+     5014,
+     5015,
+     5016,
+     5017,
+     5018,
+     5019,
+     5020,
+     5021,
+     5022,
+     5023,
+     5024,
+     5025,
+     5026,
+     5027,
+     5028,
+     5029,
+     5030
+    ],
+    "stage": "r14_clear"
+   }
+  ]
+ },
+ "schema": 1,
+ "seeds": [
+  5001,
+  5002,
+  5003,
+  5004,
+  5005,
+  5006,
+  5007,
+  5008,
+  5009,
+  5010,
+  5011,
+  5012,
+  5013,
+  5014,
+  5015,
+  5016,
+  5017,
+  5018,
+  5019,
+  5020,
+  5021,
+  5022,
+  5023,
+  5024,
+  5025,
+  5026,
+  5027,
+  5028,
+  5029,
+  5030
+ ],
+ "source_sha256": {
+  "algorithms/kinodynamic_planner.py": "277815e439bf07c77e0f1ccd5716f244c3ea7f0d5f8cc8cc0917f3e4ffb969dc",
+  "scripts/exp_full_grid.py": "6431ef6acc7c4c76d1ce713692a70ea08910a772aee7ef7077da29c268958c55",
+  "scripts/nonholo_gate_N1.py": "cc0f083aed709d477519d08d0eac791d75c6123192ea9c5a349ee0a2cbba7961",
+  "scripts/pilot_3d_solvability.py": "804d1ebabda2f73caf3fb96195399bd220131af4daa3117b601ea0c1e446b1d9",
+  "validation_r10/__init__.py": "c9e7bb9bea36f4c374aa6d95c295bd4d14d608c1dbb86db9c94a7b0a63f1e4bb",
+  "validation_r10/engine.py": "9ee9d50c20fe68cf0b326cc78d31a7314d5273d0ca1cc954135540d876e92859",
+  "validation_r10/plans.py": "f011e238a5c20ac9baf4aadfdca98d65b904f040b4de0ab0dbca49d469cd6327",
+  "validation_r10/policies.py": "2b2d10daf5eed798771f7dd23e4e30dd4dd1260afcc638aeae5e5b5694acde0d",
+  "validation_r10/runner.py": "21488c6221d0075bf172ababf1a805a3d074c469bbc2bf73909919799788906f",
+  "validation_r10/scenes.py": "28d408a5c90f4a2c495217894716c298d575c6e63c15eee0d6479dfe19b650a9",
+  "validation_r8/engine.py": "779e68d46121911c9a7a9af93ad762c34af0224ff70ba5fe7802cf0770c28828",
+  "validation_r8/transition.py": "7edaf1e443c816cc37a64d2802c1d8af6b9a0367dc5a6e3e24b98b9b1f7faf0b",
+  "validation_r9/engine.py": "815a7d322b0c90331a587824f064dd499d6c2b70563018a5c0f9c5303dc28dfd",
+  "validation_r9_aux/wall_apf.py": "d0e965ff7482de0a28122284bedaf89250f4b2b507955493f5cd3025b2837088"
+ }
+}

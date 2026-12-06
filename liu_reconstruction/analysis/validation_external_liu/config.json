@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "contract": "liu-partial-reconstruction-v1",
+  "world_bounds": [-1.0, 1.0],
+  "radii": {"uav": 0.02, "obstacle": 0.12, "goal": 0.13},
+  "n_uav": 5,
+  "obstacles": {"S1": 25, "S2": 30},
+  "scenario_labels": {
+    "S1": "published random-obstacle family",
+    "S2": "inferred structured central-obstacle/opposite-side family"
+  },
+  "max_steps": 100,
+  "seeds": {"start": 0, "stop_exclusive": 100},
+  "reported_apf_sr_percent": {"S1": 78.79, "S2": 52.0},
+  "reported_metric_note": "The paper's success-rate denominator is textually ambiguous; compare both per-UAV and all-reached episode rates without claiming either is exact.",
+  "terminated_agent_handling": "Reached or failed UAVs remain static, remain sensed as peers, and remain present for peer-contact checks; their terminal outcomes do not change.",
+  "settings": [
+    {
+      "id": "canonical",
+      "changed_from_canonical": "none",
+      "v_step": 0.02,
+      "rho_goal": 2.0,
+      "rho_obstacle": 0.24,
+      "rho_peer": 0.04,
+      "k_att": 1.0,
+      "k_rep": 1.0,
+      "k_inter": 1.0,
+      "attraction_direction": "semantic_toward_goal"
+    },
+    {
+      "id": "oat_v_step_0p01",
+      "changed_from_canonical": "v_step=0.01",
+      "v_step": 0.01,
+      "rho_goal": 2.0,
+      "rho_obstacle": 0.24,
+      "rho_peer": 0.04,
+      "k_att": 1.0,
+      "k_rep": 1.0,
+      "k_inter": 1.0,
+      "attraction_direction": "semantic_toward_goal"
+    },
+    {
+      "id": "oat_rho_goal_1p0",
+      "changed_from_canonical": "rho_goal=1.0",
+      "v_step": 0.02,
+      "rho_goal": 1.0,
+      "rho_obstacle": 0.24,
+      "rho_peer": 0.04,
+      "k_att": 1.0,
+      "k_rep": 1.0,
+      "k_inter": 1.0,
+      "attraction_direction": "semantic_toward_goal"
+    },
+    {
+      "id": "oat_rho_obstacle_0p36",
+      "changed_from_canonical": "rho_obstacle=0.36",
+      "v_step": 0.02,
+      "rho_goal": 2.0,
+      "rho_obstacle": 0.36,
+      "rho_peer": 0.04,
+      "k_att": 1.0,
+      "k_rep": 1.0,
+      "k_inter": 1.0,
+      "attraction_direction": "semantic_toward_goal"
+    },
+    {
+      "id": "oat_rho_peer_0p08",
+      "changed_from_canonical": "rho_peer=0.08",
+      "v_step": 0.02,
+      "rho_goal": 2.0,
+      "rho_obstacle": 0.24,
+      "rho_peer": 0.08,
+      "k_att": 1.0,
+      "k_rep": 1.0,
+      "k_inter": 1.0,
+      "attraction_direction": "semantic_toward_goal"
+    },
+    {
+      "id": "oat_gains_1_0p5_0p5",
+      "changed_from_canonical": "gains=(1,0.5,0.5)",
+      "v_step": 0.02,
+      "rho_goal": 2.0,
+      "rho_obstacle": 0.24,
+      "rho_peer": 0.04,
+      "k_att": 1.0,
+      "k_rep": 0.5,
+      "k_inter": 0.5,
+      "attraction_direction": "semantic_toward_goal"
+    },
+    {
+      "id": "oat_gains_0p5_1_1",
+      "changed_from_canonical": "gains=(0.5,1,1)",
+      "v_step": 0.02,
+      "rho_goal": 2.0,
+      "rho_obstacle": 0.24,
+      "rho_peer": 0.04,
+      "k_att": 0.5,
+      "k_rep": 1.0,
+      "k_inter": 1.0,
+      "attraction_direction": "semantic_toward_goal"
+    },
+    {
+      "id": "oat_literal_eq6_sign",
+      "changed_from_canonical": "attraction_direction=literal_away_from_goal",
+      "v_step": 0.02,
+      "rho_goal": 2.0,
+      "rho_obstacle": 0.24,
+      "rho_peer": 0.04,
+      "k_att": 1.0,
+      "k_rep": 1.0,
+      "k_inter": 1.0,
+      "attraction_direction": "literal_away_from_goal"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+\begin{table}[H]
+\caption{Contact-free reach under the sampled and segment contact rules with no margin for any method (inside missions, 30 evaluation seeds).}
+\label{tab:contact-rules}
+\centering
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+& & \multicolumn{2}{c}{KMPL} & VFH+ & Surface APF \\ \cmidrule(lr){3-4}
+$R_{\min}$ (m) & $\gamma$ & sampled & segment & segment & segment \\
+\midrule
+Holonomic & 0.06 & 0.960 & 0.802 & 0.904 & 0.820 \\
+ & 0.08 & 0.938 & 0.762 & 0.873 & 0.662 \\
+ & 0.10 & 0.924 & 0.744 & 0.820 & 0.613 \\
+ & 0.15 & 0.864 & 0.607 & 0.722 & 0.287 \\
+ & 0.20 & 0.796 & 0.498 & 0.662 & 0.122 \\
+\midrule
+7.5 & 0.06 & 0.980 & 0.869 & 0.973 & 0.822 \\
+ & 0.08 & 0.967 & 0.844 & 0.973 & 0.762 \\
+ & 0.10 & 0.962 & 0.811 & 0.971 & 0.624 \\
+ & 0.15 & 0.920 & 0.744 & 0.884 & 0.456 \\
+ & 0.20 & 0.869 & 0.671 & 0.778 & 0.284 \\
+\midrule
+14.6 & 0.06 & 0.940 & 0.827 & 0.933 & 0.720 \\
+ & 0.08 & 0.913 & 0.778 & 0.900 & 0.593 \\
+ & 0.10 & 0.909 & 0.736 & 0.864 & 0.513 \\
+ & 0.15 & 0.842 & 0.620 & 0.756 & 0.249 \\
+ & 0.20 & 0.767 & 0.498 & 0.529 & 0.122 \\
+\midrule
+30 & 0.06 & 0.918 & 0.720 & 0.740 & 0.522 \\
+ & 0.08 & 0.873 & 0.640 & 0.642 & 0.400 \\
+ & 0.10 & 0.844 & 0.578 & 0.538 & 0.318 \\
+ & 0.15 & 0.684 & 0.380 & 0.331 & 0.138 \\
+ & 0.20 & 0.522 & 0.251 & 0.233 & 0.053 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+The segment rule was added after the evaluation and is post hoc. Table~\ref{tab:equal-margin} gives the reach when every method receives the margin of Equation~\eqref{eq:margin}. For VFH+ and the surface-distance APF the two rules differed by at most 0.01.
+\end{flushleft}
+\end{table}

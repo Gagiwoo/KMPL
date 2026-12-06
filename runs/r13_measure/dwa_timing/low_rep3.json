@@ -1,0 +1,257 @@
+{
+ "script": "r13_decision_timing.py",
+ "cpu_load_before": 4.2,
+ "cpu_load_after": 5.4,
+ "note": "single process; decision = policy.act call; KMPL/DWA include their rollouts",
+ "rows": [
+  {
+   "method": "kmpl",
+   "cfg_id": "frozen",
+   "params": {},
+   "dyn": "R30",
+   "gamma": 0.03,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 11510,
+   "mean_ms": 32.40519181581234,
+   "median_ms": 33.188649999999996,
+   "p95_ms": 36.86285,
+   "p99_ms": 40.452693,
+   "max_ms": 52.7146,
+   "frac_over_100ms": 0.0,
+   "cpu_mean_ms": 32.39167028670721,
+   "wall_over_cpu": 1.00041743846444,
+   "n_loc_mean": 1.6738488271068637,
+   "n_loc_p95": 4.0,
+   "first_call_ms": 33.7986,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 139,
+   "before_first_contact": {
+    "n_decisions": 11371,
+    "mean_ms": 32.429771040365836,
+    "median_ms": 33.1966,
+    "p95_ms": 36.8701,
+    "p99_ms": 40.45305,
+    "max_ms": 52.7146,
+    "frac_over_100ms": 0.0
+   }
+  },
+  {
+   "method": "surface_apf",
+   "cfg_id": "surface_apf-ffed9c5409",
+   "params": {
+    "eta": 64.0,
+    "k_rot": 1024.0,
+    "k_wall": 64.0,
+    "kappa": 16.0,
+    "rho0": 20.5,
+    "rho_wall": 20.0
+   },
+   "dyn": "R30",
+   "gamma": 0.03,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 11377,
+   "mean_ms": 0.13229077964313968,
+   "median_ms": 0.1468,
+   "p95_ms": 0.2429,
+   "p99_ms": 0.29014799999999996,
+   "max_ms": 0.4686,
+   "frac_over_100ms": 0.0,
+   "cpu_mean_ms": 0.1538191087281357,
+   "wall_over_cpu": 0.8600412571428572,
+   "n_loc_mean": 1.6844510855234245,
+   "n_loc_p95": 4.0,
+   "first_call_ms": 0.1975,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 40,
+   "before_first_contact": {
+    "n_decisions": 11337,
+    "mean_ms": 0.13207812472435387,
+    "median_ms": 0.1468,
+    "p95_ms": 0.24281999999999987,
+    "p99_ms": 0.29006399999999993,
+    "max_ms": 0.4686,
+    "frac_over_100ms": 0.0
+   }
+  },
+  {
+   "method": "vfh3d",
+   "cfg_id": "vfh3d-a8cbcd5fe3",
+   "params": {
+    "margin": 0.0,
+    "mu": [
+     5.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 0,
+    "tau_high": 0.1,
+    "tau_ratio": 0.8,
+    "turn_mask": "horizontal",
+    "wall_mode": "arc"
+   },
+   "dyn": "R30",
+   "gamma": 0.03,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 12412,
+   "mean_ms": 1.5802353770544635,
+   "median_ms": 0.74655,
+   "p95_ms": 5.535435,
+   "p99_ms": 5.903470999999998,
+   "max_ms": 10.4046,
+   "frac_over_100ms": 0.0,
+   "cpu_mean_ms": 1.5559539155655817,
+   "wall_over_cpu": 1.0156055145631069,
+   "n_loc_mean": 1.6813567515307766,
+   "n_loc_p95": 4.0,
+   "first_call_ms": 0.9636,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 764,
+   "before_first_contact": {
+    "n_decisions": 11648,
+    "mean_ms": 1.4573539148351646,
+    "median_ms": 0.7331,
+    "p95_ms": 5.48686,
+    "p99_ms": 5.8515060000000005,
+    "max_ms": 10.4046,
+    "frac_over_100ms": 0.0
+   }
+  },
+  {
+   "method": "dwa",
+   "cfg_id": "dwa-147dca48e6",
+   "params": {
+    "speeds": [
+     6.0,
+     10.0
+    ],
+    "weights": [
+     0.7,
+     0.2,
+     0.1
+    ]
+   },
+   "dyn": "R30",
+   "gamma": 0.03,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 12435,
+   "mean_ms": 71.49539789304382,
+   "median_ms": 71.9132,
+   "p95_ms": 80.66655999999999,
+   "p99_ms": 87.120212,
+   "max_ms": 108.1153,
+   "frac_over_100ms": 0.0004825090470446321,
+   "cpu_mean_ms": 71.46536992360274,
+   "wall_over_cpu": 1.0004201751068131,
+   "n_loc_mean": 1.5852030558906314,
+   "n_loc_p95": 4.0,
+   "first_call_ms": 72.6083,
+   "matches_record": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 0,
+   "before_first_contact": {
+    "n_decisions": 12435,
+    "mean_ms": 71.49539789304382,
+    "median_ms": 71.9132,
+    "p95_ms": 80.66655999999999,
+    "p99_ms": 87.120212,
+    "max_ms": 108.1153,
+    "frac_over_100ms": 0.0004825090470446321
+   }
+  },
+  {
+   "method": "kmpl_k75",
+   "cfg_id": "frozen_k75",
+   "params": {},
+   "dyn": "R30",
+   "gamma": 0.03,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 11506,
+   "mean_ms": 159.7509368242656,
+   "median_ms": 165.3961,
+   "p95_ms": 176.53342500000002,
+   "p99_ms": 187.395895,
+   "max_ms": 224.0047,
+   "frac_over_100ms": 0.9786198505127759,
+   "cpu_mean_ms": 159.6096601772988,
+   "wall_over_cpu": 1.000885138448449,
+   "n_loc_mean": 1.6833825830001738,
+   "n_loc_p95": 4.0,
+   "first_call_ms": 167.9493,
+   "matches_record": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 3,
+   "before_first_contact": {
+    "n_decisions": 11503,
+    "mean_ms": 159.79018154394507,
+    "median_ms": 165.3989,
+    "p95_ms": 176.53617,
+    "p99_ms": 187.39649799999998,
+    "max_ms": 224.0047,
+    "frac_over_100ms": 0.9788750760671129
+   }
+  }
+ ]
+}

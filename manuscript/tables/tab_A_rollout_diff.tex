@@ -1,0 +1,51 @@
+\begin{table}[H]
+\caption{Paired differences from KMPL for the three rollout variants under the sampled rule, and the difference between speed sampling and the 75-direction grid (two-sided sign-flip permutation test, Holm-adjusted).}
+\label{tab:A-rollout-diff}
+\centering
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllcc@{}}
+\toprule
+$R_{\min}$ (m) & $\gamma$ & Comparison & Difference [95\% CI] & $p_{\mathrm{Holm}}$ \\
+\midrule
+14.6 & 0.06 & DWA with fixed speed $-$ KMPL & $-$0.044 [$-$0.067, $-$0.022] & 0.011 \\
+ & & DWA with speed sampling $-$ KMPL & +0.016 [$-$0.004, 0.033] & 1.000 \\
+ & & KMPL with 75 directions $-$ KMPL & +0.020 [0.009, 0.031] & 0.060 \\
+ & & DWA with speed sampling $-$ 75 directions & $-$0.004 [$-$0.020, 0.011] & 0.798 \\
+ & & DWA with speed sampling $-$ DWA with fixed speed$^{a}$ & +0.060 [0.038, 0.084] & $<$0.001 \\
+\midrule
+14.6 & 0.10 & DWA with fixed speed $-$ KMPL & $-$0.018 [$-$0.040, 0.002] & 1.000 \\
+ & & DWA with speed sampling $-$ KMPL & +0.031 [0.013, 0.049] & 0.068 \\
+ & & KMPL with 75 directions $-$ KMPL & +0.016 [0.002, 0.029] & 0.652 \\
+ & & DWA with speed sampling $-$ 75 directions & +0.016 [0.000, 0.033] & 0.435 \\
+ & & DWA with speed sampling $-$ DWA with fixed speed$^{a}$ & +0.049 [0.027, 0.071] & 0.001 \\
+\midrule
+14.6 & 0.15 & DWA with fixed speed $-$ KMPL & $-$0.033 [$-$0.062, $-$0.007] & 0.493 \\
+ & & DWA with speed sampling $-$ KMPL & +0.036 [0.009, 0.062] & 0.307 \\
+ & & KMPL with 75 directions $-$ KMPL & +0.018 [0.000, 0.036] & 1.000 \\
+ & & DWA with speed sampling $-$ 75 directions & +0.018 [$-$0.007, 0.044] & 0.547 \\
+ & & DWA with speed sampling $-$ DWA with fixed speed$^{a}$ & +0.069 [0.042, 0.096] & $<$0.001 \\
+\midrule
+14.6 & 0.20 & DWA with fixed speed $-$ KMPL & $-$0.013 [$-$0.036, 0.009] & 1.000 \\
+ & & DWA with speed sampling $-$ KMPL & +0.038 [0.009, 0.064] & 0.310 \\
+ & & KMPL with 75 directions $-$ KMPL & 0.000 [$-$0.022, 0.022] & 1.000 \\
+ & & DWA with speed sampling $-$ 75 directions & +0.038 [0.016, 0.062] & 0.038 \\
+ & & DWA with speed sampling $-$ DWA with fixed speed$^{a}$ & +0.051 [0.027, 0.076] & 0.001 \\
+\midrule
+30 & 0.10 & DWA with fixed speed $-$ KMPL & +0.002 [$-$0.013, 0.020] & 1.000 \\
+ & & DWA with speed sampling $-$ KMPL & +0.042 [0.016, 0.069] & 0.130 \\
+ & & KMPL with 75 directions $-$ KMPL & +0.013 [$-$0.004, 0.029] & 1.000 \\
+ & & DWA with speed sampling $-$ 75 directions & +0.029 [0.002, 0.053] & 0.229 \\
+ & & DWA with speed sampling $-$ DWA with fixed speed$^{a}$ & +0.040 [0.013, 0.067] & 0.012 \\
+\midrule
+30 & 0.15 & DWA with fixed speed $-$ KMPL & +0.016 [$-$0.013, 0.042] & 1.000 \\
+ & & DWA with speed sampling $-$ KMPL & +0.109 [0.073, 0.144] & $<$0.001 \\
+ & & KMPL with 75 directions $-$ KMPL & +0.018 [$-$0.007, 0.042] & 1.000 \\
+ & & DWA with speed sampling $-$ 75 directions & +0.091 [0.058, 0.124] & $<$0.001 \\
+ & & DWA with speed sampling $-$ DWA with fixed speed$^{a}$ & +0.093 [0.060, 0.127] & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+Holm adjustment over the 18 comparisons with KMPL and, separately, over the six comparisons of speed sampling with the 75-direction grid. $^{a}$The contrast between the two DWA variants was not in the analysis plan (post hoc; Holm adjustment over its six cells). At $R_{\min}=14.6$ m and $\gamma=0.10$ the two variants also differ in their selected weights. The speed-sampling variant uses 30 rollouts per decision and the fixed-speed variant 15, so this contrast also changes the number of rollouts.
+\end{flushleft}
+\end{table}

@@ -1,0 +1,713 @@
+{
+ "script": "r10_confirm_edge_check.py",
+ "tune_plan": "<runs>/confirm/conf_tune_center_wall_plan.json",
+ "axes": {
+  "eta": [
+   2.0,
+   4.0,
+   8.0,
+   16.0,
+   32.0,
+   64.0
+  ],
+  "k_rot": [
+   0.5
+  ],
+  "k_wall": [
+   0.0,
+   0.5,
+   1.0,
+   2.0,
+   4.0,
+   8.0,
+   16.0,
+   32.0,
+   64.0,
+   128.0,
+   256.0
+  ],
+  "repulsion": [
+   "center"
+  ],
+  "rho0": [
+   12.0,
+   25.0,
+   40.0
+  ],
+  "rho_wall": [
+   20.0
+  ]
+ },
+ "rows": [
+  {
+   "mission_set": "inside",
+   "dyn": "R15",
+   "gamma": 0.03,
+   "cfg_id": "surface_apf-69142d8941",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 4.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R15",
+   "gamma": 0.045,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R15",
+   "gamma": 0.06,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R15",
+   "gamma": 0.08,
+   "cfg_id": "surface_apf-93e84bfae0",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 16.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R15",
+   "gamma": 0.1,
+   "cfg_id": "surface_apf-93e84bfae0",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 16.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R15",
+   "gamma": 0.15,
+   "cfg_id": "surface_apf-69142d8941",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 4.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R15",
+   "gamma": 0.2,
+   "cfg_id": "surface_apf-7a39b8643a",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 16.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R30",
+   "gamma": 0.03,
+   "cfg_id": "surface_apf-3dfbbf7207",
+   "params": {
+    "eta": 8.0,
+    "k_rot": 0.5,
+    "k_wall": 32.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R30",
+   "gamma": 0.045,
+   "cfg_id": "surface_apf-a38bf6f284",
+   "params": {
+    "eta": 8.0,
+    "k_rot": 0.5,
+    "k_wall": 2.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R30",
+   "gamma": 0.06,
+   "cfg_id": "surface_apf-a38bf6f284",
+   "params": {
+    "eta": 8.0,
+    "k_rot": 0.5,
+    "k_wall": 2.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R30",
+   "gamma": 0.08,
+   "cfg_id": "surface_apf-a38bf6f284",
+   "params": {
+    "eta": 8.0,
+    "k_rot": 0.5,
+    "k_wall": 2.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R30",
+   "gamma": 0.1,
+   "cfg_id": "surface_apf-a92157efb4",
+   "params": {
+    "eta": 8.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R30",
+   "gamma": 0.15,
+   "cfg_id": "surface_apf-a38bf6f284",
+   "params": {
+    "eta": 8.0,
+    "k_rot": 0.5,
+    "k_wall": 2.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R30",
+   "gamma": 0.2,
+   "cfg_id": "surface_apf-340388703b",
+   "params": {
+    "eta": 4.0,
+    "k_rot": 0.5,
+    "k_wall": 1.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R7.5",
+   "gamma": 0.03,
+   "cfg_id": "surface_apf-3d2a1ba654",
+   "params": {
+    "eta": 64.0,
+    "k_rot": 0.5,
+    "k_wall": 64.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": [
+    [
+     "eta",
+     "max"
+    ]
+   ]
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R7.5",
+   "gamma": 0.045,
+   "cfg_id": "surface_apf-42d67aca65",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 32.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R7.5",
+   "gamma": 0.06,
+   "cfg_id": "surface_apf-e92f7cd070",
+   "params": {
+    "eta": 64.0,
+    "k_rot": 0.5,
+    "k_wall": 16.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": [
+    [
+     "eta",
+     "max"
+    ]
+   ]
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R7.5",
+   "gamma": 0.08,
+   "cfg_id": "surface_apf-42d67aca65",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 32.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R7.5",
+   "gamma": 0.1,
+   "cfg_id": "surface_apf-42d67aca65",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 32.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R7.5",
+   "gamma": 0.15,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "R7.5",
+   "gamma": 0.2,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.03,
+   "cfg_id": "surface_apf-a165158167",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 4.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.045,
+   "cfg_id": "surface_apf-a165158167",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 4.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.06,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.08,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.1,
+   "cfg_id": "surface_apf-a165158167",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 4.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.15,
+   "cfg_id": "surface_apf-a165158167",
+   "params": {
+    "eta": 16.0,
+    "k_rot": 0.5,
+    "k_wall": 4.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.2,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R15",
+   "gamma": 0.0,
+   "cfg_id": "surface_apf-5692bd2245",
+   "params": {
+    "eta": 64.0,
+    "k_rot": 0.5,
+    "k_wall": 256.0,
+    "repulsion": "center",
+    "rho0": 12.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 3,
+   "open_edge": [
+    [
+     "eta",
+     "max"
+    ],
+    [
+     "k_wall",
+     "max"
+    ]
+   ]
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R15",
+   "gamma": 0.03,
+   "cfg_id": "surface_apf-494c6aa26e",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 32.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R15",
+   "gamma": 0.1,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R30",
+   "gamma": 0.0,
+   "cfg_id": "surface_apf-5692bd2245",
+   "params": {
+    "eta": 64.0,
+    "k_rot": 0.5,
+    "k_wall": 256.0,
+    "repulsion": "center",
+    "rho0": 12.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 3,
+   "open_edge": [
+    [
+     "eta",
+     "max"
+    ],
+    [
+     "k_wall",
+     "max"
+    ]
+   ]
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R30",
+   "gamma": 0.03,
+   "cfg_id": "surface_apf-a38bf6f284",
+   "params": {
+    "eta": 8.0,
+    "k_rot": 0.5,
+    "k_wall": 2.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R30",
+   "gamma": 0.1,
+   "cfg_id": "surface_apf-00a546bb11",
+   "params": {
+    "eta": 4.0,
+    "k_rot": 0.5,
+    "k_wall": 4.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R7.5",
+   "gamma": 0.0,
+   "cfg_id": "surface_apf-97f5b8290e",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 128.0,
+    "repulsion": "center",
+    "rho0": 12.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 3,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R7.5",
+   "gamma": 0.03,
+   "cfg_id": "surface_apf-494c6aa26e",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 32.0,
+    "repulsion": "center",
+    "rho0": 40.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "R7.5",
+   "gamma": 0.1,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "holo",
+   "gamma": 0.0,
+   "cfg_id": "surface_apf-aa73157e92",
+   "params": {
+    "eta": 4.0,
+    "k_rot": 0.5,
+    "k_wall": 16.0,
+    "repulsion": "center",
+    "rho0": 12.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 9,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "holo",
+   "gamma": 0.03,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "holo",
+   "gamma": 0.1,
+   "cfg_id": "surface_apf-c83b38b29b",
+   "params": {
+    "eta": 32.0,
+    "k_rot": 0.5,
+    "k_wall": 8.0,
+    "repulsion": "center",
+    "rho0": 25.0,
+    "rho_wall": 20.0
+   },
+   "n_tied": 1,
+   "open_edge": []
+  }
+ ],
+ "n_cells": 40,
+ "n_open_edge": 4
+}

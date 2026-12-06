@@ -1,0 +1,150 @@
+{
+ "script": "r15_astar_summary.py",
+ "not_available": [],
+ "rows": [
+  {
+   "dyn": "R30",
+   "gamma": 0.15,
+   "missions": 450,
+   "certified": 348,
+   "uncertified": 102,
+   "by_method": {
+    "KMPL": {
+     "failed": 142,
+     "failed_with_certified_path": 51
+    },
+    "VFH+": {
+     "failed": 301,
+     "failed_with_certified_path": 204
+    },
+    "surface_APF": {
+     "failed": 388,
+     "failed_with_certified_path": 287
+    }
+   },
+   "uncertified_all_five_contact_within_2s": 84,
+   "uncertified_kmpl_reached": 11,
+   "certified_segment_contact_free": 309
+  },
+  {
+   "dyn": "R30",
+   "gamma": 0.2,
+   "missions": 450,
+   "certified": 306,
+   "uncertified": 144,
+   "by_method": {
+    "KMPL": {
+     "failed": 215,
+     "failed_with_certified_path": 90
+    },
+    "VFH+": {
+     "failed": 345,
+     "failed_with_certified_path": 206
+    },
+    "surface_APF": {
+     "failed": 426,
+     "failed_with_certified_path": 282
+    }
+   },
+   "uncertified_all_five_contact_within_2s": 109,
+   "uncertified_kmpl_reached": 19,
+   "certified_segment_contact_free": 264
+  },
+  {
+   "dyn": "R15",
+   "gamma": 0.15,
+   "missions": 450,
+   "certified": 401,
+   "uncertified": 49,
+   "by_method": {
+    "KMPL": {
+     "failed": 71,
+     "failed_with_certified_path": 24
+    },
+    "VFH+": {
+     "failed": 110,
+     "failed_with_certified_path": 61
+    },
+    "surface_APF": {
+     "failed": 338,
+     "failed_with_certified_path": 289
+    }
+   },
+   "uncertified_all_five_contact_within_2s": 47,
+   "uncertified_kmpl_reached": 2,
+   "certified_segment_contact_free": 367
+  },
+  {
+   "dyn": "R15",
+   "gamma": 0.2,
+   "missions": 450,
+   "certified": 386,
+   "uncertified": 64,
+   "by_method": {
+    "KMPL": {
+     "failed": 105,
+     "failed_with_certified_path": 45
+    },
+    "VFH+": {
+     "failed": 211,
+     "failed_with_certified_path": 147
+    },
+    "surface_APF": {
+     "failed": 395,
+     "failed_with_certified_path": 331
+    }
+   },
+   "uncertified_all_five_contact_within_2s": 59,
+   "uncertified_kmpl_reached": 4,
+   "certified_segment_contact_free": 340
+  },
+  {
+   "dyn": "R7.5",
+   "gamma": 0.15,
+   "missions": 450,
+   "certified": 426,
+   "uncertified": 24,
+   "by_method": {
+    "KMPL": {
+     "failed": 36,
+     "failed_with_certified_path": 12
+    },
+    "VFH+": {
+     "failed": 52,
+     "failed_with_certified_path": 29
+    },
+    "surface_APF": {
+     "failed": 244,
+     "failed_with_certified_path": 220
+    }
+   },
+   "uncertified_all_five_contact_within_2s": 22,
+   "uncertified_kmpl_reached": 0,
+   "certified_segment_contact_free": 398
+  },
+  {
+   "dyn": "R7.5",
+   "gamma": 0.2,
+   "missions": 450,
+   "certified": 417,
+   "uncertified": 33,
+   "by_method": {
+    "KMPL": {
+     "failed": 59,
+     "failed_with_certified_path": 26
+    },
+    "VFH+": {
+     "failed": 100,
+     "failed_with_certified_path": 70
+    },
+    "surface_APF": {
+     "failed": 322,
+     "failed_with_certified_path": 289
+    }
+   },
+   "uncertified_all_five_contact_within_2s": 28,
+   "uncertified_kmpl_reached": 0,
+   "certified_segment_contact_free": 366
+  }
+ ]
+}

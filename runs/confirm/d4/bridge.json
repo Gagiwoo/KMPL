@@ -1,0 +1,228 @@
+{
+ "script": "r10_timing_bridge.py",
+ "cpu_load_before": 4.7,
+ "cpu_load_after": 6.5,
+ "idle_ok": true,
+ "machine": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+ "platform": "Windows-10-10.0.19045-SP0",
+ "python": "3.13.5",
+ "numpy": "2.2.6",
+ "n_obstacles_total": 233,
+ "n_obstacles_within_30m": 5,
+ "state": "bench_timing_single_session.scene(): seed 7, gamma 0.10, UAV 0 (B: velocity projected to the climb limit)",
+ "rows": [
+  {
+   "method": "A_old_code_old_protocol",
+   "ms_mean": 10.99052747999473,
+   "ms_std": 0.13845693995959693,
+   "runs": 25,
+   "calls_per_run": 300
+  },
+  {
+   "method": "A_m_old_code_visible_obstacles",
+   "ms_mean": 10.081654706667178,
+   "ms_std": 0.17855857969647684,
+   "runs": 25,
+   "calls_per_run": 300
+  },
+  {
+   "method": "B_new_code_old_protocol",
+   "ms_mean": 26.186874333342224,
+   "ms_std": 0.16478190553437033,
+   "runs": 25,
+   "calls_per_run": 300
+  },
+  {
+   "method": "B_states_new_code_in_episode_states",
+   "ms_mean": 31.48059923333931,
+   "ms_median": 33.134174200036796,
+   "ms_min": 13.060003400023561,
+   "ms_max": 44.36988380004186,
+   "n_states": 30,
+   "n_decisions_in_episode": 2358,
+   "n_loc_mean": 4.933333333333334
+  }
+ ],
+ "b_states": [
+  {
+   "decision_index": 0,
+   "uav": 0,
+   "n_loc": 6,
+   "ms_mean": 31.944707399932668
+  },
+  {
+   "decision_index": 81,
+   "uav": 6,
+   "n_loc": 4,
+   "ms_mean": 32.8883878000197
+  },
+  {
+   "decision_index": 163,
+   "uav": 4,
+   "n_loc": 2,
+   "ms_mean": 35.04768699995475
+  },
+  {
+   "decision_index": 244,
+   "uav": 8,
+   "n_loc": 6,
+   "ms_mean": 31.96482579986332
+  },
+  {
+   "decision_index": 325,
+   "uav": 11,
+   "n_loc": 9,
+   "ms_mean": 44.36988380004186
+  },
+  {
+   "decision_index": 406,
+   "uav": 0,
+   "n_loc": 10,
+   "ms_mean": 33.00207840005169
+  },
+  {
+   "decision_index": 488,
+   "uav": 4,
+   "n_loc": 2,
+   "ms_mean": 34.93988740001805
+  },
+  {
+   "decision_index": 569,
+   "uav": 8,
+   "n_loc": 5,
+   "ms_mean": 26.225057999952696
+  },
+  {
+   "decision_index": 650,
+   "uav": 11,
+   "n_loc": 8,
+   "ms_mean": 23.337721399962902
+  },
+  {
+   "decision_index": 731,
+   "uav": 0,
+   "n_loc": 6,
+   "ms_mean": 34.948503999912646
+  },
+  {
+   "decision_index": 813,
+   "uav": 4,
+   "n_loc": 1,
+   "ms_mean": 34.50424300006125
+  },
+  {
+   "decision_index": 894,
+   "uav": 11,
+   "n_loc": 8,
+   "ms_mean": 20.301334199903067
+  },
+  {
+   "decision_index": 975,
+   "uav": 8,
+   "n_loc": 3,
+   "ms_mean": 34.71127179992618
+  },
+  {
+   "decision_index": 1057,
+   "uav": 6,
+   "n_loc": 5,
+   "ms_mean": 34.593664800107945
+  },
+  {
+   "decision_index": 1138,
+   "uav": 2,
+   "n_loc": 6,
+   "ms_mean": 21.315118800092023
+  },
+  {
+   "decision_index": 1219,
+   "uav": 13,
+   "n_loc": 6,
+   "ms_mean": 25.476118999999017
+  },
+  {
+   "decision_index": 1300,
+   "uav": 9,
+   "n_loc": 6,
+   "ms_mean": 32.079660599993076
+  },
+  {
+   "decision_index": 1382,
+   "uav": 7,
+   "n_loc": 6,
+   "ms_mean": 34.83697820006637
+  },
+  {
+   "decision_index": 1463,
+   "uav": 3,
+   "n_loc": 6,
+   "ms_mean": 31.43081800005166
+  },
+  {
+   "decision_index": 1544,
+   "uav": 0,
+   "n_loc": 4,
+   "ms_mean": 34.85475740011316
+  },
+  {
+   "decision_index": 1626,
+   "uav": 11,
+   "n_loc": 4,
+   "ms_mean": 13.060003400023561
+  },
+  {
+   "decision_index": 1707,
+   "uav": 9,
+   "n_loc": 5,
+   "ms_mean": 34.390731399995275
+  },
+  {
+   "decision_index": 1788,
+   "uav": 8,
+   "n_loc": 2,
+   "ms_mean": 34.44761720002862
+  },
+  {
+   "decision_index": 1869,
+   "uav": 13,
+   "n_loc": 4,
+   "ms_mean": 33.266270000021905
+  },
+  {
+   "decision_index": 1951,
+   "uav": 0,
+   "n_loc": 5,
+   "ms_mean": 27.859989399963524
+  },
+  {
+   "decision_index": 2032,
+   "uav": 0,
+   "n_loc": 7,
+   "ms_mean": 31.3991833999753
+  },
+  {
+   "decision_index": 2113,
+   "uav": 9,
+   "n_loc": 4,
+   "ms_mean": 34.98531960014952
+  },
+  {
+   "decision_index": 2194,
+   "uav": 11,
+   "n_loc": 2,
+   "ms_mean": 37.126953800034244
+  },
+  {
+   "decision_index": 2276,
+   "uav": 4,
+   "n_loc": 6,
+   "ms_mean": 36.25193500000751
+  },
+  {
+   "decision_index": 2357,
+   "uav": 11,
+   "n_loc": 0,
+   "ms_mean": 28.857266999955755
+  }
+ ]
+}

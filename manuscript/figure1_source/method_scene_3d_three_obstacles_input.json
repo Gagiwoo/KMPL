@@ -1,0 +1,11 @@
+{
+  "provenance": "Author-designed 3D method illustration; not an R9 evaluation seed or result",
+  "dynamics": "R15",
+  "start_m": [40.0, 125.0, 40.0],
+  "initial_velocity_mps": [10.0, 0.0, 0.0],
+  "goal_m": [85.0, 137.0, 40.0],
+  "obstacle_centers_m": [[64.0, 138.0, 40.0], [82.0, 146.0, 52.0], [82.0, 118.0, 38.0]],
+  "obstacle_radius_m": 8.0,
+  "vehicle_radius_m": 1.5,
+  "horizon_steps": 20
+}

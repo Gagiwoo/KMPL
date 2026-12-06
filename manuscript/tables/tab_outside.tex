@@ -1,0 +1,31 @@
+\begin{table}[H]
+\caption{Contact-free reach for missions whose straight start--goal direction lies outside the $\pm15^\circ$ climb envelope (sampled rule unless stated, 30 seeds). Reactive methods were tuned separately on outside missions.}
+\label{tab:outside}
+\centering
+\fontsize{6.5}{7.8}\selectfont
+\setlength{\tabcolsep}{1.4pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+$R_{\min}$ (m) & $\gamma$ & KMPL [95\% CI] & \shortstack{KMPL,\\segment rule} & VFH+ [95\% CI] & \shortstack{Surface-distance\\APF [95\% CI]} & \shortstack{Center-distance\\APF with\\wall term} & \shortstack{Center-distance\\APF without\\wall term} \\
+\midrule
+Holonomic & 0 & 1.000 [1.000, 1.000] & 1.000 & 1.000 [1.000, 1.000] & 1.000 [1.000, 1.000] & 1.000 & 1.000 \\
+ & 0.03 & 0.964 [0.947, 0.980] & 0.927 & 0.960 [0.942, 0.976] & 0.927 [0.907, 0.947] & 0.929 & 0.909 \\
+ & 0.10 & 0.891 [0.851, 0.927] & 0.760 & 0.827 [0.789, 0.864] & 0.651 [0.609, 0.693] & 0.631 & 0.549 \\
+\midrule
+7.5 & 0 & 0.900 [0.878, 0.922] & 0.900 & 1.000 [1.000, 1.000] & 0.871 [0.847, 0.896] & 0.973 & 0.342 \\
+ & 0.03 & 0.791 [0.760, 0.822] & 0.667 & 0.949 [0.931, 0.967] & 0.753 [0.711, 0.793] & 0.767 & 0.622 \\
+ & 0.10 & 0.593 [0.547, 0.636] & 0.382 & 0.911 [0.889, 0.931] & 0.227 [0.196, 0.260] & 0.273 & 0.211 \\
+\midrule
+14.6 & 0 & 0.873 [0.842, 0.902] & 0.873 & 0.989 [0.980, 0.998] & 0.618 [0.571, 0.664] & 0.842 & 0.218 \\
+ & 0.03 & 0.749 [0.709, 0.789] & 0.580 & 0.842 [0.804, 0.876] & 0.522 [0.482, 0.562] & 0.493 & 0.327 \\
+ & 0.10 & 0.500 [0.458, 0.540] & 0.247 & 0.722 [0.687, 0.760] & 0.082 [0.062, 0.104] & 0.071 & 0.062 \\
+\midrule
+30 & 0 & 0.713 [0.678, 0.749] & 0.713 & 0.784 [0.751, 0.818] & 0.360 [0.324, 0.396] & 0.467 & 0.182 \\
+ & 0.03 & 0.540 [0.491, 0.591] & 0.398 & 0.560 [0.507, 0.616] & 0.220 [0.191, 0.249] & 0.222 & 0.173 \\
+ & 0.10 & 0.220 [0.187, 0.251] & 0.109 & 0.249 [0.213, 0.284] & 0.038 [0.024, 0.053] & 0.056 & 0.027 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+The segment-rule column is a post hoc recount of the stored episodes; without obstacles ($\gamma=0$) the two rules are identical. For VFH+ and the surface-distance APF the segment rule changed the reach by at most 0.002; the two center-distance APF forms were not recounted.
+\end{flushleft}
+\end{table}

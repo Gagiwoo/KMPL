@@ -1,0 +1,164 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{ltablex}
+\keepXColumns
+\usepackage[compact]{titlesec}
+\titleformat*{\section}{\normalsize\bfseries}
+\titlespacing*{\section}{0pt}{8pt}{2pt}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\setlist{itemsep=1pt,topsep=2pt,parsep=0pt,leftmargin=1.4em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\Rmin}{R_{\min}}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries File S2. Analysis plan fixed before the evaluation runs}\\[4pt]
+{\small Supplementary material to: Motion-Primitive Lookahead versus Potential-Field and Histogram-Based Avoidance for Turn-Rate-Constrained UAVs: A Density--Dynamics Evaluation}
+\end{center}
+
+\textbf{This plan was written before the evaluation runs; it is reproduced here without changes to its rules. Analyses added after the evaluation are marked post hoc in the article.}
+
+Sections 1 to 9 give the plan. Internal file names, code hashes and the run schedule are omitted; the original planning files are available from the corresponding author on request. Section 10 was added after the evaluation and compares the plan with the article.
+
+\section*{1. Objective}
+
+To compare, on seeds not used in development, the contact-free reach of KMPL with fixed settings with that of reactive methods tuned per cell, using the outcome, cells, tests and labels below. The plan states no hypothesis beyond the expectations recorded in Sections 5, 6 and 7.
+
+\section*{2. Code and analysis scripts}
+
+\begin{itemize}
+\item The simulator and method code used for the evaluation were fixed before the runs. With this code, 22 episodes of the existing methods reproduced the development records exactly, and the degeneracy check of the dynamic-window variant (Section 7) passed.
+\item The analysis script for the main comparison was tested on development records only; applied to them it gave the same scope-rule outcome as the development analysis (gap below 0.10 in 14 of 18 cells). The hashes of this script and of the scripts for the rollout variants and the boundary-exit check were recorded before the runs. The main analysis script is not changed after the evaluation.
+\item VFH+ wall projection distance: as in the development setting list (30 m projection; the projection length is not a tuning axis). In a development test with a 94 m projection as an additional axis, it was selected in 1 of 7 cells and reach in that cell was 0.127 lower on evaluation, so it is not included. That test is reported as a secondary result.
+\end{itemize}
+
+\section*{3. Seeds}
+
+\begin{itemize}
+\item Tuning seeds 3001--3010; evaluation seeds 5001--5030. The development records used only the 15 seeds 1--5, 7, 42, 99, 123, 2024 and 901--905, so there is no overlap. Scenes can be generated for all 40 seeds.
+\item Scenes are generated from a random stream determined by the seed, so seeds are independent of each other. The same seed is, however, shared by the four dynamics models and the obstacle fields of different densities are nested, so the 18 decision cells are correlated. A statement of the form ``N of 18 cells'' is not to be written as N independent confirmations.
+\end{itemize}
+
+\section*{4. Conditions and methods}
+
+\begin{itemize}
+\item Dynamics: holonomic reference and coordinated-turn models with $\Rmin=7.5$, 14.6 and 30 m; densities $\gamma\in\{0,0.01,0.02,0.03,0.045,0.06,0.08,0.10,0.15,0.20\}$. Missions inside the climb envelope are primary.
+\item Reactive methods, tuned per cell on the 10 tuning seeds: surface-distance APF with wall term (212 settings), VFH+ (96 settings; 48 for the holonomic reference), center-distance APF without wall term (18 settings) and center-distance APF with wall term (72 settings). The selection rule is that of development: largest number of contact-free arrivals; ties broken by fewer obstacle-contact steps, then smaller mean final distance, then the order of the setting list.
+\item Inside cells at $\gamma=0$, 0.01 and 0.02 are not tuned separately and use the setting selected at $\gamma=0.03$ in the same dynamics model (the development rule).
+\item If a selection lies at the end of an open range, the setting list is not extended; such cells are reported as they are. The setting lists are fixed by hashed plan files.
+\item Outside missions ($\gamma=0$, 0.03, 0.10) do not reuse the inside settings and are tuned separately on outside missions. Reason: in development, VFH+ at $\Rmin=7.5$ m, outside, $\gamma=0$ and 0.03 used the inside $\gamma=0.03$ selection with the turning mask off and reached only 0.533 and 0.587, so the advantage of KMPL in those cells came from the setting.
+\item KMPL is fixed (15 directions, 20 steps, 30 m sensing radius) in every cell. KMPL without boundary prediction is excluded from the evaluation runs; only its development results are reported, as one of the comparator steps (Section 8).
+\end{itemize}
+
+\section*{5. Primary outcome and decision rules}
+
+\textbf{Outcome.} Obstacle-contact-free reach: the number of UAVs that reach their goal before any obstacle contact divided by the number of UAVs (15). A UAV's mission ends at its first obstacle contact. Contacts are tested at the positions sampled every 0.1 s (the contact test of the fixed simulator). Contacts between UAVs are not part of the outcome; they are reported separately for each method.
+
+\textbf{Decision cells.} The three turn-constrained models at $\gamma\in\{0.03,0.045,0.06,0.08,0.10,0.15\}$, inside missions (18 cells).
+
+\textbf{Scope rule (unchanged from development).} The gap of a cell is the mean reach of KMPL minus the larger of the mean reaches of the surface-distance APF and VFH+. If the gap is below 0.10 in nine or more of the 18 cells, the statement that KMPL is higher than the stronger tuned reactive method by at least 0.10 across the decision cells is not made. The outcome of this rule sets only the scope of the claims; claims are then made per cell with the labels below.
+
+\textbf{Cell labels}, in order of priority:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Higher}: for the surface-distance APF and for VFH+ separately, a one-sided sign-flip permutation test on the paired seed differences (mean difference, 200,000 permutations, zero differences kept). The larger of the two $p$-values, Holm adjusted over the 18 cells, is below 0.05, and both mean differences are at least 0.10. Because the strongest reactive method is not chosen by its evaluation mean, there is no selection bias.
+\item \emph{Lower}: one reactive method is significantly higher than KMPL (same test in the opposite direction, Holm over the 18 cells) and the difference is at least 0.10.
+\item \emph{Difference below 0.10}: for one of the two reactive methods, the 95\% percentile bootstrap interval of the mean difference (10,000 resamples) lies entirely within $(-0.10,+0.10)$. The name ``equivalent'' is not used for this label, because a small significant difference can also fall into it.
+\item \emph{Undetermined}: all other cells.
+\end{enumerate}
+Each cell, reactive method and test uses its own fixed random-number seed.
+
+\textbf{Families.} Labels (a) and (b) have separate Holm families (18 cells each, level 0.05). The holonomic reference, the outside missions and the densities outside the decision cells form a secondary family (Holm over all reported cells). No statement that KMPL is higher is based on holonomic cells.
+
+\textbf{Development records under these rules} (10 seeds, for reference): higher in 2 cells ($\Rmin=30$ m, $\gamma=0.10$ and 0.15), difference below 0.10 in 10, undetermined in 6.
+
+\textbf{Expected scope of claims} (accepted before the results): $\Rmin=14.6$ m at $\gamma=0.10$ and 0.15 and $\Rmin=30$ m at $\gamma=0.06$ are likely to be undetermined. The expected ``higher'' claim was ``$\Rmin=30$ m at $\gamma$ of about 0.08--0.10 and above''; with the boundary-exit requirement of Section 8, only $\Rmin=30$ m at $\gamma=0.15$ may remain (development records).
+
+\section*{6. Power}
+
+Taking the development variability as true, 30 seeds give a probability of 1.00 that the scope-rule condition is met, with a 90\% range of 13--15 cells below 0.10, and interval half-widths of about 0.03. At $\Rmin=14.6$ m, $\gamma=0.15$ and $\Rmin=30$ m, $\gamma=0.06$ the probability of falling on the other side remains 0.29 and 0.25 even with 50 seeds, so the number of seeds is not increased and the undetermined label is accepted.
+
+\section*{7. Rollout variants (secondary)}
+
+\begin{itemize}
+\item Sequence of variants with one factor changed at a time: KMPL; a dynamic-window variant with the same 15 directions, horizon, transition and boundary-failure prediction at a fixed speed of 10 m/s with the dynamic-window objective; the same with candidate speeds $\{6,10\}$ m/s added (speed-sampling variant). Separately, KMPL with 75 directions that contain the original 15, with the KMPL objective. Rollouts per decision: 15, 15, 30 and 75.
+\item Weights: selected per cell for the speed-sampling variant on the tuning seeds, with the selection rule of the reactive methods, from $(0.5,0.2,0.3)$, $(0.5,0.3,0.2)$, $(0.5,0.4,0.1)$, $(0.6,0.2,0.2)$, $(0.6,0.3,0.1)$, $(0.7,0.2,0.1)$ and $(1,0,0)$. Because $(1,0,0)$ is included, the variant contains KMPL and the tuning favors the dynamic-window side. The fixed-speed variant is not tuned separately (its speed term is constant, so separate tuning would change the weights between steps of the sequence); it uses the best weights other than $(1,0,0)$, because $(1,0,0)$ at a single speed of 10 m/s is identical to KMPL. Where the speed-sampling variant selects other weights, this rule gives both variants the same weights; where it selects $(1,0,0)$, the weights differ, and the step from KMPL to speed sampling then changes only the candidate speeds. Such cells are flagged.
+\item If every candidate predicts a failure, all variants use the KMPL rule (largest truncated progress). The records have no field for the number of such decisions, so only the numbers of timeouts and boundary exits per variant are reported; the frequency of these decisions is not reported.
+\item Degeneracy check before the runs: the dynamic-window variant with weights $(1,0,0)$ and speed 10 m/s must be identical to KMPL.
+\item Cells: $\Rmin=14.6$ m at $\gamma\in\{0.06,0.10,0.15,0.20\}$ and $\Rmin=30$ m at $\gamma\in\{0.10,0.15\}$ ($\gamma=0.06$ as a negative control; $\gamma=0.20$ because an earlier test with 60 directions showed an effect there); inside missions, 30 evaluation seeds.
+\item Tests: for each variant, a two-sided sign-flip permutation test on the paired seed differences from KMPL, $p=2\min(\text{two one-sided }p)$, Holm over 18 comparisons (3 variants $\times$ 6 cells). Labels in order: higher (Holm rejection, mean difference $>0$); lower (Holm rejection, $<0$); equivalent (90\% percentile bootstrap interval of the mean difference within $(-0.05,+0.05)$, a TOST at level 0.05); undetermined. ``No difference'' is written only for the equivalent label. The equivalent label is not adjusted for multiplicity across the 18 comparisons (stated as a simplification). The margin is $\pm0.05$, not the 0.10 of the reactive comparison, because this is a one-factor comparison within the same predictive search and a claim of no effect needs a narrower margin.
+\item Second family (Holm over 6 cells): speed sampling minus 75 directions, two-sided. Only if this is labeled higher is the gain of speed sampling attributed to the candidate speeds rather than to the number of rollouts; otherwise it is attributed to ``candidate speeds or computation per decision''. The paired difference in flight steps per UAV between the speed-sampling variant and KMPL, with a 95\% interval, is reported descriptively (whether reach was gained by flying more slowly and longer).
+\item Expectation recorded before the runs: in a development test on 3 seeds, the speed-sampling variant was higher than KMPL and the weights had little effect. The speed-sampling variant is expected to be higher than KMPL in the dense turn-constrained cells.
+\item Wording fixed before the runs: KMPL is the minimal configuration at a fixed speed. If the speed-sampling variant is higher, the text states that adding candidate speeds to the same predictive search raises reach further in dense turn-constrained cells and that speed is the next design axis. The claims of the article concern the comparison with the reactive methods; no optimality within predictive search is claimed. No sentence of the form ``the KMPL objective is better than DWA'' is written. Whatever the result, the proposed method is not replaced by the speed-sampling variant, and no labels are given for the speed-sampling variant against the reactive methods.
+\end{itemize}
+
+\section*{8. Other secondary analyses and reporting}
+
+\begin{itemize}
+\item Table of terminating events, contacts between UAVs, and a table that excludes goals near a workspace face.
+\item Required secondary check for any ``higher'' claim: the gap with every VFH+ boundary exit counted as a reach, relabeled with the same cell labels (Holm over 18 cells). A cell is described as higher only if it is higher under both the main rule and this check; otherwise the text states that part of the gap comes from the boundary handling of VFH+. Development records: under this check only $\Rmin=30$ m, $\gamma=0.15$ is higher ($\gamma=0.10$ undetermined; 10 seeds).
+\item The development test of the 94 m VFH+ projection is reported as secondary and is not retuned on the evaluation seeds, because the 94 m axis mainly changes boundary exits and the boundary-exit check above already credits that share to VFH+ more strongly. If a reviewer requests it, it is run then as a separate secondary arm, with the following specification fixed now: at $\Rmin=30$ m, a VFH+ setting list of 192 (the 96 settings with 30 m projection and the 96 with 94 m), the $\Rmin=30$ m decision cells ($\gamma=0.03$--0.15), tuning seeds 3001--3010, evaluation seeds 5001--5030 and the same selection rule. The main labels are not changed; this arm only sets the strength of a ``higher'' statement at $\Rmin=30$ m (``higher'' only if higher with the main list, the combined list and the boundary-exit check). The article is to state that the 94 m list was not retuned on the evaluation seeds.
+\item Comparator steps: center-distance APF without wall term $\to$ center-distance APF with wall term $\to$ surface-distance APF without wall term $\to$ surface-distance APF $\to$ VFH+ $\to$ KMPL without boundary prediction $\to$ KMPL.
+\item Effect of the turn radius: shown in tables only and not tested (fixed before the runs). No trend $p$-value is given later.
+\item Holonomic reference: described as ``tracking of an omnidirectional velocity vector with an acceleration limit of 5 m/s$^2$, equivalent turn radius about 20 m at constant speed''. The order of lateral maneuverability at cruise is $\Rmin=7.5 > 14.6 >$ holonomic $> 30$ m, so the holonomic reference is not placed as the unconstrained end of the turn-radius series.
+\item Outside missions: reported in a table in the main text.
+\end{itemize}
+
+\section*{9. Rules for the runs}
+
+\begin{itemize}
+\item An episode that fails to run is rerun with the same seed; seeds are not replaced.
+\item The elapsed times of the evaluation runs are not used for computation time; computation time is measured separately on an idle machine.
+\item Open-range flags are computed after the selection from the fixed range definitions; the selection does not use them.
+\item The evaluation plans of the reactive methods and the rollout variants are generated from the tuning selections, and their hashes are recorded when generated.
+\end{itemize}
+
+\textbf{Diagnostic before the runs.} On five development seeds per condition ($\gamma=0.03$ and 0.10, three turn-constrained models), the three pitch candidates of a yaw offset all lay beyond the climb limit in 0.14--0.52\% of KMPL decisions for inside missions and in 34--57\% for outside missions.
+
+\section*{10. Plan and article compared (added after the evaluation)}
+
+Section and table numbers refer to the revised article. ``Not reported'' means that the item is in neither the article nor this file beyond this table. In Section 2, ``on evaluation'' refers to the development evaluation seeds and not to the evaluation seeds 5001--5030.
+
+\begingroup\small
+\begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash}p{0.37\textwidth}L@{}}
+\toprule
+Prespecified item & Where reported \\
+\midrule
+\endhead
+Scope rule & Gap below 0.10 in 13 of the 18 cells, so the condition is met; Section 4.1 gives the count and Table 4 the per-cell differences \\
+Cell labels (a)--(d), primary families & Section 4.1, Table 4 (differences, 95\% intervals, Holm-adjusted $p$); the label names are not used \\
+Boundary-exit check for ``higher'' & Section 4.1; Table 4, last column and note. The column counts only exits without an earlier obstacle contact (post hoc recount); the values of the check as fixed are in the table note, and both label the same four cells \\
+Secondary family (holonomic, outside, other densities) & Appendix E; values in Tables 3, 6 and A6 \\
+Outside missions & Section 4.2, Table 6 \\
+Terminating events & Table 5 (KMPL, VFH+, surface-distance APF) \\
+Contacts between UAVs & Section 4.8, Table 13 (normalization by exposure time is post hoc) \\
+Comparator steps & Table 3 for the center-distance APF without and with wall term, the surface-distance APF, VFH+ and KMPL. Here only, on the 10 development evaluation seeds (150 inside missions per cell; development code and settings, not the evaluation seeds and not comparable with Table 3): the reach of the surface-distance APF minus that of the same form restricted to settings without the wall term was $-0.073$ to $+0.080$ over the 27 turn-constrained cells with obstacles (0.000 to $+0.080$ in the twelve cells at densities 0.06--0.15) and the reach of KMPL minus that of KMPL without boundary prediction was $-0.033$ to $+0.027$ over the 18 decision cells. The records are in File S1 (development runs dev\_eval\_surface\_nowall and dev\_eval\_kmpl\_noboundary). \\
+Table excluding goals near a workspace face & Here only: with the 48 of the 450 missions per cell whose goal lies within 4 m of a workspace face excluded, the reach of KMPL, VFH+ and the surface-distance APF changed by at most 0.022, 0.011 and 0.015 over the 40 inside cells. With the cell labels of Section 5 of this plan applied to the remaining missions, one label changed: at $\Rmin=14.6$ m and $\gamma=0.15$ the mean paired difference KMPL minus VFH+ rose from $+0.087$ to $+0.106$ (also $+0.106$ with VFH+ boundary exits counted as reaches), so KMPL would be described as higher in five cells instead of four. At $\Rmin=30$ m and $\gamma=0.045$ the difference was $+0.114$ but $+0.078$ with VFH+ boundary exits counted as reaches, so this cell is not described as higher, as without the exclusion \\
+94 m VFH+ projection (development test) & Result of the development test: Section 2 of this file only; the article does not report it. Appendix C.3 of the article states that this projection length was tested in development only, that it is not among the evaluated settings and that the secondary arm of Section 8 of this plan was not run \\
+Turn-radius effect & Tables only; no trend test \\
+Holonomic description (equivalent turn radius about 20 m) & Section 3.1.2 \\
+Rollout variants, family of 18 & Section 4.4, Table 9, Table A4 \\
+Speed sampling minus 75 directions & Section 4.4, Table A4 \\
+Flagged weights of the fixed-speed variant & Appendix D (selected weights) \\
+Timeouts and boundary exits per rollout variant & Here only, as numbers of the 450 missions per cell whose first terminating event was an obstacle contact / boundary exit / timeout, in the order $\Rmin=14.6$ m at $\gamma=0.06$, 0.10, 0.15, 0.20 and $\Rmin=30$ m at $\gamma=0.10$, 0.15. KMPL: 17/10/0, 32/9/0, 61/10/0, 96/9/0, 64/6/0, 131/10/1. Fixed-speed variant: 24/22/1, 37/11/1, 69/17/0, 101/10/0, 63/6/0, 129/6/0. Speed-sampling variant: 16/4/0, 26/1/0, 50/5/0, 85/2/1, 50/1/0, 90/3/0. KMPL with 75 directions: 16/2/0, 32/2/0, 60/3/0, 97/8/0, 59/5/0, 128/6/0 \\
+Flight steps per UAV up to the first obstacle contact, speed sampling minus KMPL & Here only: $+14.5$ [12.2, 17.1], $+4.0$ [1.9, 6.1], $+12.9$ [10.1, 16.0], $+11.6$ [7.8, 15.7] at $\Rmin=14.6$ m, $\gamma=0.06$, 0.10, 0.15, 0.20; $+12.8$ [9.3, 16.8], $+13.8$ [8.3, 19.0] at $\Rmin=30$ m, $\gamma=0.10$, 0.15 \\
+Pitch diagnostic & Development values given above; Section 3.2.2 gives a count on the evaluation seeds \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\textbf{Departure from the plan.} After the evaluation, the range of the surface-distance APF was extended once in the eight cells whose selection lay at an open end (Appendix C, Table A2, marked post hoc). The range of the VFH+ threshold $h_{\mathrm{high}}$ was extended once in the same way in the 14 cells whose selection lay at either end of its range (Appendix C, Table A2, marked post hoc). The reported main results use the original selection. In the boundary-exit check, the script fixed before the evaluation counted every VFH+ UAV whose simulated flight ended at the boundary; the article counts an exit as a reach only when no obstacle contact preceded it. With the count as fixed, the differences at $\Rmin=30$ m and $\gamma=0.06$--0.15 are 0.107--0.278 instead of 0.111--0.282, and the labels are the same. In the post hoc comparison of the margin variant with VFH+ (Table A5), the same recount changes the difference at $\Rmin=30$ m and $\gamma=0.06$ on the evaluation seeds from 0.098 to 0.102, across the 0.10 margin; both values are given in the table note.
+
+\textbf{Added after the evaluation and marked post hoc in the article.} The segment-based contact check, the replay of contact depths, the rollout contact margin and the comparison in which the same margin is given to every method (also on 30 further seeds), the horizons of 10 and 30 steps, the non-uniform layouts, the Hybrid A* path check, the threshold analysis and the normalization of contacts between UAVs by exposure time. The full list is in Section 3.3.5 of the article.
+
+\end{document}

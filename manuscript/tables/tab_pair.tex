@@ -1,0 +1,30 @@
+\begin{table}[H]
+\caption{Inter-UAV contacts at densities 0.06--0.20 (inside missions), counted up to the first obstacle contact of either UAV of a pair: distinct contact episodes and the rate per 1000 s during which both UAVs of a pair were active. The normalization by exposure time is post hoc.}
+\label{tab:pair}
+\centering
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrc@{}}
+\toprule
+Method & $R_{\min}$ (m) & \shortstack{Contact\\episodes} & \shortstack{Contact\\steps} & \shortstack{Pair\\exposure (s)} & \shortstack{Episodes per\\1000 s [95\% CI]} \\
+\midrule
+KMPL & Holonomic & 22 & 41 & 157,046 & 0.140 [0.045, 0.253] \\
+ & 7.5 & 23 & 42 & 173,622 & 0.132 [0.046, 0.235] \\
+ & 14.6 & 18 & 34 & 159,115 & 0.113 [0.026, 0.213] \\
+ & 30 & 19 & 37 & 137,101 & 0.139 [0.037, 0.258] \\
+\midrule
+VFH+ & Holonomic & 38 & 170 & 153,157 & 0.248 [0.156, 0.351] \\
+ & 7.5 & 33 & 106 & 181,099 & 0.182 [0.107, 0.269] \\
+ & 14.6 & 33 & 119 & 170,575 & 0.193 [0.096, 0.302] \\
+ & 30 & 27 & 98 & 148,370 & 0.182 [0.106, 0.266] \\
+\midrule
+Surface-distance APF & Holonomic & 23 & 104 & 108,009 & 0.213 [0.103, 0.336] \\
+ & 7.5 & 17 & 84 & 126,004 & 0.135 [0.049, 0.230] \\
+ & 14.6 & 13 & 44 & 96,957 & 0.134 [0.041, 0.251] \\
+ & 30 & 15 & 47 & 71,896 & 0.209 [0.069, 0.382] \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+Intervals are 95\% percentile bootstrap intervals over seeds of the pooled rate (episodes over exposure; 10,000 resamples).
+\end{flushleft}
+\end{table}

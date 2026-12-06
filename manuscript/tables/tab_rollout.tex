@@ -1,0 +1,47 @@
+\begin{table}[H]
+\caption{Contact-free reach of KMPL and three rollout variants in six cells (inside missions, 30 evaluation seeds). Rollouts per decision are 15 for KMPL and the fixed-speed DWA, 30 for the DWA with speed sampling and 75 for the 75-direction grid.}
+\label{tab:rollout}
+\centering
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllcccc@{}}
+\toprule
+& & & \multicolumn{2}{c}{No margin} & \multicolumn{2}{c}{Margin 0.0131 m} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+$R_{\min}$ (m) & $\gamma$ & Configuration & \shortstack{Sampled rule\\(prespecified)} & \shortstack{Segment\\rule} & \shortstack{Sampled\\rule} & \shortstack{Segment\\rule} \\
+\midrule
+14.6 & 0.06 & KMPL & 0.940 & 0.827 & 0.938 & 0.938 \\
+ & & KMPL with 75 directions & 0.960 & 0.518 & 0.960 & 0.960 \\
+ & & DWA with fixed speed & 0.896 & 0.891 & 0.896 & 0.896 \\
+ & & DWA with speed sampling & 0.956 & 0.949 & 0.953 & 0.953 \\
+\midrule
+14.6 & 0.10 & KMPL & 0.909 & 0.736 & 0.904 & 0.904 \\
+ & & KMPL with 75 directions & 0.924 & 0.416 & 0.924 & 0.924 \\
+ & & DWA with fixed speed & 0.891 & 0.851 & 0.889 & 0.889 \\
+ & & DWA with speed sampling & 0.940 & 0.751 & 0.938 & 0.938 \\
+\midrule
+14.6 & 0.15 & KMPL & 0.842 & 0.620 & 0.838 & 0.838 \\
+ & & KMPL with 75 directions & 0.860 & 0.264 & 0.867 & 0.867 \\
+ & & DWA with fixed speed & 0.809 & 0.789 & 0.809 & 0.809 \\
+ & & DWA with speed sampling & 0.878 & 0.867 & 0.876 & 0.876 \\
+\midrule
+14.6 & 0.20 & KMPL & 0.767 & 0.498 & 0.767 & 0.767 \\
+ & & KMPL with 75 directions & 0.767 & 0.202 & 0.769 & 0.769 \\
+ & & DWA with fixed speed & 0.753 & 0.667 & 0.753 & 0.753 \\
+ & & DWA with speed sampling & 0.804 & 0.756 & 0.804 & 0.804 \\
+\midrule
+30 & 0.10 & KMPL & 0.844 & 0.578 & 0.842 & 0.842 \\
+ & & KMPL with 75 directions & 0.858 & 0.333 & 0.856 & 0.856 \\
+ & & DWA with fixed speed & 0.847 & 0.704 & 0.851 & 0.851 \\
+ & & DWA with speed sampling & 0.887 & 0.807 & 0.887 & 0.887 \\
+\midrule
+30 & 0.15 & KMPL & 0.684 & 0.380 & 0.673 & 0.673 \\
+ & & KMPL with 75 directions & 0.702 & 0.178 & 0.696 & 0.696 \\
+ & & DWA with fixed speed & 0.700 & 0.482 & 0.700 & 0.700 \\
+ & & DWA with speed sampling & 0.793 & 0.671 & 0.796 & 0.796 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+The segment-rule column and the columns with the margin are post hoc; the DWA weights are those selected without the margin and no variant was retuned after the margin was added.
+\end{flushleft}
+\end{table}

@@ -1,0 +1,757 @@
+{
+ "name": "conf_tune_dwa",
+ "max_steps": 700,
+ "sense_radius": 30.0,
+ "stages": [
+  {
+   "stage": "conf_tune_dwa",
+   "method": "dwa",
+   "cfgs": [
+    {
+     "cfg_id": "dwa-a5876fa91a",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.2,
+       0.3
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-906b7bdf0e",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.3,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-5a8b52c7df",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.4,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-3531da8319",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-f315f80983",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.3,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-147dca48e6",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.7,
+       0.2,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-0c3333553c",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "conf_tune_dwa",
+   "method": "dwa",
+   "cfgs": [
+    {
+     "cfg_id": "dwa-a5876fa91a",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.2,
+       0.3
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-906b7bdf0e",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.3,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-5a8b52c7df",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.4,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-3531da8319",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-f315f80983",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.3,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-147dca48e6",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.7,
+       0.2,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-0c3333553c",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "conf_tune_dwa",
+   "method": "dwa",
+   "cfgs": [
+    {
+     "cfg_id": "dwa-a5876fa91a",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.2,
+       0.3
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-906b7bdf0e",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.3,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-5a8b52c7df",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.4,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-3531da8319",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-f315f80983",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.3,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-147dca48e6",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.7,
+       0.2,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-0c3333553c",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "conf_tune_dwa",
+   "method": "dwa",
+   "cfgs": [
+    {
+     "cfg_id": "dwa-a5876fa91a",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.2,
+       0.3
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-906b7bdf0e",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.3,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-5a8b52c7df",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.4,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-3531da8319",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-f315f80983",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.3,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-147dca48e6",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.7,
+       0.2,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-0c3333553c",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "conf_tune_dwa",
+   "method": "dwa",
+   "cfgs": [
+    {
+     "cfg_id": "dwa-a5876fa91a",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.2,
+       0.3
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-906b7bdf0e",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.3,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-5a8b52c7df",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.4,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-3531da8319",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-f315f80983",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.3,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-147dca48e6",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.7,
+       0.2,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-0c3333553c",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "conf_tune_dwa",
+   "method": "dwa",
+   "cfgs": [
+    {
+     "cfg_id": "dwa-a5876fa91a",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.2,
+       0.3
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-906b7bdf0e",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.3,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-5a8b52c7df",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.5,
+       0.4,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-3531da8319",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-f315f80983",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.6,
+       0.3,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-147dca48e6",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       0.7,
+       0.2,
+       0.1
+      ]
+     }
+    },
+    {
+     "cfg_id": "dwa-0c3333553c",
+     "params": {
+      "speeds": [
+       6.0,
+       10.0
+      ],
+      "weights": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  }
+ ]
+}

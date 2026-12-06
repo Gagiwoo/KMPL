@@ -1,0 +1,2215 @@
+{
+ "name": "conf_tune_vfh_holo",
+ "max_steps": 700,
+ "sense_radius": 30.0,
+ "bank_meta": {
+  "policy": "vfh3d",
+  "axes": {
+   "tau_high": [
+    0.1,
+    0.25,
+    0.5,
+    0.8
+   ],
+   "tau_ratio": [
+    0.5,
+    0.8
+   ],
+   "margin": [
+    0.0,
+    3.0,
+    8.0
+   ],
+   "mu_idx": [
+    0,
+    1
+   ],
+   "turn_mask": [
+    "off"
+   ]
+  },
+  "axis_order": [
+   "tau_high",
+   "tau_ratio",
+   "margin",
+   "mu_idx",
+   "turn_mask"
+  ]
+ },
+ "stages": [
+  {
+   "stage": "conf_tune",
+   "method": "vfh3d",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-71ff46ede9",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-9fc9837136",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-1d33f82a7e",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-2b5489fa34",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-1116b96485",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-41b73be302",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-65f4ab746f",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-bec03b58e4",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-38d6d80652",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-b8d5bb38fc",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-7cfc667a84",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-ac62a7ff44",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-f9ee7857fb",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-bf8988b94f",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-03fd7340c6",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-4355e62c6f",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-2da54133f0",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-8bdd80bb7a",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-1e19ba2052",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-9973690a28",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-99ebdb2dd4",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-bdbc04f61b",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-68d7bf7d9f",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-96df2cbf61",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-22fd70b3c8",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-a51162feb3",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-96da747de4",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-72ecad8f05",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-66f4cc9aa6",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-0f30e11cdc",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-b37644ed8b",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-b0ec9782ac",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-3bceb20121",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-cddee5c2ed",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-8ddb8dc4e3",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-4fcb4db13e",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-3eff7122a1",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-7aa5bd45f1",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-3baf37b4e1",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-52bf422985",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-ac3baf8fd7",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-3f69ca3486",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-cf9e4e615d",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-c8227a039c",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-0a412cc1fb",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-df434d8925",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-ab607ebeda",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-a76319cac9",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      2,
+      1,
+      0
+     ]
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.03,
+    0.045,
+    0.06,
+    0.08,
+    0.1,
+    0.15,
+    0.2
+   ],
+   "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "conf_tune_out",
+   "method": "vfh3d",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-71ff46ede9",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-9fc9837136",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-1d33f82a7e",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-2b5489fa34",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-1116b96485",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-41b73be302",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-65f4ab746f",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-bec03b58e4",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-38d6d80652",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-b8d5bb38fc",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-7cfc667a84",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-ac62a7ff44",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.1,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      0,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-f9ee7857fb",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-bf8988b94f",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-03fd7340c6",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-4355e62c6f",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-2da54133f0",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-8bdd80bb7a",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-1e19ba2052",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-9973690a28",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-99ebdb2dd4",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-bdbc04f61b",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-68d7bf7d9f",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-96df2cbf61",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.25,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      1,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-22fd70b3c8",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-a51162feb3",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-96da747de4",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-72ecad8f05",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-66f4cc9aa6",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-0f30e11cdc",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-b37644ed8b",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-b0ec9782ac",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-3bceb20121",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-cddee5c2ed",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-8ddb8dc4e3",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-4fcb4db13e",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.5,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      2,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-3eff7122a1",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-7aa5bd45f1",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-3baf37b4e1",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-52bf422985",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-ac3baf8fd7",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-3f69ca3486",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.5,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-cf9e4e615d",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-c8227a039c",
+     "params": {
+      "margin": 0.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-0a412cc1fb",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-df434d8925",
+     "params": {
+      "margin": 3.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-ab607ebeda",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       5.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 0,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "cfg_id": "vfh3d-a76319cac9",
+     "params": {
+      "margin": 8.0,
+      "mu": [
+       8.0,
+       2.0,
+       2.0
+      ],
+      "mu_idx": 1,
+      "tau_high": 0.8,
+      "tau_ratio": 0.8,
+      "turn_mask": "off"
+     },
+     "idx": [
+      3,
+      1,
+      2,
+      1,
+      0
+     ]
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.0,
+    0.03,
+    0.1
+   ],
+   "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+   ],
+   "mission_sets": [
+    "outside"
+   ]
+  }
+ ]
+}

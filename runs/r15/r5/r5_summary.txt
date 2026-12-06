@@ -1,0 +1,14 @@
+R7.5  0.03   th 0.8->0.8 tune 147->147/150 eval 0.984->0.984 kmpl 0.989 diff +0.004 [+0.000,+0.011] holm_p 0.99 upper_diff +0.004
+R7.5  0.045  th 0.8->0.8 tune 146->146/150 eval 0.982->0.982 kmpl 0.987 diff +0.004 [+0.000,+0.011] holm_p 0.99 upper_diff +0.004
+R7.5  0.06   th 0.8->0.8 tune 145->145/150 eval 0.973->0.973 kmpl 0.980 diff +0.007 [-0.002,+0.016] holm_p 0.93 upper_diff +0.007
+R7.5  0.08   th 0.8->0.8 tune 144->144/150 eval 0.973->0.973 kmpl 0.967 diff -0.007 [-0.016,+0.002] holm_p 0.99 upper_diff -0.007
+R7.5  0.1    th 0.8->0.9 tune 142->143/150 eval 0.971->0.956 kmpl 0.962 diff +0.007 [-0.007,+0.022] holm_p 0.99 upper_diff +0.007
+R7.5  0.2    th 0.8->0.8 tune 129->129/150 eval 0.778->0.778 kmpl 0.869 diff +0.091 [+0.051,+0.133] holm_p 0.001 upper_diff +0.091
+R15   0.045  th 0.8->0.8 tune 141->141/150 eval 0.938->0.938 kmpl 0.951 diff +0.013 [-0.004,+0.031] holm_p 0.72 upper_diff +0.013
+R30   0.03   th 0.1->0.05 tune 129->130/150 eval 0.889->0.891 kmpl 0.967 diff +0.076 [+0.051,+0.102] holm_p 7e-05 upper_diff +0.040
+R30   0.08   th 0.1->0.05 tune 96->96/150 eval 0.644->0.636 kmpl 0.873 diff +0.238 [+0.202,+0.276] holm_p 7e-05 upper_diff +0.144
+R30   0.2    th 0.1->0.02 tune 30->32/150 eval 0.233->0.229 kmpl 0.522 diff +0.293 [+0.242,+0.347] holm_p 7e-05 upper_diff +0.256
+holo  0.06   th 0.1->0.1 tune 135->135/150 eval 0.904->0.904 kmpl 0.960 diff +0.056 [+0.033,+0.080] holm_p 0.00049 upper_diff +0.047
+holo  0.08   th 0.1->0.1 tune 131->131/150 eval 0.873->0.873 kmpl 0.938 diff +0.064 [+0.038,+0.091] holm_p 0.001 upper_diff +0.058
+holo  0.1    th 0.1->0.1 tune 128->128/150 eval 0.820->0.820 kmpl 0.924 diff +0.104 [+0.073,+0.136] holm_p 7e-05 upper_diff +0.096
+holo  0.2    th 0.1->0.1 tune 101->101/150 eval 0.671->0.671 kmpl 0.796 diff +0.124 [+0.096,+0.153] holm_p 7e-05 upper_diff +0.118

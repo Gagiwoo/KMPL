@@ -1,0 +1,173 @@
+descriptive; paired difference with bootstrap 95% CI over episode pairs; no tests
+C (H vs F, UAV by UAV): "pending (c not run yet)"
+A_in KMPL+delta rows (snapshot H run): pending (c not run yet), omitted
+A_in     vfh3d        holo g=0.06    n=  30 seg base 0.904 delta 0.898 d=-0.007 [-0.018,+0.004] | point d=-0.007 [-0.018,+0.004] | identical 0.00
+A_in     vfh3d        holo g=0.08    n=  30 seg base 0.873 delta 0.871 d=-0.002 [-0.016,+0.011] | point d=-0.002 [-0.016,+0.011] | identical 0.00
+A_in     vfh3d        holo g=0.1     n=  30 seg base 0.820 delta 0.827 d=+0.007 [-0.020,+0.031] | point d=+0.007 [-0.020,+0.033] | identical 0.00
+A_in     vfh3d        holo g=0.15    n=  30 seg base 0.722 delta 0.738 d=+0.016 [-0.009,+0.040] | point d=+0.009 [-0.016,+0.036] | identical 0.00
+A_in     vfh3d        holo g=0.2     n=  30 seg base 0.662 delta 0.676 d=+0.013 [-0.016,+0.042] | point d=+0.004 [-0.024,+0.033] | identical 0.00
+A_in     vfh3d        R7.5 g=0.06    n=  30 seg base 0.973 delta 0.976 d=+0.002 [+0.000,+0.007] | point d=+0.002 [+0.000,+0.007] | identical 0.00
+A_in     vfh3d        R7.5 g=0.08    n=  30 seg base 0.973 delta 0.969 d=-0.004 [-0.013,+0.004] | point d=-0.004 [-0.013,+0.004] | identical 0.00
+A_in     vfh3d        R7.5 g=0.1     n=  30 seg base 0.971 delta 0.967 d=-0.004 [-0.011,+0.000] | point d=-0.004 [-0.011,+0.000] | identical 0.00
+A_in     vfh3d        R7.5 g=0.15    n=  30 seg base 0.884 delta 0.873 d=-0.011 [-0.029,+0.007] | point d=-0.011 [-0.029,+0.007] | identical 0.00
+A_in     vfh3d        R7.5 g=0.2     n=  30 seg base 0.778 delta 0.789 d=+0.011 [-0.018,+0.040] | point d=+0.013 [-0.016,+0.042] | identical 0.00
+A_in     vfh3d        R15 g=0.06     n=  30 seg base 0.933 delta 0.931 d=-0.002 [-0.011,+0.007] | point d=-0.002 [-0.011,+0.007] | identical 0.00
+A_in     vfh3d        R15 g=0.08     n=  30 seg base 0.900 delta 0.898 d=-0.002 [-0.016,+0.013] | point d=-0.002 [-0.016,+0.013] | identical 0.00
+A_in     vfh3d        R15 g=0.1      n=  30 seg base 0.864 delta 0.882 d=+0.018 [+0.002,+0.036] | point d=+0.018 [+0.000,+0.036] | identical 0.00
+A_in     vfh3d        R15 g=0.15     n=  30 seg base 0.756 delta 0.762 d=+0.007 [-0.020,+0.033] | point d=+0.009 [-0.018,+0.036] | identical 0.00
+A_in     vfh3d        R15 g=0.2      n=  30 seg base 0.529 delta 0.540 d=+0.011 [-0.022,+0.042] | point d=+0.009 [-0.024,+0.042] | identical 0.00
+A_in     vfh3d        R30 g=0.06     n=  30 seg base 0.740 delta 0.751 d=+0.011 [-0.002,+0.024] | point d=+0.011 [-0.002,+0.024] | identical 0.00
+A_in     vfh3d        R30 g=0.08     n=  30 seg base 0.642 delta 0.647 d=+0.004 [-0.016,+0.024] | point d=+0.004 [-0.016,+0.024] | identical 0.00
+A_in     vfh3d        R30 g=0.1      n=  30 seg base 0.538 delta 0.527 d=-0.011 [-0.040,+0.018] | point d=-0.011 [-0.040,+0.018] | identical 0.00
+A_in     vfh3d        R30 g=0.15     n=  30 seg base 0.331 delta 0.318 d=-0.013 [-0.042,+0.016] | point d=-0.011 [-0.038,+0.018] | identical 0.00
+A_in     vfh3d        R30 g=0.2      n=  30 seg base 0.233 delta 0.227 d=-0.007 [-0.027,+0.016] | point d=-0.007 [-0.027,+0.016] | identical 0.00
+A_in     vfh3d        holo all       n= 150 seg base 0.796 delta 0.802 d=+0.005 [-0.004,+0.015] | point d=+0.002 [-0.008,+0.012] | identical 0.00
+A_in     vfh3d        R7.5 all       n= 150 seg base 0.916 delta 0.915 d=-0.001 [-0.008,+0.006] | point d=-0.001 [-0.008,+0.006] | identical 0.00
+A_in     vfh3d        R15 all        n= 150 seg base 0.796 delta 0.803 d=+0.006 [-0.004,+0.016] | point d=+0.006 [-0.004,+0.016] | identical 0.00
+A_in     vfh3d        R30 all        n= 150 seg base 0.497 delta 0.494 d=-0.003 [-0.013,+0.008] | point d=-0.003 [-0.013,+0.008] | identical 0.00
+A_in     vfh3d        overall        n= 600 seg base 0.751 delta 0.753 d=+0.002 [-0.003,+0.007] | point d=+0.001 [-0.004,+0.006] | identical 0.00
+A_in     surface_apf  holo g=0.06    n=  30 seg base 0.820 delta 0.818 d=-0.002 [-0.007,+0.000] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+A_in     surface_apf  holo g=0.08    n=  30 seg base 0.662 delta 0.662 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  holo g=0.1     n=  30 seg base 0.613 delta 0.613 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  holo g=0.15    n=  30 seg base 0.287 delta 0.282 d=-0.004 [-0.011,+0.000] | point d=-0.004 [-0.011,+0.000] | identical 0.00
+A_in     surface_apf  holo g=0.2     n=  30 seg base 0.122 delta 0.120 d=-0.002 [-0.007,+0.000] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+A_in     surface_apf  R7.5 g=0.06    n=  30 seg base 0.822 delta 0.822 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R7.5 g=0.08    n=  30 seg base 0.762 delta 0.762 d=+0.000 [-0.007,+0.007] | point d=+0.000 [-0.007,+0.007] | identical 0.00
+A_in     surface_apf  R7.5 g=0.1     n=  30 seg base 0.624 delta 0.624 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R7.5 g=0.15    n=  30 seg base 0.456 delta 0.456 d=+0.000 [-0.007,+0.007] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+A_in     surface_apf  R7.5 g=0.2     n=  30 seg base 0.284 delta 0.280 d=-0.004 [-0.011,+0.000] | point d=-0.004 [-0.011,+0.000] | identical 0.00
+A_in     surface_apf  R15 g=0.06     n=  30 seg base 0.720 delta 0.720 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R15 g=0.08     n=  30 seg base 0.593 delta 0.593 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R15 g=0.1      n=  30 seg base 0.513 delta 0.513 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R15 g=0.15     n=  30 seg base 0.249 delta 0.249 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R15 g=0.2      n=  30 seg base 0.122 delta 0.122 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R30 g=0.06     n=  30 seg base 0.522 delta 0.524 d=+0.002 [+0.000,+0.007] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R30 g=0.08     n=  30 seg base 0.400 delta 0.398 d=-0.002 [-0.007,+0.000] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+A_in     surface_apf  R30 g=0.1      n=  30 seg base 0.318 delta 0.316 d=-0.002 [-0.007,+0.000] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+A_in     surface_apf  R30 g=0.15     n=  30 seg base 0.138 delta 0.138 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R30 g=0.2      n=  30 seg base 0.053 delta 0.053 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  holo all       n= 150 seg base 0.501 delta 0.499 d=-0.002 [-0.004,-0.000] | point d=-0.002 [-0.004,-0.000] | identical 0.00
+A_in     surface_apf  R7.5 all       n= 150 seg base 0.590 delta 0.589 d=-0.001 [-0.003,+0.001] | point d=-0.001 [-0.004,+0.000] | identical 0.00
+A_in     surface_apf  R15 all        n= 150 seg base 0.440 delta 0.440 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in     surface_apf  R30 all        n= 150 seg base 0.286 delta 0.286 d=-0.000 [-0.002,+0.001] | point d=-0.001 [-0.002,+0.000] | identical 0.00
+A_in     surface_apf  overall        n= 600 seg base 0.454 delta 0.453 d=-0.001 [-0.002,-0.000] | point d=-0.001 [-0.002,-0.000] | identical 0.00
+A_in_F_records kmpl         holo g=0.06    n=  30 seg base 0.802 delta 0.958 d=+0.156 [+0.129,+0.182] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+A_in_F_records kmpl         holo g=0.08    n=  30 seg base 0.762 delta 0.940 d=+0.178 [+0.149,+0.207] | point d=+0.002 [+0.000,+0.007] | identical 0.00
+A_in_F_records kmpl         holo g=0.1     n=  30 seg base 0.744 delta 0.927 d=+0.182 [+0.149,+0.218] | point d=+0.002 [+0.000,+0.007] | identical 0.00
+A_in_F_records kmpl         holo g=0.15    n=  30 seg base 0.607 delta 0.864 d=+0.258 [+0.216,+0.300] | point d=+0.000 [-0.007,+0.007] | identical 0.00
+A_in_F_records kmpl         holo g=0.2     n=  30 seg base 0.498 delta 0.807 d=+0.309 [+0.269,+0.347] | point d=+0.011 [+0.000,+0.024] | identical 0.00
+A_in_F_records kmpl         R7.5 g=0.06    n=  30 seg base 0.869 delta 0.980 d=+0.111 [+0.087,+0.136] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_in_F_records kmpl         R7.5 g=0.08    n=  30 seg base 0.844 delta 0.969 d=+0.124 [+0.102,+0.147] | point d=+0.002 [-0.004,+0.009] | identical 0.00
+A_in_F_records kmpl         R7.5 g=0.1     n=  30 seg base 0.811 delta 0.969 d=+0.158 [+0.124,+0.191] | point d=+0.007 [+0.000,+0.013] | identical 0.00
+A_in_F_records kmpl         R7.5 g=0.15    n=  30 seg base 0.744 delta 0.918 d=+0.173 [+0.138,+0.209] | point d=-0.002 [-0.011,+0.007] | identical 0.00
+A_in_F_records kmpl         R7.5 g=0.2     n=  30 seg base 0.671 delta 0.856 d=+0.184 [+0.140,+0.231] | point d=-0.013 [-0.027,-0.002] | identical 0.00
+A_in_F_records kmpl         R15 g=0.06     n=  30 seg base 0.827 delta 0.938 d=+0.111 [+0.084,+0.138] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+A_in_F_records kmpl         R15 g=0.08     n=  30 seg base 0.778 delta 0.918 d=+0.140 [+0.107,+0.176] | point d=+0.004 [-0.004,+0.016] | identical 0.00
+A_in_F_records kmpl         R15 g=0.1      n=  30 seg base 0.736 delta 0.904 d=+0.169 [+0.138,+0.204] | point d=-0.004 [-0.013,+0.004] | identical 0.00
+A_in_F_records kmpl         R15 g=0.15     n=  30 seg base 0.620 delta 0.838 d=+0.218 [+0.180,+0.258] | point d=-0.004 [-0.016,+0.007] | identical 0.00
+A_in_F_records kmpl         R15 g=0.2      n=  30 seg base 0.498 delta 0.767 d=+0.269 [+0.224,+0.313] | point d=+0.000 [-0.016,+0.016] | identical 0.00
+A_in_F_records kmpl         R30 g=0.06     n=  30 seg base 0.720 delta 0.909 d=+0.189 [+0.169,+0.209] | point d=-0.009 [-0.018,-0.002] | identical 0.00
+A_in_F_records kmpl         R30 g=0.08     n=  30 seg base 0.640 delta 0.867 d=+0.227 [+0.196,+0.258] | point d=-0.007 [-0.016,+0.002] | identical 0.00
+A_in_F_records kmpl         R30 g=0.1      n=  30 seg base 0.578 delta 0.842 d=+0.264 [+0.231,+0.300] | point d=-0.002 [-0.009,+0.004] | identical 0.00
+A_in_F_records kmpl         R30 g=0.15     n=  30 seg base 0.380 delta 0.673 d=+0.293 [+0.244,+0.342] | point d=-0.011 [-0.027,+0.002] | identical 0.00
+A_in_F_records kmpl         R30 g=0.2      n=  30 seg base 0.251 delta 0.509 d=+0.258 [+0.218,+0.300] | point d=-0.013 [-0.033,+0.007] | identical 0.00
+A_in_F_records kmpl         holo all       n= 150 seg base 0.683 delta 0.899 d=+0.216 [+0.198,+0.235] | point d=+0.003 [-0.000,+0.006] | identical 0.00
+A_in_F_records kmpl         R7.5 all       n= 150 seg base 0.788 delta 0.938 d=+0.150 [+0.135,+0.166] | point d=-0.001 [-0.005,+0.003] | identical 0.00
+A_in_F_records kmpl         R15 all        n= 150 seg base 0.692 delta 0.873 d=+0.181 [+0.163,+0.200] | point d=-0.001 [-0.006,+0.004] | identical 0.00
+A_in_F_records kmpl         R30 all        n= 150 seg base 0.514 delta 0.760 d=+0.246 [+0.229,+0.264] | point d=-0.008 [-0.014,-0.003] | identical 0.00
+A_in_F_records kmpl         overall        n= 600 seg base 0.669 delta 0.868 d=+0.199 [+0.189,+0.208] | point d=-0.002 [-0.004,+0.000] | identical 0.00
+A_out    kmpl         holo g=0.03    n=  30 seg base 0.927 delta 0.964 d=+0.038 [+0.022,+0.053] | point d=+0.000 [+0.000,+0.000] | identical 0.07
+A_out    kmpl         holo g=0.1     n=  30 seg base 0.760 delta 0.896 d=+0.136 [+0.111,+0.160] | point d=+0.004 [+0.000,+0.011] | identical 0.00
+A_out    kmpl         R7.5 g=0.03    n=  30 seg base 0.667 delta 0.791 d=+0.124 [+0.091,+0.158] | point d=-0.000 [-0.009,+0.009] | identical 0.00
+A_out    kmpl         R7.5 g=0.1     n=  30 seg base 0.382 delta 0.580 d=+0.198 [+0.158,+0.240] | point d=-0.013 [-0.031,+0.007] | identical 0.00
+A_out    kmpl         R15 g=0.03     n=  30 seg base 0.580 delta 0.738 d=+0.158 [+0.118,+0.200] | point d=-0.009 [-0.022,+0.004] | identical 0.00
+A_out    kmpl         R15 g=0.1      n=  30 seg base 0.247 delta 0.493 d=+0.247 [+0.202,+0.293] | point d=-0.004 [-0.027,+0.018] | identical 0.00
+A_out    kmpl         R30 g=0.03     n=  30 seg base 0.398 delta 0.540 d=+0.142 [+0.113,+0.171] | point d=+0.000 [-0.011,+0.011] | identical 0.00
+A_out    kmpl         R30 g=0.1      n=  30 seg base 0.109 delta 0.220 d=+0.111 [+0.082,+0.142] | point d=-0.000 [-0.011,+0.011] | identical 0.00
+A_out    kmpl         holo all       n=  60 seg base 0.843 delta 0.930 d=+0.087 [+0.068,+0.107] | point d=+0.002 [+0.000,+0.006] | identical 0.03
+A_out    kmpl         R7.5 all       n=  60 seg base 0.524 delta 0.686 d=+0.161 [+0.133,+0.190] | point d=-0.007 [-0.017,+0.004] | identical 0.00
+A_out    kmpl         R15 all        n=  60 seg base 0.413 delta 0.616 d=+0.202 [+0.169,+0.236] | point d=-0.007 [-0.019,+0.006] | identical 0.00
+A_out    kmpl         R30 all        n=  60 seg base 0.253 delta 0.380 d=+0.127 [+0.106,+0.148] | point d=-0.000 [-0.008,+0.008] | identical 0.00
+A_out    kmpl         overall        n= 240 seg base 0.509 delta 0.653 d=+0.144 [+0.131,+0.158] | point d=-0.003 [-0.007,+0.002] | identical 0.01
+A_out    vfh3d        holo g=0.03    n=  30 seg base 0.960 delta 0.960 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_out    vfh3d        holo g=0.1     n=  30 seg base 0.827 delta 0.818 d=-0.009 [-0.024,+0.007] | point d=-0.009 [-0.024,+0.007] | identical 0.00
+A_out    vfh3d        R7.5 g=0.03    n=  30 seg base 0.949 delta 0.944 d=-0.004 [-0.011,+0.000] | point d=-0.004 [-0.011,+0.000] | identical 0.00
+A_out    vfh3d        R7.5 g=0.1     n=  30 seg base 0.911 delta 0.904 d=-0.007 [-0.024,+0.011] | point d=-0.007 [-0.024,+0.009] | identical 0.00
+A_out    vfh3d        R15 g=0.03     n=  30 seg base 0.842 delta 0.849 d=+0.007 [-0.002,+0.018] | point d=+0.007 [-0.004,+0.020] | identical 0.00
+A_out    vfh3d        R15 g=0.1      n=  30 seg base 0.722 delta 0.722 d=-0.000 [-0.024,+0.024] | point d=-0.000 [-0.024,+0.024] | identical 0.00
+A_out    vfh3d        R30 g=0.03     n=  30 seg base 0.560 delta 0.556 d=-0.004 [-0.024,+0.013] | point d=-0.004 [-0.024,+0.016] | identical 0.00
+A_out    vfh3d        R30 g=0.1      n=  30 seg base 0.247 delta 0.229 d=-0.018 [-0.042,+0.007] | point d=-0.020 [-0.047,+0.004] | identical 0.00
+A_out    vfh3d        holo all       n=  60 seg base 0.893 delta 0.889 d=-0.004 [-0.012,+0.003] | point d=-0.004 [-0.012,+0.003] | identical 0.00
+A_out    vfh3d        R7.5 all       n=  60 seg base 0.930 delta 0.924 d=-0.006 [-0.014,+0.003] | point d=-0.006 [-0.014,+0.003] | identical 0.00
+A_out    vfh3d        R15 all        n=  60 seg base 0.782 delta 0.786 d=+0.003 [-0.010,+0.017] | point d=+0.003 [-0.010,+0.017] | identical 0.00
+A_out    vfh3d        R30 all        n=  60 seg base 0.403 delta 0.392 d=-0.011 [-0.028,+0.004] | point d=-0.012 [-0.029,+0.004] | identical 0.00
+A_out    vfh3d        overall        n= 240 seg base 0.752 delta 0.748 d=-0.004 [-0.011,+0.002] | point d=-0.005 [-0.011,+0.001] | identical 0.00
+A_out    surface_apf  holo g=0.03    n=  30 seg base 0.927 delta 0.927 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_out    surface_apf  holo g=0.1     n=  30 seg base 0.649 delta 0.651 d=+0.002 [+0.000,+0.007] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_out    surface_apf  R7.5 g=0.03    n=  30 seg base 0.753 delta 0.747 d=-0.007 [-0.029,+0.018] | point d=-0.007 [-0.031,+0.016] | identical 0.00
+A_out    surface_apf  R7.5 g=0.1     n=  30 seg base 0.227 delta 0.231 d=+0.004 [+0.000,+0.011] | point d=+0.004 [+0.000,+0.011] | identical 0.00
+A_out    surface_apf  R15 g=0.03     n=  30 seg base 0.522 delta 0.527 d=+0.004 [-0.007,+0.016] | point d=+0.004 [-0.007,+0.016] | identical 0.00
+A_out    surface_apf  R15 g=0.1      n=  30 seg base 0.080 delta 0.084 d=+0.004 [+0.000,+0.011] | point d=+0.002 [+0.000,+0.007] | identical 0.00
+A_out    surface_apf  R30 g=0.03     n=  30 seg base 0.220 delta 0.218 d=-0.002 [-0.007,+0.000] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+A_out    surface_apf  R30 g=0.1      n=  30 seg base 0.038 delta 0.038 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_out    surface_apf  holo all       n=  60 seg base 0.788 delta 0.789 d=+0.001 [+0.000,+0.003] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+A_out    surface_apf  R7.5 all       n=  60 seg base 0.490 delta 0.489 d=-0.001 [-0.013,+0.011] | point d=-0.001 [-0.013,+0.011] | identical 0.00
+A_out    surface_apf  R15 all        n=  60 seg base 0.301 delta 0.306 d=+0.004 [-0.001,+0.011] | point d=+0.003 [-0.002,+0.009] | identical 0.00
+A_out    surface_apf  R30 all        n=  60 seg base 0.129 delta 0.128 d=-0.001 [-0.003,+0.000] | point d=-0.001 [-0.003,+0.000] | identical 0.00
+A_out    surface_apf  overall        n= 240 seg base 0.427 delta 0.428 d=+0.001 [-0.003,+0.004] | point d=+0.000 [-0.003,+0.004] | identical 0.00
+B_x1     kmpl         R30 g=0.06     n=  30 seg base 0.684 delta 0.902 d=+0.218 [+0.182,+0.256] | point d=+0.004 [-0.004,+0.013] | identical 0.00
+B_x1     kmpl         R30 g=0.08     n=  30 seg base 0.578 delta 0.842 d=+0.264 [+0.227,+0.302] | point d=+0.002 [-0.013,+0.016] | identical 0.00
+B_x1     kmpl         R30 g=0.1      n=  30 seg base 0.487 delta 0.782 d=+0.296 [+0.258,+0.333] | point d=-0.004 [-0.018,+0.009] | identical 0.00
+B_x1     kmpl         R30 g=0.15     n=  30 seg base 0.364 delta 0.660 d=+0.296 [+0.258,+0.333] | point d=-0.011 [-0.029,+0.004] | identical 0.00
+B_x1     kmpl         R30 all        n= 120 seg base 0.528 delta 0.797 d=+0.268 [+0.248,+0.289] | point d=-0.002 [-0.009,+0.004] | identical 0.00
+B_x1     kmpl         overall        n= 120 seg base 0.528 delta 0.797 d=+0.268 [+0.249,+0.288] | point d=-0.002 [-0.009,+0.004] | identical 0.00
+B_x1     vfh3d        R30 g=0.06     n=  30 seg base 0.724 delta 0.724 d=-0.000 [-0.022,+0.024] | point d=-0.000 [-0.022,+0.024] | identical 0.00
+B_x1     vfh3d        R30 g=0.08     n=  30 seg base 0.607 delta 0.589 d=-0.018 [-0.040,+0.002] | point d=-0.018 [-0.038,+0.002] | identical 0.00
+B_x1     vfh3d        R30 g=0.1      n=  30 seg base 0.489 delta 0.473 d=-0.016 [-0.040,+0.009] | point d=-0.016 [-0.040,+0.009] | identical 0.00
+B_x1     vfh3d        R30 g=0.15     n=  30 seg base 0.320 delta 0.316 d=-0.004 [-0.031,+0.022] | point d=-0.004 [-0.031,+0.022] | identical 0.00
+B_x1     vfh3d        R30 all        n= 120 seg base 0.535 delta 0.526 d=-0.009 [-0.022,+0.003] | point d=-0.009 [-0.021,+0.003] | identical 0.00
+B_x1     vfh3d        overall        n= 120 seg base 0.535 delta 0.526 d=-0.009 [-0.022,+0.003] | point d=-0.009 [-0.022,+0.003] | identical 0.00
+B_x1     surface_apf  R30 g=0.06     n=  30 seg base 0.518 delta 0.518 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+B_x1     surface_apf  R30 g=0.08     n=  30 seg base 0.396 delta 0.396 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+B_x1     surface_apf  R30 g=0.1      n=  30 seg base 0.273 delta 0.273 d=+0.000 [+0.000,+0.000] | point d=+0.000 [+0.000,+0.000] | identical 0.00
+B_x1     surface_apf  R30 g=0.15     n=  30 seg base 0.129 delta 0.127 d=-0.002 [-0.007,+0.000] | point d=-0.002 [-0.007,+0.000] | identical 0.00
+B_x1     surface_apf  R30 all        n= 120 seg base 0.329 delta 0.328 d=-0.001 [-0.002,+0.000] | point d=-0.001 [-0.002,+0.000] | identical 0.00
+B_x1     surface_apf  overall        n= 120 seg base 0.329 delta 0.328 d=-0.001 [-0.002,+0.000] | point d=-0.001 [-0.002,+0.000] | identical 0.00
+A_in     kmpl-vfh3d           base  holo     n= 150 seg d=-0.114 [-0.135,-0.092] | point d=+0.097 [+0.082,+0.112]
+A_in     kmpl-vfh3d           base  R7.5     n= 150 seg d=-0.128 [-0.147,-0.109] | point d=+0.024 [+0.012,+0.036]
+A_in     kmpl-vfh3d           base  R15      n= 150 seg d=-0.105 [-0.125,-0.084] | point d=+0.077 [+0.058,+0.098]
+A_in     kmpl-vfh3d           base  R30      n= 150 seg d=+0.017 [-0.004,+0.037] | point d=+0.271 [+0.249,+0.292]
+A_in     kmpl-vfh3d           base  overall  n= 600 seg d=-0.082 [-0.094,-0.071] | point d=+0.117 [+0.106,+0.129]
+A_in     kmpl-surface_apf     base  holo     n= 150 seg d=+0.182 [+0.148,+0.216] | point d=+0.396 [+0.359,+0.433]
+A_in     kmpl-surface_apf     base  R7.5     n= 150 seg d=+0.198 [+0.169,+0.229] | point d=+0.349 [+0.318,+0.381]
+A_in     kmpl-surface_apf     base  R15      n= 150 seg d=+0.252 [+0.224,+0.280] | point d=+0.435 [+0.401,+0.468]
+A_in     kmpl-surface_apf     base  R30      n= 150 seg d=+0.228 [+0.207,+0.248] | point d=+0.482 [+0.460,+0.504]
+A_in     kmpl-surface_apf     base  overall  n= 600 seg d=+0.215 [+0.200,+0.230] | point d=+0.415 [+0.399,+0.431]
+A_out    kmpl-vfh3d           delta holo     n=  60 seg d=+0.041 [+0.023,+0.059] | point d=+0.041 [+0.023,+0.060]
+A_out    kmpl-vfh3d           delta R7.5     n=  60 seg d=-0.239 [-0.276,-0.203] | point d=-0.239 [-0.276,-0.203]
+A_out    kmpl-vfh3d           delta R15      n=  60 seg d=-0.170 [-0.211,-0.130] | point d=-0.168 [-0.208,-0.129]
+A_out    kmpl-vfh3d           delta R30      n=  60 seg d=-0.012 [-0.051,+0.027] | point d=-0.012 [-0.050,+0.027]
+A_out    kmpl-vfh3d           delta overall  n= 240 seg d=-0.095 [-0.118,-0.073] | point d=-0.094 [-0.117,-0.072]
+A_out    kmpl-vfh3d           base  holo     n=  60 seg d=-0.050 [-0.072,-0.029] | point d=+0.034 [+0.017,+0.053]
+A_out    kmpl-vfh3d           base  R7.5     n=  60 seg d=-0.406 [-0.453,-0.359] | point d=-0.238 [-0.274,-0.202]
+A_out    kmpl-vfh3d           base  R15      n=  60 seg d=-0.369 [-0.416,-0.321] | point d=-0.158 [-0.196,-0.120]
+A_out    kmpl-vfh3d           base  R30      n=  60 seg d=-0.150 [-0.187,-0.114] | point d=-0.024 [-0.062,+0.014]
+A_out    kmpl-vfh3d           base  overall  n= 240 seg d=-0.244 [-0.271,-0.217] | point d=-0.096 [-0.118,-0.075]
+A_out    kmpl-surface_apf     delta holo     n=  60 seg d=+0.141 [+0.107,+0.178] | point d=+0.141 [+0.107,+0.177]
+A_out    kmpl-surface_apf     delta R7.5     n=  60 seg d=+0.197 [+0.147,+0.249] | point d=+0.197 [+0.147,+0.248]
+A_out    kmpl-surface_apf     delta R15      n=  60 seg d=+0.310 [+0.270,+0.350] | point d=+0.312 [+0.272,+0.351]
+A_out    kmpl-surface_apf     delta R30      n=  60 seg d=+0.252 [+0.218,+0.288] | point d=+0.252 [+0.217,+0.288]
+A_out    kmpl-surface_apf     delta overall  n= 240 seg d=+0.225 [+0.203,+0.246] | point d=+0.226 [+0.204,+0.248]
+A_out    kmpl-surface_apf     base  holo     n=  60 seg d=+0.056 [+0.029,+0.083] | point d=+0.139 [+0.103,+0.174]
+A_out    kmpl-surface_apf     base  R7.5     n=  60 seg d=+0.034 [-0.017,+0.084] | point d=+0.202 [+0.148,+0.256]
+A_out    kmpl-surface_apf     base  R15      n=  60 seg d=+0.112 [+0.078,+0.146] | point d=+0.322 [+0.287,+0.358]
+A_out    kmpl-surface_apf     base  R30      n=  60 seg d=+0.124 [+0.096,+0.154] | point d=+0.251 [+0.218,+0.286]
+A_out    kmpl-surface_apf     base  overall  n= 240 seg d=+0.082 [+0.062,+0.100] | point d=+0.229 [+0.206,+0.250]
+B_x1     kmpl-vfh3d           delta R30      n= 120 seg d=+0.271 [+0.245,+0.297] | point d=+0.271 [+0.244,+0.297]
+B_x1     kmpl-vfh3d           delta overall  n= 120 seg d=+0.271 [+0.244,+0.297] | point d=+0.271 [+0.245,+0.297]
+B_x1     kmpl-vfh3d           base  R30      n= 120 seg d=-0.007 [-0.031,+0.017] | point d=+0.264 [+0.240,+0.288]
+B_x1     kmpl-vfh3d           base  overall  n= 120 seg d=-0.007 [-0.030,+0.017] | point d=+0.264 [+0.240,+0.288]
+B_x1     kmpl-surface_apf     delta R30      n= 120 seg d=+0.468 [+0.446,+0.492] | point d=+0.468 [+0.446,+0.492]
+B_x1     kmpl-surface_apf     delta overall  n= 120 seg d=+0.468 [+0.446,+0.492] | point d=+0.468 [+0.445,+0.492]
+B_x1     kmpl-surface_apf     base  R30      n= 120 seg d=+0.199 [+0.176,+0.223] | point d=+0.470 [+0.447,+0.493]
+B_x1     kmpl-surface_apf     base  overall  n= 120 seg d=+0.199 [+0.176,+0.223] | point d=+0.470 [+0.447,+0.494]

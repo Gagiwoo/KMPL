@@ -1,0 +1,244 @@
+{
+ "script": "r10_confirm_edge_check.py",
+ "tune_plan": "<runs>/confirm/conf_tune_vfh_holo_plan.json",
+ "axes": {
+  "margin": [
+   0.0,
+   3.0,
+   8.0
+  ],
+  "mu": [
+   [
+    5.0,
+    2.0,
+    2.0
+   ],
+   [
+    8.0,
+    2.0,
+    2.0
+   ]
+  ],
+  "mu_idx": [
+   0,
+   1
+  ],
+  "tau_high": [
+   0.1,
+   0.25,
+   0.5,
+   0.8
+  ],
+  "tau_ratio": [
+   0.5,
+   0.8
+  ],
+  "turn_mask": [
+   "off"
+  ]
+ },
+ "rows": [
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.03,
+   "cfg_id": "vfh3d-bdbc04f61b",
+   "params": {
+    "margin": 3.0,
+    "mu": [
+     8.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 1,
+    "tau_high": 0.25,
+    "tau_ratio": 0.8,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.045,
+   "cfg_id": "vfh3d-bdbc04f61b",
+   "params": {
+    "margin": 3.0,
+    "mu": [
+     8.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 1,
+    "tau_high": 0.25,
+    "tau_ratio": 0.8,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.06,
+   "cfg_id": "vfh3d-b8d5bb38fc",
+   "params": {
+    "margin": 3.0,
+    "mu": [
+     8.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 1,
+    "tau_high": 0.1,
+    "tau_ratio": 0.8,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.08,
+   "cfg_id": "vfh3d-2b5489fa34",
+   "params": {
+    "margin": 3.0,
+    "mu": [
+     8.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 1,
+    "tau_high": 0.1,
+    "tau_ratio": 0.5,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.1,
+   "cfg_id": "vfh3d-2b5489fa34",
+   "params": {
+    "margin": 3.0,
+    "mu": [
+     8.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 1,
+    "tau_high": 0.1,
+    "tau_ratio": 0.5,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.15,
+   "cfg_id": "vfh3d-9973690a28",
+   "params": {
+    "margin": 0.0,
+    "mu": [
+     8.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 1,
+    "tau_high": 0.25,
+    "tau_ratio": 0.8,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "inside",
+   "dyn": "holo",
+   "gamma": 0.2,
+   "cfg_id": "vfh3d-71ff46ede9",
+   "params": {
+    "margin": 0.0,
+    "mu": [
+     5.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 0,
+    "tau_high": 0.1,
+    "tau_ratio": 0.5,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "holo",
+   "gamma": 0.0,
+   "cfg_id": "vfh3d-71ff46ede9",
+   "params": {
+    "margin": 0.0,
+    "mu": [
+     5.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 0,
+    "tau_high": 0.1,
+    "tau_ratio": 0.5,
+    "turn_mask": "off"
+   },
+   "n_tied": 24,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "holo",
+   "gamma": 0.03,
+   "cfg_id": "vfh3d-96da747de4",
+   "params": {
+    "margin": 3.0,
+    "mu": [
+     5.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 0,
+    "tau_high": 0.5,
+    "tau_ratio": 0.5,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  },
+  {
+   "mission_set": "outside",
+   "dyn": "holo",
+   "gamma": 0.1,
+   "cfg_id": "vfh3d-4355e62c6f",
+   "params": {
+    "margin": 3.0,
+    "mu": [
+     8.0,
+     2.0,
+     2.0
+    ],
+    "mu_idx": 1,
+    "tau_high": 0.25,
+    "tau_ratio": 0.5,
+    "turn_mask": "off"
+   },
+   "n_tied": 1,
+   "open_edge": []
+  }
+ ],
+ "n_cells": 10,
+ "n_open_edge": 0
+}

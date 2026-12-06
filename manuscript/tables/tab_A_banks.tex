@@ -1,0 +1,23 @@
+\begin{table}[H]
+\caption{Setting ranges of the reactive methods and the number of inside cells whose selected setting lay at an open end of a range.}
+\label{tab:A-banks}
+\centering
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash}p{0.15\textwidth}>{\RaggedRight\arraybackslash}X>{\RaggedRight\arraybackslash}p{0.09\textwidth}>{\RaggedRight\arraybackslash}p{0.12\textwidth}@{}}
+\toprule
+Method & Setting axes and values & Settings & Inside cells with a selected setting at an open end \\
+\midrule
+Surface-distance APF & $k_{\mathrm{rep}}$: 1, 8, 64, 512, 4096; $\rho_0$: 2, 6.4, 20.5 m; $\kappa=k_{\mathrm{rot}}/k_{\mathrm{rep}}$: 0, 1, 4, 16, 64; $k_{\mathrm{wall}}$: 0, 8, 64, 512 (factorial of 180 settings with $\kappa\leq16$ and $k_{\mathrm{wall}}\leq64$, plus 32 settings with $\kappa=64$ or $k_{\mathrm{wall}}=512$) & 212 & 8 of 28 \\
+\addlinespace
+Center-distance APF with wall term & $\beta_{\mathrm{mult}}$: 1, 2, 4, 8, 16, 32; $d_{\mathrm{safe}}=\rho_0$: 12, 25, 40 m; $g_{\mathrm{w}}$: 0, 0.25, 1, 4 & 72 & 3 of 28 \\
+\addlinespace
+VFH+ & $r_{\mathrm{add}}$: 0, 3, 8 m; $h_{\mathrm{high}}$: 0.1, 0.25, 0.5, 0.8; $r_h$: 0.5, 0.8; $(\mu_1,\mu_2,\mu_3)$: (5, 2, 2); (8, 2, 2); turn mask: horizontal, off (holonomic: off only) & 96 (48 holonomic) & 0 of 28 ($r_{\mathrm{add}}$) \\
+\addlinespace
+Center-distance APF without wall term & $\beta_{\mathrm{mult}}$: 1, 2, 4, 8, 16, 32; $d_{\mathrm{safe}}$: 12, 25, 40 m & 18 & not assessed \\
+\bottomrule
+\end{tabularx}
+\begin{flushleft}\footnotesize
+Cells are the four dynamics models at densities 0.03--0.20 (seven densities); no selection was tied on the tuning seeds in any of these cells. The upper end of $\rho_0$ (20.5 m) is the sensing limit and is not counted as open, although it was selected in all 28 cells. The VFH+ threshold $h_{\mathrm{high}}$ was selected at its largest value (0.8) in seven of the 28 cells and at its smallest value (0.1) in seven; its range was extended once after the evaluation (Table~\ref{tab:A-edge}). The enlargement margin $r_{\mathrm{add}}$ was selected at 0 in all 21 turn-constrained cells. The three open-end cells of the center-distance APF with wall term are two with $\beta_{\mathrm{mult}}=32$ and one with $g_{\mathrm{w}}=4$.
+\end{flushleft}
+\end{table}

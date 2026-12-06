@@ -1,0 +1,23 @@
+Execution environment record, written 2026-11-21 by a read-only query of the current Python environment.
+Evaluation-time values stored in confirm/d4/bridge.json: machine AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD; platform Windows-10-10.0.19045-SP0; python 3.13.5; numpy 2.2.6.
+Current environment: python 3.13.5; numpy 2.2.6; platform Windows-10-10.0.19045-SP0.
+Match of Python and NumPy versions with the stored values: yes.
+
+pip list (current environment, packages relevant to the runs):
+gymnasium==1.2.2
+Jinja2==3.1.6
+jinja2-time==0.2.0
+matplotlib==3.10.0
+matplotlib-inline==0.1.6
+numpy==2.2.6
+numpydoc==1.7.0
+psutil==6.1.1
+pydantic==2.13.4
+pydantic_core==2.46.4
+pydantic-settings==2.6.1
+pytest==8.3.4
+pytest-cov==7.1.0
+scipy==1.15.3
+threadpoolctl==3.5.0
+
+Installed memory (GB, Win32_ComputerSystem): 31.891902923584

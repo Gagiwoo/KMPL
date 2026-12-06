@@ -1,0 +1,35 @@
+{
+ "script": "r12_scene_figure.py",
+ "seeds": "5001-5030",
+ "R_obs": 8.0,
+ "rows": {
+  "0.06": {
+   "counts_equal": true,
+   "n_obstacles": 140,
+   "chain_size_histogram": {
+    "5": 840
+   },
+   "median_nn_center_distance_uniform": 20.564014053751904,
+   "median_nn_center_distance_cluster": 18.53484267216532
+  },
+  "0.1": {
+   "counts_equal": true,
+   "n_obstacles": 233,
+   "chain_size_histogram": {
+    "5": 1380,
+    "3": 30
+   },
+   "median_nn_center_distance_uniform": 18.74835588921762,
+   "median_nn_center_distance_cluster": 18.01903214387003
+  },
+  "0.15": {
+   "counts_equal": true,
+   "n_obstacles": 350,
+   "chain_size_histogram": {
+    "5": 2100
+   },
+   "median_nn_center_distance_uniform": 17.69011601392062,
+   "median_nn_center_distance_cluster": 17.358235622316116
+  }
+ }
+}

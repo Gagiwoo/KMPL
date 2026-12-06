@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+reproduced/
+# records extracted from runs_archives/ by extract_record_archives.py
+runs/**/records/
+runs/r13_measure/replay_rows.jsonl
+runs/r13_measure/seg_depth.jsonl
+runs/r13_measure/dwa_timing/heavy_rep2.raw.json
+runs/r13_measure/dwa_timing/heavy_rep3.raw.json

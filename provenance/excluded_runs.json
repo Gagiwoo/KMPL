@@ -1,0 +1,32 @@
+[
+ {
+  "path": "confirm/conf_tune_center_wall/records",
+  "files": 28800,
+  "reason": "confirmatory tuning records (available on request)"
+ },
+ {
+  "path": "confirm/conf_tune_dwa/records",
+  "files": 420,
+  "reason": "confirmatory tuning records (available on request)"
+ },
+ {
+  "path": "confirm/conf_tune_legacy/records",
+  "files": 7200,
+  "reason": "confirmatory tuning records (available on request)"
+ },
+ {
+  "path": "confirm/conf_tune_surface/records",
+  "files": 84800,
+  "reason": "confirmatory tuning records (available on request)"
+ },
+ {
+  "path": "confirm/conf_tune_vfh_holo/records",
+  "files": 4800,
+  "reason": "confirmatory tuning records (available on request)"
+ },
+ {
+  "path": "confirm/conf_tune_vfh_turn/records",
+  "files": 28800,
+  "reason": "confirmatory tuning records (available on request)"
+ }
+]

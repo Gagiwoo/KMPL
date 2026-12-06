@@ -1,0 +1,9 @@
+R30   g=0.08   kappa        64 -> 64       reached 60 -> 60 / 150 changed=False at_new_edge=False tied=1
+R30   g=0.1    kappa        64 -> 64       reached 43 -> 43 / 150 changed=False at_new_edge=False tied=1
+holo  g=0.03   kappa        64 -> 64       reached 141 -> 141 / 150 changed=False at_new_edge=False tied=1
+R7.5  g=0.03   k_wall      512 -> 512      reached 142 -> 142 / 150 changed=False at_new_edge=False tied=1
+R7.5  g=0.045  k_wall      512 -> 4096     reached 131 -> 135 / 150 changed=True at_new_edge=False tied=1
+R7.5  g=0.08   k_wall      512 -> 4096     reached 114 -> 117 / 150 changed=True at_new_edge=False tied=1
+holo  g=0.045  k_wall      512 -> 512      reached 133 -> 133 / 150 changed=False at_new_edge=False tied=1
+holo  g=0.06   k_wall      512 -> 32768    reached 123 -> 126 / 150 changed=True at_new_edge=True tied=1
+eval jobs 240

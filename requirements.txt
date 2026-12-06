@@ -1,0 +1,7 @@
+numpy==2.2.6
+scipy==1.15.3
+gymnasium==1.2.2
+matplotlib==3.10.0
+pandas==2.2.3
+pytest==8.3.4
+threadpoolctl==3.5.0

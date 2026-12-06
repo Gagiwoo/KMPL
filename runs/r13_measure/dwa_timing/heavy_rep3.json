@@ -1,0 +1,302 @@
+{
+ "script": "r13_decision_timing.py",
+ "cpu_load_before": 4.7,
+ "cpu_load_after": 4.8,
+ "note": "single process; decision = policy.act call; KMPL/DWA include their rollouts",
+ "rows": [
+  {
+   "method": "dwa",
+   "cfg_id": "dwa-0c3333553c",
+   "params": {
+    "speeds": [
+     6.0,
+     10.0
+    ],
+    "weights": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dyn": "R15",
+   "gamma": 0.1,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 11568,
+   "mean_ms": 66.63316458333333,
+   "median_ms": 71.4549,
+   "p95_ms": 78.29911499999999,
+   "p99_ms": 86.77873199999999,
+   "max_ms": 114.2335,
+   "frac_over_100ms": 0.00025933609958506224,
+   "cpu_mean_ms": 66.56563364453665,
+   "wall_over_cpu": 1.00101450155432,
+   "n_loc_mean": 5.490663900414938,
+   "n_loc_p95": 9.0,
+   "first_call_ms": 73.8298,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 15,
+   "before_first_contact": {
+    "n_decisions": 11553,
+    "mean_ms": 66.71454812602788,
+    "median_ms": 71.4598,
+    "p95_ms": 78.30424,
+    "p99_ms": 86.778792,
+    "max_ms": 114.2335,
+    "frac_over_100ms": 0.00025967281225655674
+   }
+  },
+  {
+   "method": "dwa",
+   "cfg_id": "dwa-a5876fa91a",
+   "params": {
+    "speeds": [
+     6.0,
+     10.0
+    ],
+    "weights": [
+     0.5,
+     0.2,
+     0.3
+    ]
+   },
+   "dyn": "R15",
+   "gamma": 0.2,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 11758,
+   "mean_ms": 62.52136455179452,
+   "median_ms": 65.7991,
+   "p95_ms": 77.764015,
+   "p99_ms": 87.256676,
+   "max_ms": 109.5711,
+   "frac_over_100ms": 0.0003401939105290015,
+   "cpu_mean_ms": 62.47475123320292,
+   "wall_over_cpu": 1.000746114513007,
+   "n_loc_mean": 10.520581731587004,
+   "n_loc_p95": 15.0,
+   "first_call_ms": 67.9966,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 42,
+   "before_first_contact": {
+    "n_decisions": 11716,
+    "mean_ms": 62.730551416865815,
+    "median_ms": 65.84015,
+    "p95_ms": 77.7735,
+    "p99_ms": 87.25802,
+    "max_ms": 109.5711,
+    "frac_over_100ms": 0.0003414134516899966
+   }
+  },
+  {
+   "method": "dwa",
+   "cfg_id": "dwa-147dca48e6",
+   "params": {
+    "speeds": [
+     6.0,
+     10.0
+    ],
+    "weights": [
+     0.7,
+     0.2,
+     0.1
+    ]
+   },
+   "dyn": "R30",
+   "gamma": 0.15,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 11398,
+   "mean_ms": 67.71793692753114,
+   "median_ms": 71.81665000000001,
+   "p95_ms": 79.82131,
+   "p99_ms": 86.62143600000002,
+   "max_ms": 110.9343,
+   "frac_over_100ms": 0.00026320407088962973,
+   "cpu_mean_ms": 67.68183014563958,
+   "wall_over_cpu": 1.0005334782143724,
+   "n_loc_mean": 8.01166871380944,
+   "n_loc_p95": 12.0,
+   "first_call_ms": 80.3402,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 51,
+   "before_first_contact": {
+    "n_decisions": 11347,
+    "mean_ms": 67.9702531770512,
+    "median_ms": 71.8386,
+    "p95_ms": 79.82711,
+    "p99_ms": 86.63224799999998,
+    "max_ms": 110.9343,
+    "frac_over_100ms": 0.00026438706265973383
+   }
+  },
+  {
+   "method": "kmpl_k75",
+   "cfg_id": "frozen_k75",
+   "params": {},
+   "dyn": "R15",
+   "gamma": 0.1,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 10966,
+   "mean_ms": 146.87598958599307,
+   "median_ms": 161.7273,
+   "p95_ms": 174.82825,
+   "p99_ms": 188.57428000000002,
+   "max_ms": 225.7462,
+   "frac_over_100ms": 0.8916651468174357,
+   "cpu_mean_ms": 146.77326509210286,
+   "wall_over_cpu": 1.0006998855944627,
+   "n_loc_mean": 5.586540215210651,
+   "n_loc_p95": 9.0,
+   "first_call_ms": 158.3388,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 116,
+   "before_first_contact": {
+    "n_decisions": 10850,
+    "mean_ms": 146.92239858064517,
+    "median_ms": 161.66755,
+    "p95_ms": 174.21722,
+    "p99_ms": 188.144237,
+    "max_ms": 225.7462,
+    "frac_over_100ms": 0.8926267281105991
+   }
+  },
+  {
+   "method": "kmpl_k75",
+   "cfg_id": "frozen_k75",
+   "params": {},
+   "dyn": "R15",
+   "gamma": 0.2,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 10661,
+   "mean_ms": 127.32995602663915,
+   "median_ms": 131.7836,
+   "p95_ms": 175.0919,
+   "p99_ms": 197.37107999999998,
+   "max_ms": 575.2479,
+   "frac_over_100ms": 0.7491792514773473,
+   "cpu_mean_ms": 126.83202795234969,
+   "wall_over_cpu": 1.0039258859321916,
+   "n_loc_mean": 10.960604070912673,
+   "n_loc_p95": 15.0,
+   "first_call_ms": 157.8261,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 36,
+   "before_first_contact": {
+    "n_decisions": 10625,
+    "mean_ms": 127.72637690352943,
+    "median_ms": 132.0615,
+    "p95_ms": 175.11414,
+    "p99_ms": 197.380872,
+    "max_ms": 575.2479,
+    "frac_over_100ms": 0.7517176470588235
+   }
+  },
+  {
+   "method": "kmpl_k75",
+   "cfg_id": "frozen_k75",
+   "params": {},
+   "dyn": "R30",
+   "gamma": 0.15,
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005
+   ],
+   "n_decisions": 9922,
+   "mean_ms": 138.8590490223745,
+   "median_ms": 150.47930000000002,
+   "p95_ms": 177.28366,
+   "p99_ms": 192.41843599999996,
+   "max_ms": 684.5869,
+   "frac_over_100ms": 0.8407579117113485,
+   "cpu_mean_ms": 138.61400171336425,
+   "wall_over_cpu": 1.0017678395110257,
+   "n_loc_mean": 8.215682322112478,
+   "n_loc_p95": 12.0,
+   "first_call_ms": 170.831,
+   "matches_record": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "includes_decisions_after_first_contact": true,
+   "n_decisions_after_first_contact": 63,
+   "before_first_contact": {
+    "n_decisions": 9859,
+    "mean_ms": 139.68551258748352,
+    "median_ms": 150.9026,
+    "p95_ms": 177.29945,
+    "p99_ms": 192.437714,
+    "max_ms": 684.5869,
+    "frac_over_100ms": 0.8461304391926159
+   }
+  }
+ ]
+}

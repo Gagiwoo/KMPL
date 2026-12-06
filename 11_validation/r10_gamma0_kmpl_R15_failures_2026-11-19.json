@@ -1,0 +1,82 @@
+[
+ {
+  "seed": 5004,
+  "uav": 11,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.59,
+  "goal_to_wall": 2.39,
+  "steps_after_closest": 6
+ },
+ {
+  "seed": 5009,
+  "uav": 10,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.04,
+  "goal_to_wall": 4.0,
+  "steps_after_closest": 9
+ },
+ {
+  "seed": 5011,
+  "uav": 5,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.46,
+  "goal_to_wall": 3.01,
+  "steps_after_closest": 9
+ },
+ {
+  "seed": 5024,
+  "uav": 7,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.18,
+  "goal_to_wall": 2.66,
+  "steps_after_closest": 8
+ },
+ {
+  "seed": 5025,
+  "uav": 10,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.63,
+  "goal_to_wall": 1.74,
+  "steps_after_closest": 8
+ },
+ {
+  "seed": 5025,
+  "uav": 13,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.75,
+  "goal_to_wall": 3.29,
+  "steps_after_closest": 9
+ },
+ {
+  "seed": 5027,
+  "uav": 0,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.68,
+  "goal_to_wall": 1.92,
+  "steps_after_closest": 9
+ },
+ {
+  "seed": 5027,
+  "uav": 11,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.26,
+  "goal_to_wall": 2.83,
+  "steps_after_closest": 5
+ },
+ {
+  "seed": 5029,
+  "uav": 4,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 6.09,
+  "goal_to_wall": 1.86,
+  "steps_after_closest": 7
+ },
+ {
+  "seed": 5030,
+  "uav": 1,
+  "outcome": "boundary_failure",
+  "min_goal_dist": 5.1,
+  "goal_to_wall": 2.67,
+  "steps_after_closest": 8
+ }
+]

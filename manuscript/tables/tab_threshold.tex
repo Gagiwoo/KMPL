@@ -1,0 +1,39 @@
+\begin{table}[H]
+\caption{Density at which mean contact-free reach falls to the threshold $\tau$, by linear interpolation between tested densities (inside missions; post hoc).}
+\label{tab:threshold}
+\centering
+\fontsize{7}{8.4}\selectfont
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+$R_{\min}$ (m) & $\tau$ & KMPL & \shortstack{KMPL,\\segment rule} & VFH+ & \shortstack{Surface-distance\\APF} \\
+\midrule
+Holonomic & 0.40 & $>0.20$ & $>0.20$ & $>0.20$ & 0.133 [0.128, 0.139] \\
+ & 0.45 & $>0.20$ & $>0.20$ & $>0.20$ & 0.125 [0.120, 0.131] \\
+ & 0.50 & $>0.20$ & 0.199 (47.1\% $>0.20$) & $>0.20$ & 0.117 [0.112, 0.123] \\
+ & 0.55 & $>0.20$ & 0.176 (2.8\% $>0.20$) & $>0.20$ & 0.110 [0.104, 0.115] \\
+ & 0.60 & $>0.20$ & 0.153 [0.137, 0.174] & $>0.20$ & 0.102 [0.091, 0.108] \\
+\midrule
+7.5 & 0.40 & $>0.20$ & $>0.20$ & $>0.20$ & 0.167 [0.155, 0.178] \\
+ & 0.45 & $>0.20$ & $>0.20$ & $>0.20$ & 0.152 [0.141, 0.164] \\
+ & 0.50 & $>0.20$ & $>0.20$ & $>0.20$ & 0.137 [0.128, 0.151] \\
+ & 0.55 & $>0.20$ & $>0.20$ & $>0.20$ & 0.122 [0.113, 0.132] \\
+ & 0.60 & $>0.20$ & $>0.20$ & $>0.20$ & 0.107 [0.098, 0.117] \\
+\midrule
+14.6 & 0.40 & $>0.20$ & $>0.20$ & $>0.20$ & 0.121 [0.114, 0.128] \\
+ & 0.45 & $>0.20$ & $>0.20$ & $>0.20$ & 0.112 [0.104, 0.119] \\
+ & 0.50 & $>0.20$ & 0.199 (47.3\% $>0.20$) & $>0.20$ & 0.103 [0.093, 0.110] \\
+ & 0.55 & $>0.20$ & 0.179 (1.2\% $>0.20$) & 0.196 (20.0\% $>0.20$) & 0.091 [0.080, 0.102] \\
+ & 0.60 & $>0.20$ & 0.158 [0.142, 0.173] & 0.185 (0.1\% $>0.20$) & 0.079 [0.073, 0.089] \\
+\midrule
+30 & 0.40 & $>0.20$ & 0.145 [0.137, 0.154] & 0.134 [0.126, 0.142] & 0.080 [0.074, 0.090] \\
+ & 0.45 & $>0.20$ & 0.132 [0.125, 0.140] & 0.122 [0.113, 0.129] & 0.072 [0.065, 0.079] \\
+ & 0.50 & $>0.20$ & 0.120 [0.112, 0.127] & 0.110 [0.099, 0.118] & 0.064 [0.058, 0.071] \\
+ & 0.55 & 0.191 (15.3\% $>0.20$) & 0.107 [0.098, 0.115] & 0.098 [0.091, 0.108] & 0.057 [0.053, 0.063] \\
+ & 0.60 & 0.176 (0.1\% $>0.20$) & 0.093 [0.081, 0.103] & 0.089 [0.080, 0.097] & 0.051 [0.047, 0.056] \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+Sampled rule unless stated. Brackets give 95\% bootstrap intervals over seeds; where some resamples do not cross within the tested range, their share (percentage of resamples above 0.20) is given in parentheses instead. The curves include the missions in which every method made contact within 2 s of the start (Section~\ref{subsec:main-results}). The segment rule was re-evaluated only at densities 0.06--0.20, so its column interpolates within that range.
+\end{flushleft}
+\end{table}

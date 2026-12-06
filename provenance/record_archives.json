@@ -1,0 +1,266 @@
+{
+ "schema": 1,
+ "archives": [
+  {
+   "archive": "runs_archives/bigfiles__r13_measure.tar.xz",
+   "extract_to": "runs",
+   "label": "bigfiles__r13_measure",
+   "member_count": 2,
+   "raw_bytes": 11148044,
+   "sha256": "f17e05a7a02f05430d7e4a7c6cc2e77b520cb5c43731bf18fd74cd92f368d3ca",
+   "size": 624976
+  },
+  {
+   "archive": "runs_archives/bigfiles__r13_measure__dwa_timing.tar.xz",
+   "extract_to": "runs",
+   "label": "bigfiles__r13_measure__dwa_timing",
+   "member_count": 2,
+   "raw_bytes": 2026966,
+   "sha256": "cad3ad42a6d88fe5f178d68f33c2c81606ebc518cf5ca0761459c31c8e6ddcb4",
+   "size": 418696
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_center_wall.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_center_wall",
+   "member_count": 1560,
+   "raw_bytes": 15265302,
+   "sha256": "088c05bb1e88a440b9aa0f665f1c3c8baee6416c811fd4a49a72bedb6291b91c",
+   "size": 1769036
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_dwa_s1.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_dwa_s1",
+   "member_count": 180,
+   "raw_bytes": 1740263,
+   "sha256": "59e206d455d7afd8c608f5a0ade38e93f25ddbd66c5535a5ea3839de8d7e0f40",
+   "size": 213520
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_dwa_s2.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_dwa_s2",
+   "member_count": 180,
+   "raw_bytes": 1739984,
+   "sha256": "1debaa28a7181f984268c7705283ec436040fb1efa278f0a8c08a2c1ad3f3fe5",
+   "size": 220672
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_kmpl.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_kmpl",
+   "member_count": 1560,
+   "raw_bytes": 14957624,
+   "sha256": "5aaaa4282fd90a665db603137f433beb5f0c506e5dfc8c94d884519f57d85f28",
+   "size": 1040728
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_kmpl_k75.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_kmpl_k75",
+   "member_count": 180,
+   "raw_bytes": 1732594,
+   "sha256": "adb676625f2976d9c32090ab78aa2d298f3cb84456239e187d5e5b1afc4ad8a0",
+   "size": 184420
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_legacy.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_legacy",
+   "member_count": 1560,
+   "raw_bytes": 15157902,
+   "sha256": "23e6f61df56475af0884f827b2ac3459cdde0bd732a249fe2ae09c1965afcc3f",
+   "size": 1607912
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_surface.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_surface",
+   "member_count": 1560,
+   "raw_bytes": 15233877,
+   "sha256": "d7f8756c34d6aff08ae975874df3ecbddec6ab87e4df3aac6a36c3cd1d04b91b",
+   "size": 1768388
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_vfh_holo.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_vfh_holo",
+   "member_count": 390,
+   "raw_bytes": 3778269,
+   "sha256": "c703cfce2dbe1d4b615244b346e02fb77e044d4a4487644022cca6680377d47d",
+   "size": 485812
+  },
+  {
+   "archive": "runs_archives/confirm__conf_eval_vfh_turn.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__conf_eval_vfh_turn",
+   "member_count": 1170,
+   "raw_bytes": 11393805,
+   "sha256": "3dfbdd48a8475ab8b01c8bc1a78badfdf82f71d12b1de3d2a52af5690aa16f9c",
+   "size": 1132140
+  },
+  {
+   "archive": "runs_archives/confirm__r5_2__r5_2_eval.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__r5_2__r5_2_eval",
+   "member_count": 240,
+   "raw_bytes": 2339975,
+   "sha256": "0e5c40b116951c5e41f6288a0d02f7e59965a1e1f86f8fe95d8ca87e02fb3bca",
+   "size": 312344
+  },
+  {
+   "archive": "runs_archives/confirm__r5_2__r5_2_tune.tar.xz",
+   "extract_to": "runs",
+   "label": "confirm__r5_2__r5_2_tune",
+   "member_count": 2960,
+   "raw_bytes": 28928124,
+   "sha256": "525074258902bfc318b1abf6aee64708f9d3dc8212b0b4b3807eab217bb15a69",
+   "size": 2941244
+  },
+  {
+   "archive": "runs_archives/r11__r11_clear.tar.xz",
+   "extract_to": "runs",
+   "label": "r11__r11_clear",
+   "member_count": 600,
+   "raw_bytes": 5789454,
+   "sha256": "35fd8f621f552dd8a4b8e5b74bf3c88dd6f3af35d4a8476e818cbd0b92533600",
+   "size": 484624
+  },
+  {
+   "archive": "runs_archives/r11__r11_h.tar.xz",
+   "extract_to": "runs",
+   "label": "r11__r11_h",
+   "member_count": 240,
+   "raw_bytes": 2321877,
+   "sha256": "92e13d8b156c05f297dea73fa065a154535b0e813a4f711c89f3318a7993a265",
+   "size": 239264
+  },
+  {
+   "archive": "runs_archives/r11__r11_shape.tar.xz",
+   "extract_to": "runs",
+   "label": "r11__r11_shape",
+   "member_count": 1080,
+   "raw_bytes": 10111970,
+   "sha256": "69efead81b15588a5c4a86f7ee9c9f7a893db8345dc344ccf30232b99882b220",
+   "size": 1202352
+  },
+  {
+   "archive": "runs_archives/r12__r12_m1.tar.xz",
+   "extract_to": "runs",
+   "label": "r12__r12_m1",
+   "member_count": 540,
+   "raw_bytes": 5239304,
+   "sha256": "86e2d2a345a93b1072a7c6defc27d2d7feea1d33ea84d5d691418bd4263623f9",
+   "size": 555144
+  },
+  {
+   "archive": "runs_archives/r12__r12_n1.tar.xz",
+   "extract_to": "runs",
+   "label": "r12__r12_n1",
+   "member_count": 360,
+   "raw_bytes": 3342425,
+   "sha256": "07d4b1d086095685bfbd8370a909af368196841d98502cad8345f4120bbdf34f",
+   "size": 392756
+  },
+  {
+   "archive": "runs_archives/r12__r12_x1.tar.xz",
+   "extract_to": "runs",
+   "label": "r12__r12_x1",
+   "member_count": 480,
+   "raw_bytes": 4674995,
+   "sha256": "aa857c11a1f70a04a74679250e5f247fd90abaafb238b28705704776c73990d8",
+   "size": 445460
+  },
+  {
+   "archive": "runs_archives/r14__r14_clear.tar.xz",
+   "extract_to": "runs",
+   "label": "r14__r14_clear",
+   "member_count": 180,
+   "raw_bytes": 1676046,
+   "sha256": "0fc014b4b62a381e5c75bb354baf40c991b444c7ef4ae05a6f87a1f255ca33a0",
+   "size": 199968
+  },
+  {
+   "archive": "runs_archives/r14__r14_cluster.tar.xz",
+   "extract_to": "runs",
+   "label": "r14__r14_cluster",
+   "member_count": 540,
+   "raw_bytes": 5072687,
+   "sha256": "21858e506d1bafbd35086762939dc4b92d3f36c2c4a9bfe436a5ce19b324b306",
+   "size": 595896
+  },
+  {
+   "archive": "runs_archives/r15__r5__r5_eval.tar.xz",
+   "extract_to": "runs",
+   "label": "r15__r5__r5_eval",
+   "member_count": 120,
+   "raw_bytes": 1173816,
+   "sha256": "a3facb245498b8a776a019a39711591f83d54ba3e5b5b2b6d70ffe976dd84749",
+   "size": 163060
+  },
+  {
+   "archive": "runs_archives/r15__r5__r5_tune.tar.xz",
+   "extract_to": "runs",
+   "label": "r15__r5__r5_tune",
+   "member_count": 5760,
+   "raw_bytes": 56534371,
+   "sha256": "494b280c9716ef6a9570f41a37707a06115bdb3772a6d662deeba216064243f1",
+   "size": 4613596
+  },
+  {
+   "archive": "runs_archives/r15__r6__r6_control.tar.xz",
+   "extract_to": "runs",
+   "label": "r15__r6__r6_control",
+   "member_count": 30,
+   "raw_bytes": 290294,
+   "sha256": "045c1e4254f8c5b8e930b110d7a0b5ac6f9d02b9f9ffb852a854f3e0419f402b",
+   "size": 50980
+  },
+  {
+   "archive": "runs_archives/r15__r6__r6_h30.tar.xz",
+   "extract_to": "runs",
+   "label": "r15__r6__r6_h30",
+   "member_count": 120,
+   "raw_bytes": 1159629,
+   "sha256": "db7d08bdfb2358b7c009379939d3654df9cf212aa81da7b2147f1091718e801d",
+   "size": 141744
+  },
+  {
+   "archive": "runs_archives/r16__r16a_in.tar.xz",
+   "extract_to": "runs",
+   "label": "r16__r16a_in",
+   "member_count": 1200,
+   "raw_bytes": 11899102,
+   "sha256": "1c6d65584da87b1379bfe7a81764a60fdea6150e0c38f7e7a71753eac982b3ff",
+   "size": 1368964
+  },
+  {
+   "archive": "runs_archives/r16__r16a_out.tar.xz",
+   "extract_to": "runs",
+   "label": "r16__r16a_out",
+   "member_count": 720,
+   "raw_bytes": 7083753,
+   "sha256": "3d65149cd0051fd0baa91355cf2a0beeab913f190c899e9e8c6c9cdbe8d7db19",
+   "size": 829740
+  },
+  {
+   "archive": "runs_archives/r16__r16b_x1.tar.xz",
+   "extract_to": "runs",
+   "label": "r16__r16b_x1",
+   "member_count": 240,
+   "raw_bytes": 2390559,
+   "sha256": "7cbcc5c201f32ccdc52fa666bd696fe8d71c6d1f9b1b82e7320a4750f0160fca",
+   "size": 293872
+  },
+  {
+   "archive": "runs_archives/r16__r16c_kmplH.tar.xz",
+   "extract_to": "runs",
+   "label": "r16__r16c_kmplH",
+   "member_count": 600,
+   "raw_bytes": 5789872,
+   "sha256": "d2a366c14cd38a0b5efcebdc290dd116574b062ff67bb53712fb9178dd05adbb",
+   "size": 484188
+  }
+ ]
+}

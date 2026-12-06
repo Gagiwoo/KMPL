@@ -1,0 +1,24 @@
+\begin{table}[H]
+\caption{Post hoc Hybrid A* path check with the dynamics and initial velocities of the evaluation (450 single-UAV missions per cell). A mission without a certified path is undetermined, not infeasible.}
+\label{tab:astar}
+\centering
+\fontsize{7.5}{9}\selectfont
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+$R_{\min}$ (m) & $\gamma$ & \shortstack{Missions with\\a certified path} & KMPL & VFH+ & \shortstack{Surface-distance\\APF} & \shortstack{Uncertified, all five\\in contact within 2 s} & \shortstack{Uncertified,\\KMPL reached} \\
+\midrule
+30 & 0.15 & 348/450 & 51/142 & 204/301 & 287/388 & 84/102 & 11/102 \\
+ & 0.20 & 306/450 & 90/215 & 206/345 & 282/426 & 109/144 & 19/144 \\
+\midrule
+14.6 & 0.15 & 401/450 & 24/71 & 61/110 & 289/338 & 47/49 & 2/49 \\
+ & 0.20 & 386/450 & 45/105 & 147/211 & 331/395 & 59/64 & 4/64 \\
+\midrule
+7.5 & 0.15 & 426/450 & 12/36 & 29/52 & 220/244 & 22/24 & 0/24 \\
+ & 0.20 & 417/450 & 26/59 & 70/100 & 289/322 & 28/33 & 0/33 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+For each method, the entry is the number of its failed missions (no contact-free reach, sampled rule) that have a certified path, out of all its failed missions. The last two columns count, out of the uncertified missions of the cell, those in which all five methods of Table~\ref{tab:main} made an obstacle contact within the first 2 s and those that KMPL reached. Of the certified paths, 309 and 264 at 30 m, 367 and 340 at 14.6 m and 398 and 366 at 7.5 m are also contact-free under the segment rule (densities 0.15 and 0.20). The holonomic model was not checked because the search primitives are built for the turn-constrained models.
+\end{flushleft}
+\end{table}

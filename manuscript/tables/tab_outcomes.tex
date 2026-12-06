@@ -1,0 +1,41 @@
+\begin{table}[H]
+\caption{Share of the 450 inside missions per cell by first terminating event: obstacle contact, boundary exit or timeout (sampled rule).}
+\label{tab:outcomes}
+\centering
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llccccccccc@{}}
+\toprule
+& & \multicolumn{3}{c}{KMPL} & \multicolumn{3}{c}{VFH+} & \multicolumn{3}{c}{Surface-distance APF} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+$R_{\min}$ (m) & $\gamma$ & contact & exit & timeout & contact & exit & timeout & contact & exit & timeout \\
+\midrule
+Holonomic & 0.06 & 0.040 & 0.000 & 0.000 & 0.082 & 0.009 & 0.004 & 0.153 & 0.027 & 0.000 \\
+ & 0.08 & 0.062 & 0.000 & 0.000 & 0.113 & 0.007 & 0.007 & 0.302 & 0.036 & 0.000 \\
+ & 0.10 & 0.076 & 0.000 & 0.000 & 0.162 & 0.009 & 0.009 & 0.369 & 0.018 & 0.000 \\
+ & 0.15 & 0.136 & 0.000 & 0.000 & 0.269 & 0.002 & 0.000 & 0.647 & 0.067 & 0.000 \\
+ & 0.20 & 0.204 & 0.000 & 0.000 & 0.322 & 0.007 & 0.000 & 0.769 & 0.109 & 0.000 \\
+\midrule
+7.5 & 0.06 & 0.020 & 0.000 & 0.000 & 0.027 & 0.000 & 0.000 & 0.173 & 0.004 & 0.000 \\
+ & 0.08 & 0.031 & 0.002 & 0.000 & 0.027 & 0.000 & 0.000 & 0.231 & 0.007 & 0.000 \\
+ & 0.10 & 0.038 & 0.000 & 0.000 & 0.029 & 0.000 & 0.000 & 0.369 & 0.007 & 0.000 \\
+ & 0.15 & 0.078 & 0.002 & 0.000 & 0.116 & 0.000 & 0.000 & 0.536 & 0.007 & 0.000 \\
+ & 0.20 & 0.131 & 0.000 & 0.000 & 0.222 & 0.000 & 0.000 & 0.711 & 0.004 & 0.000 \\
+\midrule
+14.6 & 0.06 & 0.038 & 0.022 & 0.000 & 0.051 & 0.000 & 0.016 & 0.273 & 0.007 & 0.000 \\
+ & 0.08 & 0.062 & 0.024 & 0.000 & 0.089 & 0.002 & 0.009 & 0.393 & 0.013 & 0.000 \\
+ & 0.10 & 0.071 & 0.020 & 0.000 & 0.124 & 0.002 & 0.009 & 0.473 & 0.013 & 0.000 \\
+ & 0.15 & 0.136 & 0.022 & 0.000 & 0.238 & 0.000 & 0.007 & 0.729 & 0.022 & 0.000 \\
+ & 0.20 & 0.213 & 0.020 & 0.000 & 0.464 & 0.004 & 0.000 & 0.858 & 0.020 & 0.000 \\
+\midrule
+30 & 0.06 & 0.073 & 0.007 & 0.002 & 0.156 & 0.067 & 0.038 & 0.436 & 0.040 & 0.000 \\
+ & 0.08 & 0.113 & 0.011 & 0.002 & 0.233 & 0.078 & 0.044 & 0.576 & 0.024 & 0.000 \\
+ & 0.10 & 0.142 & 0.013 & 0.000 & 0.353 & 0.089 & 0.018 & 0.649 & 0.033 & 0.000 \\
+ & 0.15 & 0.291 & 0.022 & 0.002 & 0.598 & 0.071 & 0.000 & 0.840 & 0.022 & 0.000 \\
+ & 0.20 & 0.460 & 0.018 & 0.000 & 0.733 & 0.033 & 0.000 & 0.900 & 0.047 & 0.000 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+Timeout: not finished within 700 steps. Each mission is classified by its first terminating event, so the three shares and the contact-free reach of Table~\ref{tab:main} sum to one in each cell. Missions in which all five methods of Table~\ref{tab:main} made an obstacle contact within the first 2 s (post hoc count): 0.02, 0.05 and 0.06 at $R_{\min}=7.5$ m, 0.06, 0.10 and 0.13 at 14.6 m and 0.10, 0.19 and 0.24 at 30 m for $\gamma=0.10$, 0.15 and 0.20; these are part of the contact share of every method.
+\end{flushleft}
+\end{table}

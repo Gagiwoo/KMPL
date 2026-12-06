@@ -1,0 +1,165 @@
+{
+ "script": "r13_vfh_upper_fc_timeouts.py",
+ "version": "exact segment rule (per-UAV replay, r13_vfh_seg_peruav.py)",
+ "rule": "upper = (segment reaches + exits with no point or segment contact before the exit + timeouts with no point or segment contact) / n_uav",
+ "checks_5001_5030": {
+  "episodes": 120,
+  "identical": 120,
+  "seg_reach_equal": 120,
+  "exits_equal": 120
+ },
+ "checks_6001_6030": {
+  "episodes": 120,
+  "identical": 120,
+  "seg_reach_equal": 120,
+  "exits_equal": 120
+ },
+ "seeds_5001_5030": [
+  {
+   "dyn": "R30",
+   "gamma": 0.06,
+   "kmpl_clear": 0.908888888888889,
+   "vfh3d_seg": 0.7400000000000002,
+   "exits_credited": 30,
+   "timeouts_credited": 17,
+   "timeouts_all": 18,
+   "upper_exits_only": 0.8066666666666669,
+   "d_upper_exits_only": 0.10222222222222227,
+   "d_exits_only_equals_task_D": true,
+   "upper_exits_and_timeouts": 0.8444444444444446,
+   "d_upper_exits_and_timeouts": 0.06444444444444447,
+   "ci95": [
+    0.035555555555555576,
+    0.09333333333333337
+   ]
+  },
+  {
+   "dyn": "R30",
+   "gamma": 0.08,
+   "kmpl_clear": 0.8666666666666668,
+   "vfh3d_seg": 0.6422222222222225,
+   "exits_credited": 35,
+   "timeouts_credited": 20,
+   "timeouts_all": 20,
+   "upper_exits_only": 0.7200000000000002,
+   "d_upper_exits_only": 0.1466666666666667,
+   "d_exits_only_equals_task_D": true,
+   "upper_exits_and_timeouts": 0.7644444444444447,
+   "d_upper_exits_and_timeouts": 0.10222222222222224,
+   "ci95": [
+    0.06666666666666667,
+    0.13777777777777783
+   ]
+  },
+  {
+   "dyn": "R30",
+   "gamma": 0.1,
+   "kmpl_clear": 0.8422222222222224,
+   "vfh3d_seg": 0.5377777777777779,
+   "exits_credited": 40,
+   "timeouts_credited": 8,
+   "timeouts_all": 10,
+   "upper_exits_only": 0.6266666666666668,
+   "d_upper_exits_only": 0.21555555555555558,
+   "d_exits_only_equals_task_D": true,
+   "upper_exits_and_timeouts": 0.6444444444444446,
+   "d_upper_exits_and_timeouts": 0.1977777777777778,
+   "ci95": [
+    0.15777777777777782,
+    0.2377777777777778
+   ]
+  },
+  {
+   "dyn": "R30",
+   "gamma": 0.15,
+   "kmpl_clear": 0.6733333333333335,
+   "vfh3d_seg": 0.33111111111111113,
+   "exits_credited": 32,
+   "timeouts_credited": 0,
+   "timeouts_all": 2,
+   "upper_exits_only": 0.40222222222222226,
+   "d_upper_exits_only": 0.2711111111111111,
+   "d_exits_only_equals_task_D": true,
+   "upper_exits_and_timeouts": 0.40222222222222226,
+   "d_upper_exits_and_timeouts": 0.2711111111111111,
+   "ci95": [
+    0.2266666666666666,
+    0.31777777777777777
+   ]
+  }
+ ],
+ "seeds_6001_6030": [
+  {
+   "dyn": "R30",
+   "gamma": 0.06,
+   "kmpl_clear": 0.9022222222222223,
+   "vfh3d_seg": 0.7244444444444446,
+   "exits_credited": 24,
+   "timeouts_credited": 22,
+   "timeouts_all": 25,
+   "upper_exits_only": 0.7777777777777779,
+   "d_upper_exits_only": 0.1244444444444445,
+   "d_exits_only_equals_task_D": true,
+   "upper_exits_and_timeouts": 0.8266666666666668,
+   "d_upper_exits_and_timeouts": 0.07555555555555557,
+   "ci95": [
+    0.046666666666666676,
+    0.10222222222222226
+   ]
+  },
+  {
+   "dyn": "R30",
+   "gamma": 0.08,
+   "kmpl_clear": 0.8422222222222223,
+   "vfh3d_seg": 0.6066666666666667,
+   "exits_credited": 35,
+   "timeouts_credited": 23,
+   "timeouts_all": 24,
+   "upper_exits_only": 0.6844444444444446,
+   "d_upper_exits_only": 0.15777777777777788,
+   "d_exits_only_equals_task_D": true,
+   "upper_exits_and_timeouts": 0.7355555555555557,
+   "d_upper_exits_and_timeouts": 0.10666666666666667,
+   "ci95": [
+    0.07555555555555558,
+    0.1377777777777778
+   ]
+  },
+  {
+   "dyn": "R30",
+   "gamma": 0.1,
+   "kmpl_clear": 0.7822222222222223,
+   "vfh3d_seg": 0.48888888888888893,
+   "exits_credited": 39,
+   "timeouts_credited": 19,
+   "timeouts_all": 23,
+   "upper_exits_only": 0.5755555555555555,
+   "d_upper_exits_only": 0.20666666666666664,
+   "d_exits_only_equals_task_D": true,
+   "upper_exits_and_timeouts": 0.6177777777777779,
+   "d_upper_exits_and_timeouts": 0.16444444444444445,
+   "ci95": [
+    0.12222222222222223,
+    0.20666666666666664
+   ]
+  },
+  {
+   "dyn": "R30",
+   "gamma": 0.15,
+   "kmpl_clear": 0.66,
+   "vfh3d_seg": 0.32,
+   "exits_credited": 31,
+   "timeouts_credited": 7,
+   "timeouts_all": 8,
+   "upper_exits_only": 0.388888888888889,
+   "d_upper_exits_only": 0.2711111111111111,
+   "d_exits_only_equals_task_D": true,
+   "upper_exits_and_timeouts": 0.4044444444444445,
+   "d_upper_exits_and_timeouts": 0.2555555555555556,
+   "ci95": [
+    0.21555555555555553,
+    0.2933333333333334
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+\begin{table}[H]
+\caption{Contact-free reach on three non-uniform obstacle layouts with the same number of obstacles as the uniform layout (inside missions, 30 seeds per row).}
+\label{tab:layouts}
+\centering
+\fontsize{8}{9.6}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllcccc@{}}
+\toprule
+& & & \multicolumn{2}{c}{KMPL} & VFH+ & \shortstack{Surface\\APF} \\
+\cmidrule(lr){4-5}
+Layout & $R_{\min}$ (m) & $\gamma$ & sampled & segment & segment & segment \\
+\midrule
+Weakly clustered & 14.6 & 0.06 & 0.911 & 0.791 & 0.922 & 0.638 \\
+ & 14.6 & 0.10 & 0.882 & 0.707 & 0.842 & 0.413 \\
+ & 14.6 & 0.15 & 0.847 & 0.587 & 0.669 & 0.200 \\
+ & 30 & 0.06 & 0.853 & 0.662 & 0.722 & 0.484 \\
+ & 30 & 0.10 & 0.767 & 0.496 & 0.511 & 0.260 \\
+ & 30 & 0.15 & 0.602 & 0.324 & 0.256 & 0.118 \\
+\midrule
+Strongly clustered & 14.6 & 0.06 & 0.911 & 0.789 & 0.858 & 0.600 \\
+ & 14.6 & 0.10 & 0.853 & 0.656 & 0.764 & 0.409 \\
+ & 14.6 & 0.15 & 0.782 & 0.556 & 0.651 & 0.222 \\
+ & 30 & 0.06 & 0.829 & 0.651 & 0.689 & 0.498 \\
+ & 30 & 0.10 & 0.702 & 0.498 & 0.491 & 0.298 \\
+ & 30 & 0.15 & 0.587 & 0.353 & 0.324 & 0.173 \\
+\midrule
+Chains & 14.6 & 0.06 & 0.896 & 0.784 & 0.918 & 0.669 \\
+ & 14.6 & 0.10 & 0.818 & 0.667 & 0.802 & 0.469 \\
+ & 14.6 & 0.15 & 0.791 & 0.587 & 0.758 & 0.278 \\
+ & 30 & 0.06 & 0.813 & 0.671 & 0.729 & 0.531 \\
+ & 30 & 0.10 & 0.720 & 0.513 & 0.529 & 0.369 \\
+ & 30 & 0.15 & 0.638 & 0.378 & 0.349 & 0.189 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+Reactive settings are those selected on the uniform layout and were not retuned; the values are descriptive. For VFH+ and the surface-distance APF the two contact rules differed by at most 0.004. No method has a margin, and the reactive methods were not run with the margin on these layouts. The layouts are post hoc; generation rules and dispersion ratios are given in Appendix~\ref{app:simulator}.
+\end{flushleft}
+\end{table}

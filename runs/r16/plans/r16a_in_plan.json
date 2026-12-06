@@ -1,0 +1,2622 @@
+{
+ "name": "r16a_in",
+ "stages": [
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-b8d5bb38fc_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 3.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.1,
+       "tau_ratio": 0.8,
+       "turn_mask": "off"
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-2b5489fa34_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 3.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.1,
+       "tau_ratio": 0.5,
+       "turn_mask": "off"
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.08
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-2b5489fa34_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 3.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.1,
+       "tau_ratio": 0.5,
+       "turn_mask": "off"
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-9973690a28_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.25,
+       "tau_ratio": 0.8,
+       "turn_mask": "off"
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-71ff46ede9_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        5.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 0,
+       "tau_high": 0.1,
+       "tau_ratio": 0.5,
+       "turn_mask": "off"
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-efb5bf73ae_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        5.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 0,
+       "tau_high": 0.8,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-3a5eb8aea1_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.8,
+       "tau_ratio": 0.8,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.08
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-c2ab850df8_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.8,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-960951ca8e_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.5,
+       "tau_ratio": 0.8,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-5a39f5387c_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        5.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 0,
+       "tau_high": 0.8,
+       "tau_ratio": 0.8,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-bf7ad5fe11_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        5.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 0,
+       "tau_high": 0.5,
+       "tau_ratio": 0.8,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-8aa481a6fd_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        5.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 0,
+       "tau_high": 0.5,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.08
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-8aa481a6fd_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        5.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 0,
+       "tau_high": 0.5,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-8aa481a6fd_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        5.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 0,
+       "tau_high": 0.5,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-db277c8ab6_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.5,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-707261fb56_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.25,
+       "tau_ratio": 0.8,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-117eb83ba6_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        5.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 0,
+       "tau_high": 0.1,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.08
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-e298e3055e_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.25,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-e298e3055e_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.25,
+       "tau_ratio": 0.5,
+       "turn_mask": "horizontal",
+       "wall_mode": "arc"
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "vfh3d-3b2c97bc00_d0.013149",
+     "params": {
+      "inner_method": "vfh3d",
+      "inner_params": {
+       "margin": 0.0,
+       "mu": [
+        8.0,
+        2.0,
+        2.0
+       ],
+       "mu_idx": 1,
+       "tau_high": 0.1,
+       "tau_ratio": 0.5,
+       "turn_mask": "off",
+       "wall_mode": "arc"
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-7e8256e05e_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 512.0,
+       "k_rot": 2048.0,
+       "k_wall": 512.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-44ebbff6ff_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 8.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.08
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-ffed9c5409_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 1024.0,
+       "k_wall": 64.0,
+       "kappa": 16.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-cfa600023c_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 512.0,
+       "k_rot": 2048.0,
+       "k_wall": 64.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-98f9dc198e_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 512.0,
+       "k_rot": 2048.0,
+       "k_wall": 8.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "holo",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "holo"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-8a7afab16e_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 64.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-1d6a5ac629_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 512.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.08
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-5f45b0c95c_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 8.0,
+       "k_rot": 128.0,
+       "k_wall": 64.0,
+       "kappa": 16.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-8a7afab16e_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 64.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-8a7afab16e_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 64.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R7.5",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R7.5"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-8a7afab16e_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 64.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-44ebbff6ff_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 8.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.08
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-8a7afab16e_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 64.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-ed5e8c1988_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 8.0,
+       "k_rot": 128.0,
+       "k_wall": 0.0,
+       "kappa": 16.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-44ebbff6ff_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 8.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R15",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R15"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-44ebbff6ff_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 8.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.06
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-9d9dbfd239_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 8.0,
+       "k_rot": 512.0,
+       "k_wall": 8.0,
+       "kappa": 64.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.08
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-9d9dbfd239_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 8.0,
+       "k_rot": 512.0,
+       "k_wall": 8.0,
+       "kappa": 64.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.1
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-44ebbff6ff_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 64.0,
+       "k_rot": 256.0,
+       "k_wall": 8.0,
+       "kappa": 4.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.15
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  },
+  {
+   "stage": "r16a_in",
+   "method": "r16_equal_margin_policy:MarginView",
+   "cfgs": [
+    {
+     "cfg_id": "surface_apf-a9023e55ce_d0.013149",
+     "params": {
+      "inner_method": "surface_apf",
+      "inner_params": {
+       "eta": 512.0,
+       "k_rot": 8192.0,
+       "k_wall": 0.0,
+       "kappa": 16.0,
+       "rho0": 20.5,
+       "rho_wall": 20.0
+      },
+      "dyn": "R30",
+      "delta": 0.013148795220223164
+     }
+    }
+   ],
+   "dyn": [
+    "R30"
+   ],
+   "gamma": [
+    0.2
+   ],
+   "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5030
+   ],
+   "mission_sets": [
+    "inside"
+   ]
+  }
+ ],
+ "max_steps": 700,
+ "sense_radius": 30.0
+}
