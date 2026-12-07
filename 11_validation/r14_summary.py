@@ -157,7 +157,7 @@ def n1():
 
 def main():
     res = dict(script="r14_summary.py", post_hoc=True, descriptive=True, seeds="5001-5030",
-               prespec='planning file of 2026-11-21',
+               prespec='rule fixed before the runs',
                geometry=geometry(), shape=shape(), m2=m2(), n1=n1())
     p = OUT / "r14_summary_2026-11-21.json"
     p.write_text(json.dumps(res, indent=1), encoding="ascii")

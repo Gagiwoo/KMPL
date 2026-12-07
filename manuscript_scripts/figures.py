@@ -2,7 +2,7 @@
 
 fig_reach: data are the stored means and stored seed-bootstrap 95% intervals of T2_main_inside (10000 resamples, rng 20261117).
 fig_layouts: scenes come from the evaluation scene generator (validation_r10/scenes.py in the code version used for the layout runs),
-seed 5001, density 0.10, same call as in 11_validation/r12_scene_figure.py.
+seed 5001, density 0.10.
 """
 import sys
 
@@ -69,12 +69,12 @@ def fig_reach():
     fig.savefig(FIG_DIR / "fig_reach.png", dpi=300)
     plt.close(fig)
     PROV["fig_reach"] = (
-        "Figure 3 (fig:reach). File fig_reach.pdf/.png. Data: r10_revision_tables_2026-11-19.json T2_main_inside (40 rows): kmpl, vfh, surface_apf with the stored seed-bootstrap 95% intervals ci_kmpl, ci_vfh, ci_surface_apf "
+        "Figure 2 (fig:reach). File fig_reach.pdf/.png. Data: r10_revision_tables_2026-11-19.json T2_main_inside (40 rows): kmpl, vfh, surface_apf with the stored seed-bootstrap 95% intervals ci_kmpl, ci_vfh, ci_surface_apf "
         "(10000 resamples, rng 20261117; stored, nothing recomputed; the per-seed records were not needed). Inside missions, sampled contact rule, 30 seeds, ten densities 0..0.20 on a linear axis. "
         "Four panels (holonomic, 7.5, 14.6, 30 m), three methods (KMPL, VFH+, surface-distance APF), shaded bands = stored intervals. Assertion: every mean lies inside its interval. "
-        "Style: fonts and widths follow 11_validation/publication_figure_style.py (text width 392.9 pt, 6.5 pt text, DejaVu Sans, TrueType-embedded PDF); the curve code of analyze_r9_primary_for_paper.py was not reused because it plots the "
-        "previous 20-condition data; the heat map is omitted as instructed. Colours: Okabe-Ito blue/vermillion/green plus distinct markers and line styles. "
-        "Intended caption: \"Contact-free reach against obstacle density for inside missions under the sampled rule (mean and 95% interval over 30 seeds).\"")
+        "Style: fonts and widths follow 11_validation/publication_figure_style.py (text width 392.9 pt, 6.5 pt text, DejaVu Sans, TrueType-embedded PDF). "
+        "Colours: Okabe-Ito blue/vermillion/green plus distinct markers and line styles. "
+        "Caption: \"Contact-free reach against obstacle density for inside missions under the sampled rule (mean and 95% interval over 30 seeds).\"")
 
 
 def _cluster_regen(S, kind, nn, seed, scene_obstacles):
@@ -188,14 +188,14 @@ def fig_layouts():
     plt.close(fig)
     dist = {k: np.linalg.norm(scn[k].obstacles[:, :2] - cen[k][0][cen[k][1]][:, :2], axis=1) for k in cen}
     PROV["fig_layouts"] = (
-        "Figure 3 (fig:layouts), 2 x 2 top views: (a) uniform, (b) weakly clustered, (c) chains, (d) strongly clustered; file names unchanged (fig_layouts.pdf/.png). Scenes: validation_r10.scenes.make_scene_r10(0.10, 5001, mission_set) for inside, inside_cluster, inside_chain and inside_cluster_strong "
-        "from <runs>/code_snapshot_I_20261121/crescent (no simulation run; a one-off check showed that the uniform, weakly clustered and chain scenes of snapshot I, including starts and goals, are identical to those of snapshot H used before, at seed 5001 and gamma 0.06, 0.10, 0.15). "
+        "Figure 3 (fig:layouts), 2 x 2 top views: (a) uniform, (b) weakly clustered, (c) chains, (d) strongly clustered; files fig_layouts.pdf/.png. Scenes: validation_r10.scenes.make_scene_r10(0.10, 5001, mission_set) for inside, inside_cluster, inside_chain and inside_cluster_strong "
+        "from code/crescent, code version I (no simulation run; the uniform, weakly clustered and chain scenes, including starts and goals, are identical in code versions H and I at seed 5001 and gamma 0.06, 0.10, 0.15). "
         f"Top view (x, y) of all spheres at radius R_OBS = {R:g} m; grey level = sphere centre height on a fixed range {zlo:g}--{zhi:g} m with a vertical colour bar. All four layouts hold {nn} spheres (asserted). "
         f"Cluster centres regenerated from the generator's own random stream for both cluster layouts and asserted equal to the scene (np.array_equal): weakly clustered {n_cen['cluster']} centres (one per {cen['cluster'][2]} obstacles, s.d. {cen['cluster'][3]:g} m), "
         f"strongly clustered {n_cen['strong']} centres (one per {cen['strong'][2]} obstacles, s.d. {cen['strong'][3]:g} m; read from the run, ceil({nn}/{cen['strong'][2]})). "
         f"Median plan distance sphere-to-centre: weak {np.median(dist['cluster']):.0f} m (max {dist['cluster'].max():.0f}), strong {np.median(dist['strong']):.0f} m (max {dist['strong'].max():.0f}). Thin grey lines join each sphere to its centre; centres are dark-red crosses; thin dark-red lines in (c) join touching spheres. "
         f"Chain layout at seed 5001: groups connected at centre distance exactly 2R have sizes {dict((int(s_), sizes.count(s_)) for s_ in sorted(set(sizes)))}. "
-        f"Caption proposal: \"Top view of the obstacle layouts for one seed at density 0.10: (a) uniform, (b) weakly clustered, (c) chains of touching spheres and (d) strongly clustered. Each panel shows {nn} spheres with a center spacing of at least 16 m; the gray level gives the sphere height, "
+        f"Caption: \"Top view of the obstacle layouts for one seed at density 0.10: (a) uniform, (b) weakly clustered, (c) chains of touching spheres and (d) strongly clustered. Each panel shows {nn} spheres with a center spacing of at least 16 m; the gray level gives the sphere height, "
         f"crosses mark the {n_cen['cluster']} (b) and {n_cen['strong']} (d) cluster centers and lines join each sphere to its center or to the sphere it touches.\"")
     return sizes
 

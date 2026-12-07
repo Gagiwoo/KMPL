@@ -36,7 +36,7 @@
  },
  "max_steps": 700,
  "name": "dev_tune_vfh3d_turn_arc",
- "note": "Same 96-config bank and tuning seeds as dev_tune_vfh3d_turn; every config adds wall_mode=arc (inert for turn_mask=off). Recorded in r10_AB_rule_draft addendum 4 before any arc result on dev eval seeds.",
+ "note": "Same 96-config bank and tuning seeds as dev_tune_vfh3d_turn; every config adds wall_mode=arc (inert for turn_mask=off). Fixed before any arc result on the development evaluation seeds.",
  "sense_radius": 30.0,
  "stages": [
   {

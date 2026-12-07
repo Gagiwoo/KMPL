@@ -1,6 +1,6 @@
-# r14 strong cluster: geometry selection (2026-11-21)
+# r14 strong cluster: geometry selection
 
-Rule fixed in planning file of 2026-11-21 before any geometry. VMR = 4x4 horizontal quadrat variance (ddof 1) / mean of obstacle-centre counts, median over seeds 5001-5030. No reach results used.
+Rule fixed before any geometry was generated. VMR = 4x4 horizontal quadrat variance (ddof 1) / mean of obstacle-centre counts, median over seeds 5001-5030. No reach results used.
 
 | layout | feasible (0.06/0.10/0.15) | VMR 0.06 | VMR 0.10 | VMR 0.15 | NN median 0.10 (m) | empty frac 0.10 | rule |
 |---|---|---|---|---|---|---|---|

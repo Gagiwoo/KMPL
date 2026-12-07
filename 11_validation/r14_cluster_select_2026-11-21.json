@@ -1,6 +1,6 @@
 {
  "script": "r14_cluster_select.py",
- "prespec": "planning file of 2026-11-21",
+ "prespec": "rule fixed before any geometry was generated",
  "generator": "scenes.py inside_cluster logic, parameterized (m, sigma), stream 5005",
  "seeds": "5001-5030",
  "gammas": [

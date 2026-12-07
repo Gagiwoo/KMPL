@@ -3,7 +3,7 @@
  "post_hoc": true,
  "descriptive": true,
  "seeds": "5001-5030",
- "prespec": "planning file of 2026-11-21",
+ "prespec": "rule fixed before the runs",
  "geometry": {
   "strong": {
    "rule": "K = ceil(n/48) uniform centres, N(0, 20^2 I) offsets, stream 5005",

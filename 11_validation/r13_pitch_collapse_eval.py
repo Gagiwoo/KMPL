@@ -1,6 +1,6 @@
 """Pitch-candidate collapse on the evaluation runs: how often KMPL's three pitch candidates per yaw stop being different motions.
 
-Same measurement as r10_pitch_collapse_diag.py (5 development scenes), here on the confirmatory evaluation
+Measured on the evaluation
 episodes (conf_eval_kmpl, code version D, seeds 5001-5030):
   main cells inside and outside x {R7.5, R15, R30} x gamma {0.03, 0.10}
   extra cells inside x {R7.5, R15, R30} x gamma {0.06, 0.15, 0.20} (reported separately)
@@ -22,7 +22,6 @@ import r13_replay_common as R
 
 V = Path(__file__).resolve().parent
 KEYS = ("analytic", "lt15_1e6", "le5_1e6", "lt15_1e3", "le5_1e3", "elev_abs_gt30")
-OLD = V / "r10_pitch_collapse_diag_2026-11-17.json"
 
 
 def summarize():
@@ -51,17 +50,10 @@ def summarize():
     rng["inside_all_densities"] = {k: [min(c[k] for c in inside_all), max(c[k] for c in inside_all)] for k in KEYS}
     n_ep = sum(c["n_episodes"] for c in out["main"] + out["extra_inside"])
     n_id = sum(c["episodes_identical_to_record"] for c in out["main"] + out["extra_inside"])
-    old = json.loads(OLD.read_text())
-    old_main = [{k: s[k] for k in ("mission_set", "dyn", "gamma", "decisions") + KEYS} for s in old["summary"]]
-    old_rng = {ms: {k: [min(s[k] for s in old_main if s["mission_set"] == ms),
-                        max(s[k] for s in old_main if s["mission_set"] == ms)] for k in KEYS}
-               for ms in ("inside", "outside")}
-    doc = dict(script="r13_pitch_collapse_eval.py", source="conf_eval_kmpl records, snapshot D, seeds 5001-5030",
+    doc = dict(script="r13_pitch_collapse_eval.py", source="conf_eval_kmpl records, code version D, seeds 5001-5030",
                definition=("share of KMPL decisions (all UAVs, all steps, pooled over 30 seeds per cell) at which all "
                            "three pitch candidates of every yaw lie beyond the climb limit on the same side"),
-               episodes=n_ep, episodes_identical_to_record=n_id, summary=out, min_max_over_cells=rng,
-               old_dev_values=dict(source="r10_pitch_collapse_diag_2026-11-17.json (5 dev seeds 42,123,7,2024,99)",
-                                   summary=old_main, min_max_over_cells=old_rng))
+               episodes=n_ep, episodes_identical_to_record=n_id, summary=out, min_max_over_cells=rng)
     p = V / "r13_pitch_collapse_eval_2026-11-21.json"
     p.write_text(json.dumps(doc, indent=1), encoding="ascii")
     for name in out:

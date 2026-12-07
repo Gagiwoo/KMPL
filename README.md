@@ -70,6 +70,7 @@ This shows that the packaged code replays the stored records; it does not replac
 
 The '#' comments of the Python sources were removed, and docstrings were rewritten to describe what the code does (development history, dates and working notes were removed). Message strings were shortened in File S1 already. The executable code is unchanged:
 `provenance/release_comment_cleanup.json` records, per source file, the sha256 of the original used for the runs, of the original after the path replacement, and of the packaged file, and the AST fingerprint (docstrings removed and string constants blanked), which is identical for the original and the packaged file; `verify_code_fingerprint.py` recomputes all of them.
+One exception: in `11_validation/r13_pitch_collapse_eval.py` the comparison with a development output (field `old_dev_values`) was removed from the code and from its stored output; the measurement is unchanged, and the new fingerprint is recorded with a note.
 The original scripts contain absolute paths of the authors' machine; here they are replaced by paths relative to the repository root (`11_validation/` and `manuscript_scripts/` find `runs/` and `code/` one level above themselves).
 The code hashes stored in the records (`code_sha256`) are computed over the original files; the same json lists them per code version, so a record can be matched to its version.
 
@@ -125,9 +126,9 @@ Run on 2026-12-07 on Windows 10 with Python 3.13.5 (NumPy 2.2.6, SciPy 1.15.3, M
 | Step | Result |
 |---|---|
 | `verify_release.py` | all files match SHA256SUMS.txt |
-| `verify_code_fingerprint.py` | 100 source files: release hashes and AST fingerprints match; code_sha256 of the 5 code versions recomputed |
+| `verify_code_fingerprint.py` | 98 source files: release hashes and AST fingerprints match; code_sha256 of the 5 code versions recomputed |
 | `extract_record_archives.py` | 24,354 record files extracted, archive hashes and member counts match |
-| `reproduce_aggregation.py --all` | every stored json identical (Table 4 with permutation p-values and bootstrap intervals, main table inputs, Table 8 and its seed-level intervals, outside labels, depth analysis, and the further aggregation scripts); of the 16 table files compared with `manuscript/tables/`, 8 are identical as files and 8 have identical body cells with captions, headers or notes edited after generation (see MANUSCRIPT_MAP.md); Table 8 and Table A6 identical as files; Appendix F rates recomputed from the raw replays |
+| `reproduce_aggregation.py --all` | every stored json identical (Table 4 with permutation p-values and bootstrap intervals, main table inputs, Table 8 and its seed-level intervals, outside labels, depth analysis, and the further aggregation scripts); of the 16 table files compared with `manuscript/tables/`, 8 are identical as files and 8 have identical body cells with captions, headers or notes edited after generation (see MANUSCRIPT_MAP.md); Table 8 and Table A6 identical as files; Appendix F rates recomputed from the raw replays; `r13_pitch_collapse_eval.py summarize` reproduces its stored json |
 | `quick_replay.py` | four stored episodes (KMPL, VFH+, surface-distance APF, KMPL with margin): all 37 result fields identical |
 | `pytest code/crescent/tests` | all tests pass inside a git repository, except `test_interface_conformance` (2 cases), which checks the policy list of code version D: on the latest tree, which adds the margin and horizon variants, it fails; on code version D (`code/crescent` plus `code/variants/D_20261117`) all 33 policy tests pass |
 

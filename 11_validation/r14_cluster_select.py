@@ -184,7 +184,7 @@ def main():
     sel = dict(m=passing[0]["m"], sigma=passing[0]["sigma"]) if passing else None
     p0 = sorted([c for c in cands if c["satisfies_rule_ddof0"]], key=lambda c: (-c["sigma"], c["m"]))
     sel0 = dict(m=p0[0]["m"], sigma=p0[0]["sigma"]) if p0 else None
-    doc = dict(script="r14_cluster_select.py", prespec='planning file of 2026-11-21',
+    doc = dict(script="r14_cluster_select.py", prespec='rule fixed before any geometry was generated',
                generator="scenes.py inside_cluster logic, parameterized (m, sigma), stream %d" % STRONG_STREAM,
                seeds="5001-5030", gammas=GAMMAS, vmr_definition="4x4 horizontal quadrats over [8, 242]^2 m, "
                "sample variance (ddof 1) / mean of obstacle-centre counts, median over seeds",
@@ -198,8 +198,8 @@ def main():
 
     def fmt(x, d=2):
         return "n/a" if x is None else f"{x:.{d}f}"
-    L = ["# r14 strong cluster: geometry selection (2026-11-21)", "",
-         'Rule fixed in planning file of 2026-11-21 before any geometry. VMR = 4x4 horizontal quadrat variance (ddof 1) / mean of obstacle-centre counts, median over seeds 5001-5030. No reach results used.', "",
+    L = ["# r14 strong cluster: geometry selection", "",
+         'Rule fixed before any geometry was generated. VMR = 4x4 horizontal quadrat variance (ddof 1) / mean of obstacle-centre counts, median over seeds 5001-5030. No reach results used.', "",
          "| layout | feasible (0.06/0.10/0.15) | VMR 0.06 | VMR 0.10 | VMR 0.15 | NN median 0.10 (m) | "
          "empty frac 0.10 | rule |", "|---|---|---|---|---|---|---|---|"]
 

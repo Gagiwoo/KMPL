@@ -1,6 +1,6 @@
 """Confirmatory judgment of the main comparison (pre-specified analysis plan, File S2). Reads run records only.
 
-Frame verdict (same rule as for the development records): per rule cell gap = mean(KMPL) - max(mean SurfaceAPF, mean VFH+);
+Frame verdict: per rule cell gap = mean(KMPL) - max(mean SurfaceAPF, mean VFH+);
 B if gap < 0.10 in >= 9 of the 18 rule cells (R7.5/R15/R30 x inside x gamma 0.03..0.15).
 
 Per-cell labels (each cell gets exactly one, in this priority order):
@@ -12,8 +12,7 @@ Per-cell labels (each cell gets exactly one, in this priority order):
             (Holm over min-p across two baselines is a stated simplification; reported as such.)
   under010 some baseline b has the 95% percentile-bootstrap CI of mean(d_b) strictly inside (-0.10, +0.10).
   undecided none of the above.
-The >= 0.10 checks use a 1e-9 tolerance (float sums of 1/15 steps). The frame verdict keeps the
-plain comparison of r10_ab_judge.py, so both scripts give the same verdict.
+The >= 0.10 checks use a 1e-9 tolerance (float sums of 1/15 steps).
 Out-of-rule cells get the same statistics with Holm over all reported cells, as secondary.
 Permutation: Monte Carlo sign flips, N_PERM draws, p = (1 + #{mean* >= mean}) / (1 + N_PERM); zeros are
 kept (a zero difference flips to zero), so ties need no special rule. Bootstrap: N_BOOT resamples of seeds.

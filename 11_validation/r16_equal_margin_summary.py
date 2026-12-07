@@ -194,7 +194,7 @@ def main():
     rec_d = load_records([R16 / "r16c_kmplH", R16 / "r16a_in"] if c_ready else [R16 / "r16a_in"])
     rows += block("A_in", base, delta, rec_b, rec_d, "inside", 1)
     btw += between("A_in", delta, base, 1)
-    res["C_F_vs_H"] = f_vs_h() if (R16 / "r16c_kmplH_contact.json").exists() else "pending (c not run yet)"
+    res["C_F_vs_H"] = f_vs_h() if (R16 / "r16c_kmplH_contact.json").exists() else "not available (r16c_kmplH_contact.json missing)"
     delta_f = load_contact(R / "r11" / "r11_clear_contact.json")
     rows += [dict(r, set="A_in_F_records") for r in block("A_in_F", base, {k: v for k, v in delta_f.items()},
                                                        rec_b, load_records([R / "r11" / "r11_clear"]), "inside", 2)
@@ -220,7 +220,7 @@ def main():
     res["between"] = btw
     (OUT / "r16_equal_margin_summary_2026-11-21.json").write_text(json.dumps(res, indent=1), encoding="ascii")
     lines = [res["rule"], "C (H vs F, UAV by UAV): " + json.dumps(res["C_F_vs_H"]),
-             "A_in KMPL+delta rows (snapshot H run): " + ("included" if c_ready else "pending (c not run yet), omitted")]
+             "A_in KMPL+delta rows (code version H run): " + ("included" if c_ready else "not available, omitted")]
     for r in rows:
         lines.append(f"{r['set']:8s} {r['arm']:12s} {r['group']:14s} n={r['n']:4d} "
                      f"seg base {r['base_seg']:.3f} delta {r['delta_seg']:.3f} d={r['diff_seg']:+.3f} "
