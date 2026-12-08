@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Kim
     given-names: Do Yoon
+    orcid: "https://orcid.org/0000-0002-2912-4248"
   - family-names: Park
     given-names: Jong Hoo
   - family-names: Park
@@ -29,6 +30,7 @@ preferred-citation:
   authors:
     - family-names: Kim
       given-names: Do Yoon
+      orcid: "https://orcid.org/0000-0002-2912-4248"
     - family-names: Park
       given-names: Jong Hoo
     - family-names: Park
