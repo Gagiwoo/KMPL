@@ -4,6 +4,8 @@ This repository holds the evaluation code, configurations, seed lists, stored ep
 
 > Kim, D.Y.; Park, J.H.; Park, S.C. Motion-Primitive Lookahead Versus Potential-Field and Histogram-Based Avoidance for Turn-Rate-Constrained UAVs: A Density–Dynamics Evaluation. *Drones* **2026**, *10*, 911. https://doi.org/10.3390/drones10120911
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24961682 (all versions; version 1.0.1: https://doi.org/10.5281/zenodo.24961685).
+
 It also maps every table and figure of the article to the scripts and records that produce it: start with `MANUSCRIPT_MAP.md`.
 The content is that of Supplementary File S1 of the article, with the development notes in the sources and the development-only runs removed (see "Source cleaning" and "Not included").
 The analysis plan fixed before the evaluation runs (File S2) is in `analysis_plan/`.
