@@ -1,0 +1,39 @@
+{
+  "title": "KMPL: evaluation code, configurations, seeds and records of \"Motion-Primitive Lookahead Versus Potential-Field and Histogram-Based Avoidance for Turn-Rate-Constrained UAVs: A Density–Dynamics Evaluation\"",
+  "upload_type": "software",
+  "version": "1.0.1",
+  "description": "<p>Evaluation code, configurations, seed lists, stored episode-level records and analysis scripts of the article Kim, D.Y.; Park, J.H.; Park, S.C. Motion-Primitive Lookahead Versus Potential-Field and Histogram-Based Avoidance for Turn-Rate-Constrained UAVs: A Density–Dynamics Evaluation. Drones 2026, 10, 911. https://doi.org/10.3390/drones10120911</p><p>MANUSCRIPT_MAP.md maps every table and figure of the article to the scripts and records that produce it; README.md gives the reproduction order. Source code: MIT License. Data and documentation: CC BY 4.0 (LICENSE-DATA.md). The evidence is simulation only.</p>",
+  "creators": [
+    {
+      "name": "Kim, Do Yoon",
+      "affiliation": "Ajou University"
+    },
+    {
+      "name": "Park, Jong Hoo",
+      "affiliation": "Ajou University"
+    },
+    {
+      "name": "Park, Sang Chul",
+      "affiliation": "Ajou University"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "UAV",
+    "motion primitives",
+    "artificial potential field",
+    "VFH+",
+    "obstacle avoidance",
+    "turn-rate constraint",
+    "simulation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3390/drones10120911",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
